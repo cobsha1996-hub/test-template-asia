@@ -1,0 +1,9 @@
+{
+    "default": {
+        "logo_light": "/ew8/img/logo.gif?v=1",
+        "logo_dark": "/ew8/img/logo-black.png?v=1",
+        "logo_app": "/ew8/img/logo.gif?v=1",
+        "logo_custom": "/ew8/img/logo-lucky-wheel.png?v=1",
+        "aspect_ratio": "33%"
+    }
+}

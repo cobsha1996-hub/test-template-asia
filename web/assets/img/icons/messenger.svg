@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="72" height="72" viewBox="0 0 72 72">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.643" y1="0.024" x2="0.193" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ec537b"/>
+      <stop offset="0.104" stop-color="#e63286"/>
+      <stop offset="0.483" stop-color="#ad41ec"/>
+      <stop offset="0.823" stop-color="#4b6df6"/>
+      <stop offset="1" stop-color="#3f98f7"/>
+    </linearGradient>
+    <clipPath id="clip-Messenger_Colour_72_x_72px">
+      <rect width="72" height="72"/>
+    </clipPath>
+  </defs>
+  <g id="Messenger_Colour_72_x_72px" data-name="Messenger_Colour_72 x 72px" clip-path="url(#clip-Messenger_Colour_72_x_72px)">
+    <path id="Path_23751" data-name="Path 23751" d="M72,36A36,36,0,1,1,36,0,36,36,0,0,1,72,36h0" fill="#fff" fill-rule="evenodd"/>
+    <g id="Group_25656" data-name="Group 25656" transform="translate(22747 5628)">
+      <path id="Path_23751-2" data-name="Path 23751" d="M72,36A36,36,0,1,1,36,0,36,36,0,0,1,72,36h0" transform="translate(-22747 -5628)" fill="#fff" fill-rule="evenodd"/>
+      <g id="Group_25655" data-name="Group 25655" transform="translate(-4106 2557)">
+        <path id="Path_45968" data-name="Path 45968" d="M23.934,0C10.716,0,0,9.922,0,22.161A21.543,21.543,0,0,0,8.919,39.417v8.451L17.069,43.4a25.777,25.777,0,0,0,6.865.925c13.217,0,23.934-9.92,23.934-22.159S37.151,0,23.934,0Zm2.379,29.843-6.1-6.5-11.893,6.5L21.407,15.956l6.243,6.5,11.745-6.5L26.311,29.843Z" transform="translate(-18629 -8171)" fill="url(#linear-gradient)"/>
+        <path id="Path_45969" data-name="Path 45969" d="M-18450.916-7815.323l13.107-13.881,6.158,6.4,11.811-6.4-13.078,13.881-6.129-6.522Z" transform="translate(-169.759 -325.818)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

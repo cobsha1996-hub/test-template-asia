@@ -1,0 +1,401 @@
+<template>
+    <div>
+        <div class="p-4 border border-line rounded-md">
+            <div class="pb-4 mb-4 border-b border-line -mx-4">
+                <div class="px-4">
+                    <div class="grid grid-cols-2">
+                        <div class="text-xs self-center" placeholder="0.00">{{ selectedOptions == 'affiliate' ?  $t('transfer_amount') : $t('withdrawal_amount') }}</div>
+                        <div class="text-sm">
+                            <input type="number" v-model="withdrawAmount" class="o-input text-right" inputmode="decimal" step="any" @keydown="$filterAmountInput">
+                        </div>
+                    </div>
+                    <div v-if="amountError" class="mt-1 _df_ErrMsg !text-xs text-right">{{ amountError }}</div>
+                    <div class="text-right text-xs mt-2">{{ $t('deduct_total_cond', {amount: $fn(deduction, 2)}) }}</div>
+                </div>
+            </div>
+            <div class="grid gap-3 flex-wrap">
+                <div class="withdraw-method-draw-bal rounded-md p-3 flex items-center gap-x-1 flex-wrap justify-between">
+                    <div class="flex items-center">
+                        <img :src="$pub('/img/icons/withdrawal.png')" class="w-[28px]">
+                        <div class="text-xs ml-3">{{ $t('withdrawal_balance') }}:</div>
+                    </div>
+                    <div v-if="availableAmountReady" class="text-xs font-bold">{{ userStore.data?.currency }} {{ $fn(availableAmount, 2) }}</div>
+                    <div v-else class="skeleton h-5 w-16"></div>
+                </div>
+                <div class="withdraw-method-promo-bal rounded-md p-3 flex items-center gap-x-1 flex-wrap justify-between">
+                    <div class="flex items-center">
+                        <img :src="$pub('/img/icons/reward-center.png')" class="w-[22px]">
+                        <div class="text-xs ml-3">{{ $t('locked_balance') }}:</div>
+                    </div>
+                    <div v-if="availableAmountReady" class="text-xs font-bold">{{ userStore.data?.currency }} {{ $fn(pendingAmount, 2) }}</div>
+                    <div v-else class="skeleton h-5 w-16"></div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-6">
+            <div class="text-xs withdraw-group-label">{{ $t('withdrawal_options') }}</div>
+            <div v-if="methods.length > 0" class="mt-3 grid grid-cols-2 gap-4">
+                <button v-if="methods.indexOf('bank') > -1" class="py-3 px-4 rounded flex items-center gap-x-3 w-full withdraw-option-button" :class="selectedOptions == 'bank' ? 'active border-2' : 'border h-full'"
+                    @click="selectedOptions = 'bank'"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" viewBox="0 0 29.498 26.82">
+                        <path d="M23143.8-19778.182h-23.465a1.339,1.339,0,0,1-1.34-1.342,1.337,1.337,0,0,1,1.34-1.34h2.01v-13.41h-2.01a1.34,1.34,0,0,1-1.291-.982,1.339,1.339,0,0,1,.6-1.508l13.408-8.045a1.333,1.333,0,0,1,1.383,0l13.406,8.045a1.345,1.345,0,0,1,.6,1.508,1.345,1.345,0,0,1-1.295.982h-2.012v13.41h2.012a1.34,1.34,0,0,1,1.342,1.34,1.342,1.342,0,0,1-1.342,1.342Zm-1.34-2.682v-13.41h-4.023v13.41Zm-6.7,0v-13.41h-4.023v13.41Zm-6.707,0v-13.41h-4.023v13.41Z" transform="translate(-23119 19805.002)" fill="currentColor"/>
+                    </svg>
+                    <span class="text-xs">{{ $t('bank_withdrawal') }}</span>
+                </button>
+                <button v-if="methods.indexOf('pix') > -1" class="py-3 px-4 rounded flex items-center gap-x-3 w-full withdraw-option-button" :class="selectedOptions == 'pix' ? 'active border-2 border-primary' : 'border-light border h-full'"
+                    @click="selectedOptions = 'pix'"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" viewBox="0 0 29.498 26.82">
+                        <path d="M23143.8-19778.182h-23.465a1.339,1.339,0,0,1-1.34-1.342,1.337,1.337,0,0,1,1.34-1.34h2.01v-13.41h-2.01a1.34,1.34,0,0,1-1.291-.982,1.339,1.339,0,0,1,.6-1.508l13.408-8.045a1.333,1.333,0,0,1,1.383,0l13.406,8.045a1.345,1.345,0,0,1,.6,1.508,1.345,1.345,0,0,1-1.295.982h-2.012v13.41h2.012a1.34,1.34,0,0,1,1.342,1.34,1.342,1.342,0,0,1-1.342,1.342Zm-1.34-2.682v-13.41h-4.023v13.41Zm-6.7,0v-13.41h-4.023v13.41Zm-6.707,0v-13.41h-4.023v13.41Z" transform="translate(-23119 19805.002)" fill="currentColor"/>
+                    </svg>
+                    <span class="text-xs">PIX</span>
+                </button>
+                <button v-if="methods.indexOf('crypto') > -1" class="py-3 px-4 rounded flex items-center gap-x-3 w-full withdraw-option-button" :class="selectedOptions == 'crypto' ? 'active border-2 border-primary' : 'border-light border h-full'"
+                    @click="selectedOptions = 'crypto'"
+                >
+                    <img src="~/assets/img/icons/crypto.png" width="24" :class="{'opacity-50' : selectedOptions!='crypto'}" />
+                    <span class="text-xs">{{ $t('crypto') }}</span>
+                </button>
+                <button v-if="methods.indexOf('affiliate') > -1" class="py-3 px-4 rounded flex items-center gap-x-3 w-full withdraw-option-button" :class="selectedOptions == 'affiliate' ? 'active border-2 border-primary' : 'border-light border h-full'"
+                    @click="selectedOptions = 'affiliate'"
+                >
+                    <Icon :iconClass="`icon-affiliate text-[25px] ${selectedOptions != 'affiliate' ? 'opacity-50' : '' }`"></Icon>
+                    <span class="text-xs">{{ $t('transfer_to_affiliate') }}</span>
+                </button>
+            </div>
+            <div v-else class="mt-3 grid grid-cols-2 gap-4">
+                <div class="skeleton rounded" style="height: 49.6px;"></div>
+                <div class="skeleton rounded" style="height: 49.6px;"></div>
+            </div>
+        </div>
+        <div v-show="selectedOptions == 'bank' || selectedOptions == 'pix'" class="mt-8">
+            <WithdrawalBankForm @promptoptions="onPromptOptions" :selectedBankDetails="selectedBank"></WithdrawalBankForm>
+        </div>
+        <div v-show="selectedOptions == 'crypto'" class="mt-8">
+            <WithdrawalCryptoForm ref="cryptoForm" :amount="withdrawAmount"></WithdrawalCryptoForm>
+        </div>
+        <div v-show="selectedOptions == 'affiliate'" class="mt-8">
+            <WithdrawalAffiliateForm :username="aff_username"></WithdrawalAffiliateForm>
+        </div>
+        <div class="mt-8">
+            <div class="bg-info rounded-md p-4 mt-8">
+                <div class="text-sm font-bold withdraw-info-label">{{ selectedOptions == 'affiliate' ? $t('transfer_limit') : $t('withdrawal_limit') }} <span v-if="scale">({{$t('scale')}} {{scale}})</span></div>
+                <div class="text-[10px] grid grid-cols-2 gap-x-3 mt-4">
+                    <div>{{ $t('minimum_amount') }}</div>
+                    <div class="text-right" v-if="userStore.data?.currency">{{userStore.data.currency}}&nbsp;{{$fn(selectedOptions == 'affiliate' ? affSettings.min_transfer_limit : settings.minimum_withdraw,2,true)}}</div>
+                </div>
+                <div class="text-[10px] grid grid-cols-2 gap-x-3 pt-1">
+                    <div>{{ $t('maximum_amount') }}</div>
+                    <div class="text-right" v-if="userStore.data?.currency">{{userStore.data.currency}}&nbsp;{{$fn(selectedOptions == 'affiliate' ? affSettings.max_transfer_limit : settings.maximum_withdraw,2,true)}}</div>
+                </div>
+                <div class="text-[10px] grid grid-cols-2 gap-x-3 pt-1">
+                    <div>{{ $t('daily_maximum_amount') }}</div>
+                    <div class="text-right" v-if="userStore.data?.currency">{{userStore.data.currency}}&nbsp;{{$fn(selectedOptions == 'affiliate' ? affSettings.daily_maximum : settings.withdraw_daily_limit,2,true)}}</div>
+                </div>
+                <div class="text-[10px] grid grid-cols-2 gap-x-3 pt-1">
+                    <div>{{ $t('daily_limit') }}</div>
+                    <div class="text-right">{{ $t("n_times", { n: selectedOptions == 'affiliate' ? affSettings.daily_limit : settings.withdraw_daily_count }) }}</div>
+                </div>
+            </div>
+            <div v-if="selectedOptions != 'affiliate'" class="bg-info rounded-md p-4 mt-4 ">
+                <div class="text-sm font-bold withdraw-info-label">{{ $t('please_take_note') }}</div>
+                <ol class="ol-list text-[10px] mt-4">
+                    <li>{{$t("withdrawal_note_1")}}</li>
+                    <li>{{$t("withdrawal_note_2")}}</li>
+                    <li>{{$t("withdrawal_note_3")}}</li>
+                    <li>{{$t("withdrawal_note_4")}}</li>
+                    <li>{{$t("withdrawal_note_5")}}</li>
+                    <li>{{$t("withdrawal_note_6")}}</li>
+                </ol>
+            </div>
+        </div>
+        <div class="block">
+            <MobileSubmitFooter cta="next" @submit="toSummary" :disabled="disableProceed"/>
+        </div>
+        <Modal :show="showBankOptions" :maxWidth="620">
+            <button class="absolute top-4 right-4" @click="showBankOptions = false">
+                <Icon v-if="config.public?.IS_NEW_ICON" iconClass="icon-close w-4 h-4"></Icon>
+                <img v-else src="~/assets/img/icons/close.svg" alt="close" class="w-[18px]">
+            </button>
+            <div class="text-sm font-bold text-center">{{ $t('select_bank') }}</div>
+            <div v-if="bankOptions.length > 0">
+                <div class="grid gap-4 mt-6">
+                    <button v-for="b in bankOptions" :key="b.id" @click="selectBank(b)" class="border px-4 py-3 relative rounded-md text-left bank-option">
+                        <div class="text-xs">{{formatBankAccountNumber(b.account_number)}}</div>
+                        <div class="text-[10px]">{{b.account_name}}</div>
+                        <div class="text-[10px]">{{b.bank_name}}</div>
+                        <img src="~/assets/img/stickers/success.svg" width="32" class="absolute right-4 top-1/2 -translate-y-1/2" :class="{hidden: temporarySelectedBank.id != b.id}">
+                    </button>
+                </div>
+                <div class="mt-8 grid gap-4 mx-auto mb-2 max-w-[150px]">
+                    <button class="btn btn_cancel uppercase order-2" @click="showBankOptions = false">{{ $t('cancel') }}</button>
+                    <button class="btn primary uppercase order-1" @click="confirmSelectBank">{{ $t('confirm') }}</button>
+                </div>
+            </div>
+            <div v-else>
+                <div class="text-center mt-6 text-xs">{{$t('dont_have_bank_text')}}</div>
+                <div class="mt-8 text-center text-sm">
+                    <NuxtLink class="btn primary text-center" :to="localePath('/profile/bank')">{{ $t('add_bank_account') }}</NuxtLink>
+                </div>
+            </div>
+        </Modal>
+        <Modal :show="showCrypto" :maxWidth="620">
+            <div class="text-center mt-6 text-xs">{{$t('dont_have_crypto_text')}}</div>
+            <div class="mt-8 text-center text-sm">
+                <NuxtLink class="btn primary text-center" :to="localePath('/profile/bank')">{{ $t('add_crypto_address') }}</NuxtLink>
+            </div>
+        </Modal>
+    </div>
+</template>
+
+<script setup>
+const config = useRuntimeConfig()
+const { isMobile } = useDevice()
+const userStore = useUserStore()
+const showCrypto = ref(false)
+const deduction = inject('deduction')
+const methods = inject('methods')
+const availableAmount = inject('availableAmount')
+const pendingAmount = inject('pendingAmount')
+const availableAmountReady = inject('availableAmountReady')
+const selectedOptions = ref('')
+let userBankData = null
+const settings = reactive({
+    minimum_withdraw: '-',
+    maximum_withdraw: '-',
+    withdraw_daily_limit: '-',
+    withdraw_daily_count: '-',
+    daily_left_balance: '-',
+    daily_left_count: '-',
+})
+provide('settings',settings)
+
+const scale = computed(() => {
+    if (config.public.ENV == 'production') {
+        return ''
+    }
+    if (['jw8','champ191'].includes(config.public.MERCHANT) && userStore.data?.currency == 'IDR') {
+        return '1:1000'
+    }
+    return ''
+})
+
+const {$api, $fn} = useNuxtApp()
+const bankListLoaded = ref(false)
+const aff_username = ref('')
+const isAffiliate = ref('0')
+const affSettings = ref({
+    daily_count: '-',
+    deposit_wallet: '-',
+    daily_max: '-',
+    max_transfer_limit: '-',
+    min_transfer_limit: '-',
+    daily_maximum:'-',
+    daily_limit:'-'
+})
+const getBankList = async () => {
+    const res = await $api('user/get-user-bank-detail-new')
+    if (!res.status) return
+    bankListLoaded.value = true
+    userBankData = res.data
+    settings.minimum_withdraw = res.data.settings.minimum_withdraw
+    settings.maximum_withdraw = res.data.settings.maximum_withdraw
+    settings.withdraw_daily_limit = res.data.settings.withdraw_daily_limit
+    settings.withdraw_daily_count = res.data.settings.withdraw_daily_count
+    settings.daily_left_balance = $fn(res.data.settings.daily_left_balance, 2, true)
+    settings.daily_left_count = $fn(res.data.settings.daily_left_count, 0)
+    if (!['production'].includes(config.public.ENV) && res.data.aff_withdraw == '1') {
+        isAffiliate.value = res?.data?.aff_withdraw
+        methods.value.push('affiliate')
+        aff_username.value = res.data.aff_username
+        affSettings.value.daily_count = res.data.aff_setting.aff_daily_left_count
+        affSettings.value.deposit_wallet = res.data.aff_setting.aff_member_deposit_wallet
+        affSettings.value.max_transfer_limit = res.data.aff_setting.aff_member_maximum_transfer_limit
+        affSettings.value.min_transfer_limit = res.data.aff_setting.aff_member_minimum_transfer_limit
+        affSettings.value.daily_max = res.data.aff_setting.aff_daily_left_balance
+        affSettings.value.daily_maximum = res.data.aff_setting.aff_member_transfer_daily_maximum
+        affSettings.value.daily_limit = res.data.aff_setting.aff_member_daily_transfer_count
+    }
+}
+onMounted(() => {
+    getBankList()
+})
+
+const showBankOptions = ref(false)
+
+const bankOptions = ref([])
+const onPromptOptions = (listSlug) => {
+    bankOptions.value = userBankData[`${selectedOptions.value}_list`] || []
+    showBankOptions.value = true
+}
+const formatBankAccountNumber = (str) => {
+    return `****${str.substr(-4)}`
+}
+let temporarySelectedBank = reactive({
+    id: '-1',
+    account_name: '',
+    account_number: '',
+    bank_name: '',
+    pay_id: '',
+    bank_bsb: '',
+    bank_column_display: '',
+    branch_display: '',
+})
+
+const selectedBank = reactive({
+    id: '-1',
+    account_name: '',
+    account_number: '',
+    bank_name: '',
+    pay_id: '',
+    bank_bsb: '',
+    bank_column_display: '',
+    branch_display: '',
+})
+
+const userCryptoOptions = ref([])
+provide('userCryptoOptions',userCryptoOptions)
+watch(selectedOptions, () => {
+    if (selectedOptions.value == 'crypto') {
+        userCryptoOptions.value = userBankData.crypto
+        if (userBankData.crypto.length < 1) {
+            showCrypto.value = true
+        }
+    } 
+    else {
+        //default select first one
+        let defaultBank = userBankData[`${selectedOptions.value}_list`]?.[0] || null
+        if (defaultBank) {
+            selectBank(defaultBank)
+            selectedBank.id = defaultBank.id
+            selectedBank.account_name = defaultBank.account_name
+            selectedBank.account_number = defaultBank.account_number
+            selectedBank.bank_name = defaultBank.bank_name
+            selectedBank.pay_id = defaultBank.pay_id
+            selectedBank.bank_bsb = defaultBank.bank_bsb
+            selectedBank.bank_column_display = defaultBank.bank_column_display
+            selectedBank.branch_display = defaultBank.branch_display
+        }
+        else {
+            selectedBank.id = '-1'
+            selectedBank.account_name = ''
+            selectedBank.account_number = ''
+            selectedBank.bank_name = ''
+            selectedBank.pay_id = ''
+            selectedBank.bank_bsb = ''
+            selectedBank.bank_column_display = ''
+            selectedBank.branch_display = ''
+        }
+    }
+})
+
+const selectBank = (bankDetails) => {
+    temporarySelectedBank.id = bankDetails.id
+    temporarySelectedBank.account_name = bankDetails.account_name
+    temporarySelectedBank.account_number = bankDetails.account_number
+    temporarySelectedBank.bank_name = bankDetails.bank_name
+    temporarySelectedBank.pay_id = bankDetails.pay_id
+    temporarySelectedBank.bank_bsb = bankDetails.bank_bsb
+    temporarySelectedBank.bank_column_display = bankDetails.bank_column_display
+    temporarySelectedBank.branch_display = bankDetails.branch_display
+}
+
+const confirmSelectBank = () => {
+    selectedBank.id = temporarySelectedBank.id
+    selectedBank.account_name = temporarySelectedBank.account_name
+    selectedBank.account_number = temporarySelectedBank.account_number
+    selectedBank.bank_name = temporarySelectedBank.bank_name
+    selectedBank.pay_id = temporarySelectedBank.pay_id
+    selectedBank.bank_bsb = temporarySelectedBank.bank_bsb
+    selectedBank.bank_column_display = temporarySelectedBank.bank_column_display
+    selectedBank.branch_display = temporarySelectedBank.branch_display
+    showBankOptions.value = false
+}
+
+const withdrawAmount = ref()
+const amountError = ref('')
+provide('amountError',amountError)
+watch(withdrawAmount, () => {
+    amountError.value = amountErrorCheck()
+})
+
+const {t} = useI18n()
+const amountErrorCheck = () => {
+    if (!withdrawAmount.value) {
+        return t('error_required')
+    }
+    else if (withdrawAmount.value < parseFloat(isAffiliate.value == '1' ? affSettings.value.min_transfer_limit : userBankData.settings.minimum_withdraw)) {
+        return t('error_min', {n: $fn(isAffiliate.value == '1' ? affSettings.value.min_transfer_limit : userBankData.settings.minimum_withdraw, 2)})
+    }
+    else if (withdrawAmount.value > parseFloat(isAffiliate.value == '1' ? affSettings.value.max_transfer_limit : userBankData.settings.maximum_withdraw)) {
+        return t('error_max', {n: $fn(isAffiliate.value == '1' ? affSettings.value.max_transfer_limit : userBankData.settings.maximum_withdraw, 2)})
+    }
+    else if (isAffiliate.value == '0' && withdrawAmount.value > availableAmount.value) {
+        return t('error_max', {n: $fn(availableAmount.value, 2)})
+    }
+    return null
+}
+
+const emit = defineEmits(['next'])
+const cryptoForm = ref()
+const disableProceed = computed(() => {
+    if (selectedOptions.value == 'crypto') {
+        return typeof cryptoForm.value.selectedChannelName == 'undefined'
+    }
+    else if (selectedOptions.value == 'affiliate') {
+        return amountError.value != null
+    }
+    else {
+        return selectedBank.id == '-1'
+    }
+})
+const toSummary = () => {
+    amountError.value = amountErrorCheck()
+    // scroll back to top if amount error exist
+    if (amountError.value){
+        window.scrollTo(0,0)
+        return
+    }
+    let emitObj = {}
+    if (selectedOptions.value == 'crypto') {
+        if (amountError.value) return
+        let values = cryptoForm.value.getValue()
+        emitObj = {
+            withdrawMethod: selectedOptions.value,
+            withdrawAmount: withdrawAmount.value,
+            ...values
+        }
+    }
+    else if (selectedOptions.value == 'affiliate') {
+        if (amountError.value) return
+        emitObj = {
+            withdrawMethod: selectedOptions.value,
+            withdrawAmount: withdrawAmount.value
+        }
+    }
+    else {
+        if (amountError.value || selectedBank.id == '-1') return
+        emitObj = {
+            withdrawMethod: selectedOptions.value,
+            withdrawAmount: withdrawAmount.value,
+            bankId: selectedBank.id
+        }
+    }
+    emit('next', emitObj)
+}
+provide('toSummary',toSummary)
+
+</script>
+
+<style scoped>
+.ol-list {
+    list-style: auto;
+    padding-left: 0.5rem;
+}
+
+.ol-list li {
+    padding-left: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+</style>

@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 26" width="21" height="26">
+	<title>egames</title>
+	<defs>
+		<image  width="21" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAZCAMAAADpC5XfAAAAAXNSR0IB2cksfwAAAGlQTFRFAAAAoo//oI//oY//oY//n4//n4//oY7/n4//oY7/oI//n4//oY7/r///rPLyq/HxoI7/oY//qvT0qvDxqvDyq/PzoY7/oY7/qvDyq/Hxn4//oI//oI//oY7/oI//oY7/oY7/oov/n4D/eFUOiQAAACN0Uk5TAGDP/38QIMBQsO8wkBBfgPCAMN/AQKDg0HBA379fn2/QCwhsBRzCAAAA2ElEQVR4nK2Q2w6CMAyGW3CCeACD8QCJ+v7vJYuaiBjPc0wGsyN6ay+W9Vv7/+0QmkBEUA4Kk9Vn98WwVG71dLGUyaACRZWF1yfR8b1X0b2+sR3R2XmIvG5lpSMMZaUMC+PqxZmhXSkBfii4jvjQSFw+1AtyAxO5JbfkKpo52TRTdgsMAy3Xv012rd3AD/cOlCPM2xtrx1icyNTSWebSgH+i/gSAq4QvADZ23qhYmKKDoD8D26qFNGVzDorUQaVZyp+4Bg5f0Ttiq5tUltj6W6IrHNx+ajuPN4WuS12Mv7RRAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

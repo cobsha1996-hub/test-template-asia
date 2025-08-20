@@ -1,0 +1,26 @@
+{
+    "THB": {
+        "logo_light": "/jw8/img/jw8_thb_logo.png?v=11",
+        "logo_dark": "/jw8/img/jw8_thb_black_logo.png?v=11",
+        "logo_app": "/jw8/img/logo-download.png?v=11",
+        "aspect_ratio": "58%"
+    },
+    "MYR": {
+        "logo_light": "/jw8/img/logo.png?=1",
+        "logo_dark": "/jw8/img/logo-black.png?v=1",
+        "logo_app": "/jw8/img/logo-download.png?v=11",
+        "aspect_ratio": "45%"
+    },
+    "SGD": {
+        "logo_light": "/jw8/img/logo.png?=1",
+        "logo_dark": "/jw8/img/logo-black.png?v=1",
+        "logo_app": "/jw8/img/logo-download.png?v=11",
+        "aspect_ratio": "45%"
+    },
+    "default": {
+        "logo_light": "/jw8/img/logo.png?=1",
+        "logo_dark": "/jw8/img/logo-black.png?v=1",
+        "logo_app": "/jw8/img/logo-download.png?v=11",
+        "aspect_ratio": "36%"
+    }
+}

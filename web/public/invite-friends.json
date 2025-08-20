@@ -1,0 +1,154 @@
+    {
+        "data": {
+            "levels": [
+                {
+                    "level": "1",
+                    "name": "bet",
+                    "amount": "15000",
+                    "sum_bonus": "60",
+                    "sub_levels": [
+                        {
+                            "sub_level": "1",
+                            "amount": "5000",
+                            "commission_percentage":"0.4",
+                            "commission_value":"20"
+                        },
+                        {
+                            "sub_level": "2",
+                            "amount": "10000",
+                            "commission_percentage":"0.4",
+                            "commission_value":"40"
+                        }
+                    ]
+                },
+                {
+                    "level": "2",
+                    "name": "bet",
+                    "amount": "10000",
+                    "sum_bonus": "20",
+                    "sub_levels": [
+                        {
+                            "sub_level": "1",
+                            "amount": "10000",
+                            "commission_percentage":"0.2",
+                            "commission_value":"20"
+                        }
+                    ]
+                },
+                {
+                    "level": "3",
+                    "name": "bet",
+                    "amount": "52000",
+                    "sum_bonus": "52",
+                    "sub_levels": [
+                        {
+                            "sub_level": "1",
+                            "amount": "50000",
+                            "commission_percentage":"0.1",
+                            "commission_value":"50"
+                        },
+                        {
+                            "sub_level": "2",
+                            "amount": "2000",
+                            "commission_percentage":"0.1",
+                            "commission_value":"2"
+                        }
+                    ]
+                },
+                {
+                    "level": "4",
+                    "name": "bet",
+                    "amount": "50000",
+                    "sum_bonus": "25",
+                    "sub_levels": [
+                        {
+                            "sub_level": "1",
+                            "amount": "50000",
+                            "commission_percentage":"0.1",
+                            "commission_value":"50"
+                        }
+                    ]
+                },
+                {
+                    "level": "5",
+                    "name": "bet",
+                    "amount": "1000000",
+                    "sum_bonus": "250",
+                    "sub_levels": [
+                        {
+                            "sub_level": "1",
+                            "amount": "1000000",
+                            "commission_percentage":"0.025",
+                            "commission_value":"250"
+                        }
+                    ]
+                }
+            ],
+            "total_daily_income": "407",
+            "deposit_bonus": {
+                "vip_levels": [
+                    {
+                        "level": "1",
+                        "bonus_rate": "0.1%"
+                    },
+                    {
+                        "level": "2",
+                        "bonus_rate": "0.3%"
+                    },
+                    {
+                        "level": "3",
+                        "bonus_rate": "0.5%"
+                    },
+                    {
+                        "level": "4",
+                        "bonus_rate": "0.7%"
+                    }
+                ]
+            }
+            ,
+            "bet_commission": 
+                {
+                    "vip_levels": [
+                        {
+                            "level": "1",
+                            "bonus_rate": "0.1%"
+                        },
+                        {
+                            "level": "2",
+                            "bonus_rate": "0.3%"
+                        },
+                        {
+                            "level": "3",
+                            "bonus_rate": "0.5%"
+                        },
+                        {
+                            "level": "4",
+                            "bonus_rate": "0.7%"
+                        }
+                    ]
+                }
+            ,
+            "net_loss_commission": 
+                {
+                    "vip_levels": [
+                        {
+                            "level": "1",
+                            "bonus_rate": "0.1%"
+                        },
+                        {
+                            "level": "2",
+                            "bonus_rate": "0.3%"
+                        },
+                        {
+                            "level": "3",
+                            "bonus_rate": "0.5%"
+                        },
+                        {
+                            "level": "4",
+                            "bonus_rate": "0.7%"
+                        }
+                    ]
+                }
+            
+        }
+    }

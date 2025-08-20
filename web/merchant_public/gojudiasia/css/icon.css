@@ -1,0 +1,695 @@
+@font-face {
+  font-family: 'icomoon';
+  src: url('../fonts/icomoon.eot?4qm07h');
+  src: url('../fonts/icomoon.eot?4qm07h#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?4qm07h') format('truetype'),
+    url('../fonts/icomoon.woff?4qm07h') format('woff'),
+    url('../fonts/icomoon.svg?4qm07h#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-arrow-next:before {
+  content: "\e900";
+  color: #b7b4b4;
+}
+.icon-tick:before {
+  content: "\e901";
+  color: #b7b4b4;
+}
+.icon-h5-menu-account:before {
+  content: "\e902";
+  color: #b7b4b4;
+}
+.icon-affiliate:before {
+  content: "\e903";
+  color: #b7b4b4;
+}
+.icon-promo-all:before {
+  content: "\e904";
+  color: #b7b4b4;
+}
+.icon-amount:before {
+  content: "\e905";
+  color: #b7b4b4;
+}
+.icon-angpow:before {
+  content: "\e906";
+  color: #b7b4b4;
+}
+.icon-back:before {
+  content: "\e907";
+  color: #b7b4b4;
+}
+.icon-bank-detail:before {
+  content: "\e908";
+  color: #b7b4b4;
+}
+.icon-verify-bank:before {
+  content: "\e909";
+  color: #b7b4b4;
+}
+.icon-online-payment:before {
+  content: "\e90a";
+  color: #b7b4b4;
+}
+.icon-bulb:before {
+  content: "\e90b";
+  color: #b7b4b4;
+}
+.icon-calendar:before {
+  content: "\e90c";
+  color: #b7b4b4;
+}
+.icon-card:before {
+  content: "\e90d";
+  color: #b7b4b4;
+}
+.icon-caret-down:before {
+  content: "\e90e";
+  color: #b7b4b4;
+}
+.icon-security-password:before {
+  content: "\e90f";
+  color: #b7b4b4;
+}
+.icon-chat:before {
+  content: "\e910";
+  color: #b7b4b4;
+}
+.icon-circle-minus:before {
+  content: "\e911";
+  color: #b7b4b4;
+}
+.icon-circle-plus:before {
+  content: "\e912";
+  color: #b7b4b4;
+}
+.icon-close:before {
+  content: "\e913";
+  color: #b7b4b4;
+}
+.icon-close-with-circle:before {
+  content: "\e914";
+  color: #b7b4b4;
+}
+.icon-cockfight:before {
+  content: "\e915";
+  color: #b7b4b4;
+}
+.icon-copy:before {
+  content: "\e916";
+  color: #b7b4b4;
+}
+.icon-info-center:before {
+  content: "\e917";
+  color: #b7b4b4;
+}
+.icon-countdown:before {
+  content: "\e918";
+  color: #b7b4b4;
+}
+.icon-deposit:before {
+  content: "\e919";
+  color: #b7b4b4;
+}
+.icon-down:before {
+  content: "\e91a";
+  color: #b7b4b4;
+}
+.icon-dropdown:before {
+  content: "\e91b";
+  color: #b7b4b4;
+}
+.icon-dropup:before {
+  content: "\e91c";
+  color: #b7b4b4;
+}
+.icon-edit:before {
+  content: "\e91d";
+  color: #b7b4b4;
+}
+.icon-download:before {
+  content: "\e91e";
+  color: #b7b4b4;
+}
+.icon-security-email:before {
+  content: "\e91f";
+  color: #b7b4b4;
+}
+.icon-esport:before {
+  content: "\e920";
+  color: #b7b4b4;
+}
+.icon-visibility:before {
+  content: "\e921";
+  color: #b7b4b4;
+}
+.icon-failed .path1:before {
+  content: "\e922";
+  color: rgb(215, 68, 62);
+}
+.icon-failed .path2:before {
+  content: "\e923";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-filter:before {
+  content: "\e924";
+  color: #b7b4b4;
+}
+.icon-fish:before {
+  content: "\e925";
+  color: #b7b4b4;
+}
+.icon-invisible:before {
+  content: "\e926";
+  color: #b7b4b4;
+}
+.icon-history:before {
+  content: "\e927";
+  color:white;
+}
+.icon-home:before {
+  content: "\e928";
+  color: #b7b4b4;
+}
+.icon-in-progress:before {
+  content: "\e929";
+  color: #b7b4b4;
+}
+.icon-info:before {
+  content: "\e92a";
+  color: #b7b4b4;
+}
+.icon-fullfill-info .path1:before {
+  content: "\e92b";
+  color: rgb(255, 255, 255);
+}
+.icon-fullfill-info .path2:before {
+  content: "\e92c";
+  margin-left: -1.0244140625em;
+  color: rgb(255, 41, 23);
+}
+.icon-languages:before {
+  content: "\e92d";
+  color: #b7b4b4;
+}
+.icon-leaderboard:before {
+  content: "\e92e";
+  color: #b7b4b4;
+}
+.icon-live:before {
+  content: "\e92f";
+  color: #b7b4b4;
+}
+.icon-live-chat:before {
+  content: "\e930";
+  color: #b7b4b4;
+}
+.icon-lock:before {
+  content: "\e931";
+  color: #b7b4b4;
+}
+.icon-logout:before {
+  content: "\e932";
+  color: #b7b4b4;
+}
+.icon-lottery:before {
+  content: "\e933";
+  color: #b7b4b4;
+}
+.icon-luckyspin:before {
+  content: "\e934";
+  color: #b7b4b4;
+}
+.icon-more:before {
+  content: "\e935";
+  color: #b7b4b4;
+}
+.icon-mission-dairy:before {
+  content: "\e936";
+  color: #b7b4b4;
+}
+.icon-ewallet:before {
+  content: "\e937";
+  color: #b7b4b4;
+}
+.icon-verify-mobile:before {
+  content: "\e938";
+  color: #b7b4b4;
+}
+.icon-new:before {
+  content: "\e939";
+  color: #b7b4b4;
+}
+.icon-next:before {
+  content: "\e93a";
+  color: #b7b4b4;
+}
+.icon-notification:before {
+  content: "\e93b";
+  color: #b7b4b4;
+}
+.icon-reward-center:before {
+  content: "\e93c";
+  color: #b7b4b4;
+}
+.icon-plus:before {
+  content: "\e93d";
+  color: #b7b4b4;
+}
+.icon-instantwin:before {
+  content: "\e93e";
+  color: #b7b4b4;
+}
+.icon-progressing:before {
+  content: "\e93f";
+  color: #b7b4b4;
+}
+.icon-promo-center:before {
+  content: "\e940";
+  color: #b7b4b4;
+}
+.icon-bingo:before {
+  content: "\e941";
+  color: #b7b4b4;
+}
+.icon-promotion:before {
+  content: "\e942";
+  color: #b7b4b4;
+}
+.icon-rakeback:before {
+  content: "\e943";
+  color: #b7b4b4;
+}
+.icon-recommended:before {
+  content: "\e944";
+  color: #b7b4b4;
+}
+.icon-referral:before {
+  content: "\e945";
+  color: #b7b4b4;
+}
+.icon-header-refresh:before {
+  content: "\e946";
+  color: #b7b4b4;
+}
+.icon-refresh:before {
+  content: "\e947";
+  color: #b7b4b4;
+}
+.icon-search:before {
+  content: "\e948";
+  color: #b7b4b4;
+}
+.icon-security-center:before {
+  content: "\e949";
+  color: #b7b4b4;
+}
+.icon-slot:before {
+  content: "\e94a";
+  color: #b7b4b4;
+}
+.icon-special:before {
+  content: "\e94b";
+  color: #b7b4b4;
+}
+.icon-sport:before {
+  content: "\e94c";
+  color: #b7b4b4;
+}
+.icon-successful .path1:before {
+  content: "\e94d";
+  color: rgb(58, 181, 75);
+}
+.icon-successful .path2:before {
+  content: "\e94e";
+  margin-left: -0.9765625em;
+  color: rgb(255, 255, 255);
+}
+.icon-telegram:before {
+  content: "\e94f";
+  color: #b7b4b4;
+}
+.icon-security-progress:before {
+  content: "\e950";
+  color: #b7b4b4;
+}
+.icon-tooltip:before {
+  content: "\e951";
+  color: #b7b4b4;
+}
+.icon-up:before {
+  content: "\e952";
+  color: #b7b4b4;
+}
+.icon-upload:before {
+  content: "\e953";
+  color: #b7b4b4;
+}
+.icon-verify-profile:before {
+  content: "\e954";
+  color: #b7b4b4;
+}
+.icon-vip:before {
+  content: "\e955";
+  color: #b7b4b4;
+}
+.icon-wallet:before {
+  content: "\e956";
+  color: #b7b4b4;
+}
+.icon-warning .path1:before {
+  content: "\e957";
+  color: rgb(255, 206, 0);
+}
+.icon-warning .path2:before {
+  content: "\e958";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path3:before {
+  content: "\e959";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path4:before {
+  content: "\e95a";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path5:before {
+  content: "\e95b";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-whatsapp:before {
+  content: "\e95c";
+  color: #b7b4b4;
+}
+.icon-withdrawal:before {
+  content: "\e95d";
+  color: #b7b4b4;
+}
+.icon-annoucement:before {
+  content: "\e95e";
+  color: #b7b4b4;
+}
+.icon-other-bonus:before {
+  content: "\e95f";
+  color: #b7b4b4;
+}
+.icon-hot:before {
+  content: "\e960";
+  color: #b7b4b4;
+}
+.icon-save-qr-code:before {
+  content: "\e961";
+  color: #b7b4b4;
+}
+.icon-promo-balance:before {
+  content: "\e962";
+  color: #b7b4b4;
+}
+.icon-blog:before {
+  content: "\e963";
+  color: #b7b4b4;
+}
+.icon-cricket:before {
+  content: "\e964";
+  color: #b7b4b4;
+}
+.icon-solid-events:before {
+  content: "\e965";
+}
+.icon-solid-live-sports:before {
+  content: "\e966";
+}
+.icon-solid-casino:before {
+  content: "\e967";
+}
+.icon-skype:before {
+  content: "\e968";
+  color: #b7b4b4;
+}
+.icon-facebook:before {
+  content: "\e969";
+  color: #b7b4b4;
+}
+.icon-phone:before {
+  content: "\e96a";
+  color: #b7b4b4;
+}
+.icon-line:before {
+  content: "\e96b";
+  color: #b7b4b4;
+}
+.icon-redeemption-code:before {
+  content: "\e96c";
+  color: #b7b4b4;
+}
+.icon-predictor:before {
+  content: "\e96d";
+  color: #b7b4b4;
+}
+.icon-egames:before {
+  content: "\e96e";
+  color: #b7b4b4;
+}
+.icon-partnership:before {
+  content: "\e96f";
+  color: #b7b4b4;
+}
+.icon-recently-played:before {
+  content: "\e97c";
+  color: #8c8c8c;
+}
+.icon-instant-rebate:before {
+  content: "\e970";
+  color: #b7b4b4;
+}
+.icon-address:before {
+  content: "\e971";
+  color: #b7b4b4;
+}
+.icon-daily-check-in-promo:before {
+  content: "\e972";
+  color: #b7b4b4;
+}
+.icon-sign-in-task:before {
+  content: "\e973";
+  color: #b7b4b4;
+}
+.icon-check-in-coin .path1:before {
+  content: "\e974";
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path2:before {
+  content: "\e975";
+  margin-left: -1em;
+  color: rgb(255, 240, 179);
+}
+.icon-check-in-coin .path3:before {
+  content: "\e976";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-check-in-coin .path4:before {
+  content: "\e977";
+  margin-left: -1em;
+  color: rgb(242, 138, 0);
+}
+.icon-check-in-coin .path5:before {
+  content: "\e978";
+  margin-left: -1em;
+  color: rgb(219, 88, 0);
+}
+.icon-check-in-coin .path6:before {
+  content: "\e979";
+  margin-left: -1em;
+  color: rgb(188, 76, 0);
+}
+.icon-check-in-coin .path7:before {
+  content: "\e97a";
+  margin-left: -1em;
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path8:before {
+  content: "\e97b";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-badge:before {
+  content: "\e97d";
+  color: #b7b4b4;
+}
+.icon-bank-card:before {
+  content: "\e97e";
+  color: #b7b4b4;
+}
+.icon-circle-down:before {
+  content: "\e97f";
+  color: #b7b4b4;
+}
+.icon-circle-up:before {
+  content: "\e980";
+  color: #b7b4b4;
+}
+.icon-security-id:before {
+  content: "\e981";
+  color: #b7b4b4;
+}
+.icon-double-right-arrow:before {
+  content: "\e982";
+  color: #b7b4b4;
+}
+.icon-exchange:before {
+  content: "\e983";
+  color: #b7b4b4;
+}
+.icon-link:before {
+  content: "\e984";
+  color: #b7b4b4;
+}
+.icon-minus:before {
+  content: "\e985";
+  color: #b7b4b4;
+}
+.icon-profile:before {
+  content: "\e986";
+  color: #b7b4b4;
+}
+.icon-outline-circle-back:before {
+  content: "\e987";
+  color: #b7b4b4;
+}
+.icon-prestigious:before {
+  content: "\e988";
+  color: #b7b4b4;
+}
+.icon-question-circle:before {
+  content: "\e989";
+  color: #b7b4b4;
+}
+.icon-specific-background:before {
+  content: "\e98a";
+  color: #b7b4b4;
+}
+.icon-statement:before {
+  content: "\e98b";
+  color: #b7b4b4;
+}
+.icon-trophy:before {
+  content: "\e98c";
+  color: #b7b4b4;
+}
+.icon-favourite:before {
+  content: "\e98d";
+  color: #ff0b0b;
+}
+.icon-user:before {
+  content: "\e98e";
+  color: #b7b4b4;
+}
+.icon-verify-email:before {
+  content: "\e98f";
+  color: #b7b4b4;
+}
+.icon-security-mobile:before {
+  content: "\e990";
+  color: #b7b4b4;
+}
+.icon-wallet-restore:before {
+  content: "\e991";
+  color: #b7b4b4;
+}
+.icon-upgrade-bonus:before {
+  content: "\e992";
+  color: #b7b4b4;
+}
+.icon-weekly-bonus:before {
+  content: "\e993";
+  color: #b7b4b4;
+}
+.icon-holiday-bonus:before {
+  content: "\e994";
+  color: #b7b4b4;
+}
+.icon-birthday-bonus:before {
+  content: "\e995";
+  color: #b7b4b4;
+}
+.icon-month-bonus:before {
+  content: "\e996";
+  color: #b7b4b4;
+}
+.icon-vip-gift:before {
+  content: "\e997";
+  color: #b7b4b4;
+}
+.icon-daily-aid-bonus:before {
+  content: "\e998";
+  color: #b7b4b4;
+}
+.icon-circle-next:before {
+  content: "\e999";
+  color: #b7b4b4;
+}
+.icon-login:before {
+  content: "\e99a";
+  color: #b7b4b4;
+}
+.icon-submit:before {
+  content: "\e99b";
+  color: #b7b4b4;
+}
+.icon-verify:before {
+  content: "\e99c";
+  color: #b7b4b4;
+}
+.icon-send:before {
+  content: "\e99d";
+  color: #b7b4b4;
+}
+.icon-bank-acc-number:before {
+  content: "\e99e";
+  color: #b7b4b4;
+}
+.icon-signup:before {
+  content: "\e99f";
+  color: #b7b4b4;
+}
+.icon-claimed:before {
+  content: "\e9a0";
+  color: #757575;
+}
+.icon-no-record:before {
+  content: "\e9a1";
+  color: #b7b4b4;
+}
+.icon-bet-commission:before {
+  content: "\e9a2";
+  color: #b7b4b4;
+}
+.icon-thai-currency:before {
+  content: "\e9a3";
+  color: #b7b4b4;
+}

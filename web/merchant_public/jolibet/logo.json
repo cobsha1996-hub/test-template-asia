@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/jolibet/img/logo-4_anvrs.png?v=1",
+        "logo_dark": "/jolibet/img/logo-black.png?v=1",
+        "logo_app": "/jolibet/img/logo-4_anvrs.png?v=1",
+        "aspect_ratio": "50%"
+    }
+}

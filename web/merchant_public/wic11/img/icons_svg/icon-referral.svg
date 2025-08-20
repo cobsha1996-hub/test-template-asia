@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28">
+	<title>referral</title>
+	<defs>
+		<image  width="26" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAZCAMAAAAYAM5SAAAAAXNSR0IB2cksfwAAAO1QTFRFAAAAn4//oI//oI//oY//oY7/oY7/oI//oY//n4//oo//oI//oY7/oo//n4//n4//oI//oY7/oY7/oY7/oY//oY7/n4//qvT0rPLyqvPzr///qvHzq/Hyq/DxrPLyoI7/q/Hxr/f3oI//qvDyq/Hxqe7yp9H2psj4q/DxoZz/qvDxqvHyn4//oI//qvDyqvDxqvDxqvHyq/Hzn47/n43/oY7/n4//oI7/oI7/oI7/psX4qvLyqu/xoqb9oI3/oI7/oI//oY7/qOb0qezyquzyn4//oI7/q/HyoY7/nIz/oI7/oI7/oI//oY7/oo7/7WMeZwAAAE90Uk5TAFCf7//Q4M9/MHDfoGAQIL+wb8CAkEAwXz8QkP/vUPBwII/QgMSmcOCI8f99i6/w3Mt/pYCH5env9a9g4s7u6MNqW/fokPig9h/msq9fP56SAtUAAAGSSURBVHicXZJNT8JAEIZn2LbQTSlgayF4wASjJz2YGA/cTDz4gz14h6h3YzyYIH6gFhBaoFD65XbbCjKX7s7TmX333UFIA3mEBHGRZZIPjfM2W5Q8n7qLNVJzGFrwVy8qPxlSXeLARqiLIEyQ6kpT+B8aDjnahcEWAXVZNhkyJqs0UWVS+snSGHsMVfy03R7GV3hNWxITodFLNvs+lyV0+a4YzRDLY5CjejdqujxXeKa1iW+rlR7qMDTkAVmKO0lxZObnulWwRQ/1USSRBdPUSDyg/RkA+18jWBFNIT5F0+cxUfCdqTKCEUO64/CqgJQVhOVsmmNVlA41Jz4LxUN8E0iVO/81OEE0x7a0Qtn38Cz2fa50AOq0huhJeA8sDVKrTS24wIdvLqMlP/aZQ0efQ4RLvLOhTlbfqV0HzRum4/TWQrjCjgWtl4/M2rr6xNSfX8fOF6XRtvOyMbb5UypOuEUCdp1kABQhtDcIiuy1srGhvuJnsDQlAvcsnahSoB1jvG7Po3z6frhuo0UAbhhlYwi/BXePT+HjZwAAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="1" y="2"/>
+</svg>

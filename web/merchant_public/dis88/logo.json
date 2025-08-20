@@ -1,0 +1,24 @@
+{
+    "default": {
+        "logo_light": "/dis88/img/dis88_logo.png?v=1",
+        "logo_dark": "/dis88/img/dis88_logo.png?v=1",
+        "logo_app": "/dis88/img/dis88_logo.png?v=1",
+        "logo_custom": "/dis88/img/en-new-logo.png?v=1",
+        "aspect_ratio": "50%"
+    },
+    "MYR": {
+        "logo_light": "/dis88/img/dis88_logo.png?v=1",
+        "logo_dark": "/dis88/img/dis88_logo.png?v=1",
+        "logo_app": "/dis88/img/dis88_logo.png?v=1",
+        "logo_custom": "/dis88/img/en-new-logo.png?v=1",
+        "aspect_ratio": "50%",
+        
+        "zh": {
+            "logo_light": "/dis88/img/dis88_logo.png?v=1",
+            "logo_dark": "/dis88/img/dis88_logo.png?v=1",
+            "logo_app": "/dis88/img/dis88_logo.png?v=1",
+            "logo_custom": "/dis88/img/zh-new-logo.png?v=1",
+            "aspect_ratio": "50%"
+        }
+    }
+}

@@ -1,0 +1,215 @@
+@tailwind base;
+
+@layer base {
+	:root {
+    --body: #222121;
+    --content: #222121;
+    --content-light: #222121;
+    --content-light-2: #313030;
+		--primary: #9F00FB;
+    --secondary: #242424;
+    --primary-outline: #9F00FB;
+    --primary-light: #FFDA7E;
+    --text-base: #FFF;
+    --text-light: #FFF;
+    --line: #5F5F5F;
+    --danger: #ff0000;
+    --logo-light: '';
+    --logo-dark: '';
+    --logo-app: '';
+    --aspect-ratio: '';
+	}
+}
+
+:root {
+  --bg-main: linear-gradient(180deg, #9F00FB 0%, #240BFD 100%);
+  --bg-main-2: linear-gradient(114deg, #9F00FB 0%, #240BFD 100%);
+  --bg-main-top: linear-gradient(180deg, #9F00FB 0%, #240BFD 100%);
+  --shadow-main: 0px 0px 10px 3px var(--primary);
+  --shadow-main-hover: 0px 12px 10px -6px rgb(249 187 31 / 53%);
+  --filter-black: invert(0%) sepia(0%) saturate(7470%) hue-rotate(272deg) brightness(108%) contrast(108%);
+  --filter-primary: invert(50%) sepia(50%) saturate(10000%) hue-rotate(360deg) brightness(100%) contrast(100%);
+  --color-stop-1: #9301FB;
+  --color-stop-2: #340AFD;
+  --progress-stroke-style: #313030;
+  --progress-fill-style: #222121;
+  --progress-text-color: #FFFFFF;
+}
+
+/* status color */
+/* check main.css .status-text and .status-bg */
+/* announcement modal */
+:root {
+  --status-red: #E94951;
+  --status-green: #6CB943;
+  --status-grey: #939698;
+  --status-yellow: #FFC84D;
+  --status-blue: #0093FF;  
+  
+  --status-red-bg: rgb(255 255 255 / 100%);
+  --status-yellow-bg: rgb(199 150 87 / 100%);
+  --status-green-bg: rgb(87 149 65 / 50%);
+  --status-blue-bg: rgb(62 118 247 / 50%);
+
+  --header-text-color: #FFF;
+  --topbar-menu-bg: #1A1A1A;
+  --topbar-menu-item-hover: #9F00FB;
+  --topbar-text-color: #8f99a3;
+  --topbar-text-color-active: #FFFFFF;
+  --topbar-img-filter: unset;
+  --topbar-img-filter-active: brightness(0) invert(1);
+  --footer-top-color: #3C3C3C;
+  --footer-bottom-color: #272727;
+  --gamepage-bg: #222121;
+  --mobile-menu-icon-filter: unset;
+  --mobile-menu-icon-filter-active: brightness(0) invert(1);
+  --header-bg: #222121;
+  --marquee-bg: #000000;
+  --content-bg: #222121;
+  --content-text: #FFFFFF;
+  
+  --sidepanel-header-bg: #212122;
+  --sidepanel-bg: #151515;
+  --sidepanel-btn-bg: #262828;
+  --sidebar-btn-bg: #313030;
+  --sidebar-btn2-bg: #303030;
+  --sidebar-btn-bg-active: var(--bg-main);
+  /* --tab-game-bg: #DDEFFB; */
+  --tab-game-bg: #313030;
+  --tab-game-bg-triangle: #799BC0;
+  --menu-nav-bg: #212122;
+  --game-menu-bg: #212122;
+  --game-search-bg: #212122;
+  --game-search-icon-color: #DDEFFB;
+  --game-search-input-color: #5F5F5F;
+  --game-tab-menu-bg: #212122;
+  --game-tab-btn-border: #DEDEDE;
+  --game-tab-btn-bg-active: #9F00FB;
+  --sidebar-btn-arrow-bg: #42444B;
+  --sidebar-btn-arrow-color: #FFFFFF;
+  --game-container-bg: #222121;
+
+  --auth-modal-bg: #222121;
+  --auth-modal-header-bg: var(--auth-modal-bg);
+  --auth-input-wrapper-bg: #222121;
+  --auth-input-wrapper-border-color: var(--line);
+
+  --ms-diary-bg: #313030;
+  --ms-diary-border-color: #313030;
+  --ms-diary-text-head-color: #FFF;
+  --ms-diary-text-color: #FFF;
+  --ms-diary-box-bg: #222121;
+  --ms-diary-box-border-color: var(--line);
+  --ms-diary-box-green-bg: #13A3001A;
+  --ms-diary-box-green-border-color: #B3DEAE;
+  --ms-diary-box-gold-bg: #392620;
+  --ms-diary-box-gold-border-color: #FD4C19;
+
+  --table-odd-bg: #222121;
+  --table-even-bg: #313030;
+
+  --announcement-active: linear-gradient(180deg, #9F00FB 0%, #240BFD 100%);
+  --announcement-border: #5F5F5F;
+  --announcement-active-text: #FFFFFF;
+  --announcement-text: #FFFFFF;
+  --announcement-close-modal: #ffffff;
+
+  --vip-reward-card: #EDEDED;
+  --vip-reward-title : #fff;
+  --vip-reward-desc : #9F00FB;
+
+  --mission-progress : var(--bg-main);
+  --mission-progress-border : transparent;
+  --mission-progress-bg: #3C3C3C;
+  --mission-calendar-header : #5F5F5F;
+
+  --bg-save-icon-fill: #9F00FB;
+  --bg-exit-icon-fill: none;
+  --bg-edit-icon-fill: var(--bg-save-icon-fill);
+
+  --reg-step-text-color: #222121;
+  --reg-step-active-text-color: #fff;
+  --reg-step-bg-color: #5F5F5F;
+  --reg-step-active-bg-color: #9F00FB;
+  --reg-success-box-bg:#313030;
+  --reg-success-box-text: #FFF;
+
+  --game-provider-btn: #1D1D1D;
+  --game-provider-btn-active: #9F00FB;
+
+  --category-btn: #A5A5A5;
+  --category-btn-active: #9F00FB;
+  --category-svg-active: var(--primary);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-bg: #222121;
+  }
+}
+/* 
+html.dark {
+  --body: #181F21;
+  --content: #262E32;
+  --primary: #67e8f9;
+  --text-base: #f1f5f9;
+} */
+
+/* inputs */
+:root {
+    --o-primary: #9F00FB;
+    --o-primary-light: #FFDA7E;
+    --o-padding: 0.5em 0.875em;
+    --o-border-radius: 5px;
+    --o-border-width: 1px;
+    /* --o-border-color: #94a3b8; */
+    --o-border-color: var(--line);
+    --o-bg: #222121;
+    --o-text: #FFF;
+    --o-shadow: none;
+    /* --o-shadow-focus: 0px 1px 2px 1px #2b32b2b3; */
+    --o-shadow-focus: none;
+    --o-select-arrow: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23444' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    --o-disabled: #313030;
+    --o-disabled2: #3C3C3C;
+
+
+    /* Checkbox */
+    --checbox-bg: #fff;
+    --checkbox-border-radius: 2px;
+    --checkbox-border-color: #94a3b8;
+    --checkbox-label-color: #fff;
+    --tick-color: #fff;
+    --switch-thumb: #94a3b8;
+    --switch-thumb-checked: #fff;
+
+    /* OptionsWrapper */
+    --o-dropdown-bg: #222121;
+    --o-dropdown-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+
+    /* Select */
+    --o-option-input-bg: #222121;
+    --o-option-selected-bg: #9F00FB;
+    --o-option-hover-bg: #9F00FB;
+    --o-option-selected-text: #FFF;
+
+    /* DatePicker */
+    --o-text-light: #FFF;
+    --o-date-selected-text: #FFF;
+    --o-date-selected-bg: #9F00FB;
+
+    /* Phone Input */
+    --o-phone-bg: transparent;
+}
+/* 
+html.dark {
+    --o-border-color: #94a3b8;
+    --o-bg: #1F252A;
+    --o-border-color: transparent;
+    --o-text: #f1f5f9;
+
+    --checbox-bg: #232227;
+    --checkbox-border-color: transparent;
+
+    --o-dropdown-bg: #1F252A;
+} */

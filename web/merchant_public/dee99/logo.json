@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/dee99/img/logo.png?v=1",
+        "logo_dark": "/dee99/img/logo-black.png?v=1",
+        "logo_app": "/dee99/img/logo-download-mobile.png?v=1",
+        "aspect_ratio": "40%"
+    }
+}

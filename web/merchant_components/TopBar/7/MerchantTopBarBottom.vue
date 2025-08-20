@@ -1,0 +1,697 @@
+<template>
+	<div ref="wrapper" class="flex items-center topbar_menu h-[45px] px-5 justify-between">
+		<div class="overflow-hidden flex items-center">
+			<div ref="menuRef" class="inline-flex items-center" :class="loaded ? '' : 'opacity-0'">
+				<div ref="menuItemRef" v-for="m in menuList" :key="m.type" class="flex-shrink-0 flex items-center">
+					<button v-if="m.type == 'redeem_code'" @click="mainStore.redeemCodeModal = true" class="topbar_menu_item gap-2">
+						<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-redeem.png`)" alt="icon-redeem">
+						<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-redeem.svg`)" alt="icon-redeem">
+						<i v-else class="text-[25px]" :class="`icon-redeemption-code`"></i>
+						{{ $t('redeem_code') }}
+						<div class="w-[25px] h-[25px] relative overflow-hidden">
+							<img v-if="config.public.MERCHANT == 'dis88'" class="redeem_code_hot_gif" draggable="false" src="/img/icons/hot_gif.gif" alt="hot_gif" />
+							<img v-else class="w-[25px] mx-auto" :src="`${config.public.COMMON_BUCKET}web_asset/hot.png`">
+						</div>
+					</button>
+					<a v-else-if="m.type == 'affiliate'" :href="m.url" class="topbar_menu_item gap-2">
+						<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-affiliate.png`)" alt="icon-affiliate">
+						<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-affiliate.svg`)" alt="icon-affiliate">
+						<i v-else class="text-[25px]" :class="`icon-affiliate`"></i>
+						{{ m.message }}
+					</a>
+					<a v-else-if="m.external && m.external == true" :href="m.url" class="topbar_menu_item gap-2">
+						<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-${m.type}.png`)" :alt="`icon-${m.type}`">
+						<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-${m.type}.svg`)" :alt="`icon-${m.type}`">
+						<i v-else class="text-[25px]" :class="`icon-${m.type}`"></i>
+						{{ m.message }}
+					</a>
+					<a v-else-if="m.type == 'jackpot'" target=”_blank” :href="m.url" class="topbar_menu_item gap-2">
+						<i class="text-[25px]" :class="`icon-jackpot`"></i>
+						{{ m.message }}
+					</a>
+					<NuxtLink v-else :to="localePath(m.url)" class="topbar_menu_item gap-2" :class="(m.type != 'home' && route.path.indexOf(m.url) > -1) ? 'router-link-active' : ''">
+						<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-${m.type}.png`)" :alt="`icon-${m.type}`">
+						<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-${m.type}.svg`)" :alt="`icon-${m.type}`">
+						<i v-else class="text-[25px]" :class="`icon-${m.type}`"></i>
+						{{ m.message }}
+					</NuxtLink>
+					<div v-if="providerDropdownList[m.type]" class="topbar_menu_item_dropdown">
+						<div class="container flex justify-center items-center">
+							<div v-if="mainStore.loadingGame" class="loading_bg">
+								<Spinner></Spinner>
+							</div>
+							<template v-for="p in providerDropdownList[m.type]" :key="p.id">
+								<button @click="playGame(p)" v-if="m.type == 'sport' || m.type == 'live' || m.type == 'esport' || m.type == 'cockfight' || m.type == 'cricket'" class="topbar_menu_item_dropdown_btn">
+									<img class="dd_img" :src="getGameImage(p.providerName, m.type)" :alt="`${m.type}_${p.providerName}`"/> 
+									<img class="topbar_menu_item_dropdown_btn_provider" :src="getProviderLogo(p.providerName)" :alt="`${p.providerName}`"/>
+								</button>
+								<button v-else @click="goSelectedProviverPage(m.url, p.providerName)" class="topbar_menu_item_dropdown_btn">
+									<img class="dd_img" :src="getGameImage(p.providerName, m.type)" :alt="`${m.type}_${p.providerName}`"/> 
+									<img class="topbar_menu_item_dropdown_btn_provider" :src="getProviderLogo(p.providerName)" :alt="`${p.providerName}`"/>
+								</button>
+
+								<!-- <NuxtLink v-else :to="localePath(`${m.url}/${p.providerName}`)" class="topbar_menu_item_dropdown_btn">
+									<img class="dd_img" :src="getGameImage(p.providerName, m.type)" :alt="`${m.type}_${p.providerName}`"/> 
+									<img class="topbar_menu_item_dropdown_btn_provider" :src="getProviderLogo(p.providerName)" :alt="`${p.providerName}`"/>
+								</NuxtLink> -->
+							</template>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="flex items-center relative">
+			<NuxtLink v-if="['changwin9', 'uf9'].includes(config.public.MERCHANT)" :to="localePath('/promotions')" class="topbar_menu_item z-10" ref="promoBtnRef">
+				<div class="flex items-center justify-center p-1 rounded-md mr-2 z-[1] topbar-promo-btn">
+					<svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                        <path class="fill-white" d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A2.968 2.968 0 0 1 3 2.506V2.5zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43a.522.522 0 0 0 .023.07zM9 3h2.932a.56.56 0 0 0 .023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0V3zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7h6zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9H2.5z"/>
+                    </svg>
+				</div>
+				{{$t("promotions")}}
+			</NuxtLink>
+			<NuxtLink v-else :to="localePath('/promo-center')" class="topbar_menu_item z-10" ref="promoBtnRef">
+				<div class="flex items-center justify-center p-1 rounded-md mr-2 z-[1] topbar-promo-btn">
+					<svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                        <path class="fill-white" d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A2.968 2.968 0 0 1 3 2.506V2.5zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43a.522.522 0 0 0 .023.07zM9 3h2.932a.56.56 0 0 0 .023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0V3zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7h6zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9H2.5z"/>
+                    </svg>
+				</div>
+				{{$t("promotions")}}
+			</NuxtLink>
+			<div :class="menuDropdownList.length < 1 ? 'absolute top-0 right-0' : 'block'">
+				<Dropdown :width="190" :class="menuDropdownList.length > 0 ? '' : 'opacity-0'" ref="dropdown">
+					<template v-slot:head>
+						<button ref="moreRef" type="button" class="topbar_bottom_btn">{{$t("more")}}</button>
+					</template>
+					<template v-slot:body>
+						<div class="topbar_bottom_dropdown_box_bg">
+							<div v-for="m in menuDropdownList" :key="m.id">
+								<button v-if="m.type == 'redeem_code'" @click="mainStore.redeemCodeModal = true" class="topbar_menu_dropdown_item gap-2">
+									<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-redeem.png`)" alt="icon-redeem">
+									<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-redeem.svg`)" alt="icon-redeem">
+									<i v-else class="text-[25px]" :class="`icon-redeemption-code`"></i>
+									{{ $t('redeem_code') }}
+									<div class="w-[25px] h-[25px] relative overflow-hidden">
+										<img v-if="config.public.MERCHANT == 'dis88'" class="redeem_code_hot_gif" draggable="false" src="/img/icons/hot_gif.gif" alt="hot_gif" />
+										<img v-else class="w-[25px] mx-auto" :src="`${config.public.COMMON_BUCKET}web_asset/hot.png`">
+									</div>
+								</button>
+								<a v-else-if="m.type == 'affiliate'" :href="m.url" class="topbar_menu_dropdown_item gap-2">
+									<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-affiliate.png`)" alt="icon-affiliate">
+									<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-affiliate.svg`)" alt="icon-affiliate">
+									<i v-else class="text-[25px]" :class="`icon-affiliate`"></i>
+									{{ m.message }}
+								</a>
+								<a v-else-if="m.external && m.external == true" :href="m.url" class="topbar_menu_dropdown_item gap-2">
+									<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-${m.type}.png`)" :alt="`icon-${m.type}`">
+									<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-${m.type}.svg`)" :alt="`icon-${m.type}`">
+									<i v-else class="text-[25px]" :class="`icon-${m.type}`"></i>
+									{{ m.message }}
+								</a>
+								<a v-else-if="m.type == 'jackpot'" target=”_blank” :href="m.url" class="topbar_menu_dropdown_item gap-2">
+									<i class="text-[25px]" :class="`icon-jackpot`"></i>
+									{{ m.message }}
+								</a>
+								<NuxtLink v-else :to="localePath(m.url)" class="topbar_menu_dropdown_item gap-2" :class="(m.type != 'home' && route.path.indexOf(m.url) > -1) ? 'router-link-active' : ''" @click="closeDropdown">
+									<img v-if="config.public.MENU_ICON_TYPE == '3'" class="w-[25px]" :src="$pub(`/img/icons_png/icon-${m.type}.png`)" :alt="`icon-${m.type}`">
+									<img v-else-if="config.public.MENU_ICON_TYPE == '2'" class="w-[25px]" :src="$pub(`/img/icons_svg/icon-${m.type}.svg`)" :alt="`icon-${m.type}`">
+									<i v-else class="text-[25px]" :class="`icon-${m.type}`"></i>
+									{{ m.message }}
+								</NuxtLink>
+							</div>
+						</div>
+					</template>
+				</Dropdown>
+			</div>
+		</div>
+	</div>
+</template>
+
+<script setup>
+const route = useRoute()
+const config = useRuntimeConfig();
+const { t, locale, locales } = useI18n()
+const { $pub, $getCurrency, $categoryName } = useNuxtApp()
+const localePath = useLocalePath()
+const userStore = useUserStore()
+const gamesStore = useGamesStore();
+const loaded = ref(false);
+const dashboardStore = useDashboardStore();
+const menuStore = useMenuStore();
+const menuList = ref([]);
+const menuDropdownList = ref([]);
+const wrapper = ref();
+const menuRef = ref();
+const menuItemRef = ref();
+const moreRef = ref();
+const promoBtnRef = ref();
+
+const partnershipStore = usePartnershipStore();
+const partnershipBtn = computed(() => {
+    if (dashboardStore.ready && dashboardStore.data && dashboardStore.data.currency && partnershipStore.ready && partnershipStore.settings && partnershipStore.settings[dashboardStore.data.currency] && partnershipStore.settings[dashboardStore.data.currency].display_sidebarmenu !== null) {
+        return partnershipStore.settings[dashboardStore.data.currency].display_sidebarmenu
+    } else {
+        return null;
+    }
+})
+
+const getGameImage = (p, type) => {
+	if (p) {
+		return `${config.public.COMMON_BUCKET}game/games/${type}/${p.toUpperCase()}/DD.png`;
+	} else {
+		return $pub('/img/logo.png');
+	}
+}
+
+const getProviderLogo = (p) => {
+	if (p) {
+		if (config.public.MERCHANT == "8mbets" && dashboardStore.data.currency == "BDT"  && p == "SABA") {
+			return `${config.public.COMMON_BUCKET}game/provider-dropdown/SABA_CRICKET.png`;
+        } else {
+            return `${config.public.COMMON_BUCKET}game/provider-dropdown/${p.toUpperCase()}.png`;
+        }
+		
+	} else {
+		return $pub('/img/logo.png');
+	}
+}
+
+const compileItemWidth = () => {
+	loaded.value = false;
+	for (let i = 0; i < menuItemRef.value.length; i++) {
+		menuList.value[i].width = menuItemRef.value[i].clientWidth;
+	}
+	loaded.value = true;
+}
+
+const compileList = () => {
+	const wrapperWidth = wrapper.value.clientWidth;
+	const moreButtonWidth = moreRef.value.clientWidth;
+	const promoButtonWidth = promoBtnRef.value.$el.clientWidth;
+
+	const menuListWidth = wrapperWidth - moreButtonWidth - promoButtonWidth - 20; // 20px promoBtn padding right
+	let loopWidth = 0;
+	let overlapIndex = -1;
+	for (let j = 0; j < menuDropdownList.value.length; j++) {
+		menuList.value.push(menuDropdownList.value[j]);
+	}
+	menuDropdownList.value = []
+	for (let i = 0; i < menuList.value.length; i++) {
+		loopWidth += (menuList.value[i].width + 8) // 0.5rem gap;
+		if (loopWidth > menuListWidth) {
+			overlapIndex = i;
+			break
+		}
+	}
+	if (overlapIndex >= 0) {
+		menuDropdownList.value = menuList.value.splice(overlapIndex);
+	}
+}
+
+const defaultCurrency = ref('');
+const dropdown = ref();
+const closeDropdown = (e) => {
+	dropdown.value.close();
+}
+
+const buildMenuList = () => {
+	menuList.value = [
+		{
+			cat_id: "",
+			message: t("home"),
+			type: "home",
+			width: 0,
+			url: "/"
+		}
+	];
+
+	if (menuStore.data.game_category[locale.value]) {
+		Object.values(menuStore.data.game_category[locale.value]).forEach(m => {
+			menuList.value.push({
+				cat_id: m.cat_id,
+				message: m.message,
+				type: m.type,
+				width: 0,
+				url: `/${m.type}`
+			});
+		})
+	}
+
+	if (['pokiesroad'].includes(config.public.MERCHANT) ) {
+		if (userStore.loggedIn) {
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("referral"),
+					type: "referral",
+					width: 0,
+					url: "/referral-user"
+				}
+			);
+		}else{
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("referral"),
+					type: "referral",
+					width: 0,
+					url: "/referral"
+				}
+			);
+		}
+	}
+
+	if (dashboardStore.ready && menuStore.data?.reward[dashboardStore.data?.currency]?.top.indexOf('predictor') > -1) {
+        menuList.value.push({
+			cat_id: "",
+			message: t("predictor"),
+			type: "predictor",
+			width: 0,
+			url: `/football-prediction`
+        })
+    }
+
+	if (config.public.MERCHANT == 'jolibet') {
+		menuList.value.push(
+			{
+				cat_id: "",
+				message: t("jackpot"),
+				type: "jackpot",
+				width: 0,
+				url: "https://www.jolibet.io/jackpot/"
+			}
+		);
+	}
+
+	if (['jw8','dis88','champ191'].includes(config.public.MERCHANT) && ['MYR','SGD'].includes(defaultCurrency.value)) {
+		if (menuStore.data.reward[defaultCurrency.value].top) {
+			var shortcutPath = menuStore.data.reward[dashboardStore.data.currency].top;
+			var vipPath = shortcutPath.find(obj => obj == 'vip');
+			if (vipPath) {
+				menuList.value.push(
+					{
+						cat_id: "",
+						message: t("vip"),
+						type: "vip",
+						width: 0,
+						url: "/vip"
+					}
+				);
+			}
+		}
+	}
+
+	if (config.public.MERCHANT == 'jaya11') {
+		if (menuStore.data && menuStore.data.reward && menuStore.data.reward[defaultCurrency.value] && menuStore.data.reward[defaultCurrency.value].top) {
+			var shortcutPath = menuStore.data.reward[dashboardStore.data.currency].top;
+			var vipPath = shortcutPath.find(obj => obj == 'vip');
+			if (vipPath) {
+				menuList.value.push(
+					{
+						cat_id: "",
+						message: t("vip"),
+						type: "vip",
+						width: 0,
+						url: "/vip"
+					}
+				);
+			}
+		}
+	}
+
+	if (partnershipBtn.value) {
+		menuList.value.push({
+			cat_id: "",
+			message: t("partnership"),
+			type: "partnership",
+			width: 0,
+			url: "/partnership"
+		});
+	}
+
+	if (config.public.MERCHANT == 'speedau2') {
+		if (config.public.MERCHANT != 'dee99' && config.public.MERCHANT != 'peso88') {
+			var checkAff = config.public.AFFILIATE_URL[locale.value.split('-')[1] || ''];
+			if (checkAff) {
+				menuList.value.push(
+					{
+						cat_id: "",
+						message: t("affiliate"),
+						type: "affiliate",
+						width: 0,
+						url: `${config.public.AFFILIATE_URL[locale.value.split('-')[1] || '']}${locale.value}`
+					}
+				);
+			}
+		}
+
+		if (
+			(config.public.DOWNLOAD_URL_ANDROID && config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]]) ||
+			(config.public.DOWNLOAD_URL_IOS && config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]])
+		) {
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("app"),
+					type: "download",
+					width: 0,
+					url: "/app"
+				}
+			);
+		}
+	} else {
+		if (
+			(config.public.DOWNLOAD_URL_ANDROID && config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]]) ||
+			(config.public.DOWNLOAD_URL_IOS && config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]])
+		) {
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("app"),
+					type: "download",
+					width: 0,
+					url: "/app"
+				}
+			);
+		}
+		if (!['deep99','peso88','fastpokies','pokiesroad'].includes(config.public.MERCHANT)) {
+			var checkAff = config.public.AFFILIATE_URL[locale.value.split('-')[1] || ''];
+
+			if (seoStore.domain.includes('66mkt.me')) {
+				checkAff = "https://aff.66mkt.me/"
+			}
+			if (seoStore.domain.includes('66mkt.pro')) {
+				checkAff = "https://aff.66mkt.pro/"
+			}
+			if (seoStore.domain.includes('66mkt.xyz')) {
+				checkAff = "https://aff.66mkt.xyz/"
+			}
+			if (seoStore.domain.includes('66mkt.lol')) {
+				checkAff = "https://aff.66mkt.lol/"
+			}
+			if (seoStore.domain.includes('66thb.net')) {
+				checkAff = "https://aff.66thb.net/"
+			}
+			
+			if (seoStore.domain.includes('5codgame.com')) {
+				checkAff = "https://aff.5codgame.com/"
+			}
+			if (checkAff) {
+				menuList.value.push(
+					{
+						cat_id: "",
+						message: t("affiliate"),
+						type: "affiliate",
+						width: 0,
+						url: `${checkAff}${locale.value}`
+					}
+				);
+			}
+		}
+	}
+
+	if (['fastpokies'].includes(config.public.MERCHANT) ) {
+		if (userStore.loggedIn) {
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("referral"),
+					type: "referral",
+					width: 0,
+					url: "/referral-user"
+				}
+			);
+		}else{
+			menuList.value.push(
+				{
+					cat_id: "",
+					message: t("referral"),
+					type: "referral",
+					width: 0,
+					url: "/login"
+				}
+			);
+		}
+	}
+
+	
+	if (userStore.loggedIn) {
+		menuList.value.push({
+			cat_id: "",
+			message: t("redeem_code"),
+			type: "redeem_code",
+			width: 0,
+			url: "/"
+		})
+	}
+
+	if (dashboardStore.ready && dashboardStore.data && dashboardStore.data.currency && menuStore.data && menuStore.data.blog && menuStore.data.blog[dashboardStore.data.currency] && menuStore.data.blog[dashboardStore.data.currency] == 1) {
+		menuList.value.push({
+			cat_id: "",
+			message: t("blog"),
+			type: "blog",
+			width: 0,
+			url: `/blog`
+		});
+	}
+}
+
+
+const providerStore = useProviderStore()
+const providerDropdownList = computed(() => {
+	if (providerStore.ready && providerStore.data) {
+		let buildObject = {}
+		Object.keys(providerStore.data).forEach(function(e){
+			buildObject[e] = []
+			if (gamesStore[e] && gamesStore[e].ready) {
+				Object.keys(gamesStore[e].list).forEach(function(p){
+					if (buildObject[e].length > 6) {
+						return;
+					}
+					if (p != 'ALL') {
+						var findProvider = providerStore.data[e].find(obj => obj.providerName.toUpperCase() == p)
+						if (findProvider) {
+							buildObject[e].push(findProvider)
+						}
+					}
+				})
+			}
+			
+			var totalGame = [];
+			if (providerStore.data[e] && gamesStore.appGameList && gamesStore.appGameList.length > 0  && e != 'egames') {
+				var arrayAPP = providerStore.data[e].filter(obj => obj.mobile_status == '1');
+				for (let i = 0; i < arrayAPP.length; i++) {
+					totalGame.push(arrayAPP[i]);
+				}
+			}
+			if (buildObject[e].length < 7) {
+				buildObject[e] = [...buildObject[e], ...totalGame];
+			}
+		})
+		return buildObject
+	}
+	return []
+})
+
+
+const mainStore = useMainStore()
+
+const playGame = (e) => {
+    var game = {
+        provider_name: e.providerName,
+        currency: defaultCurrency.value,
+        provider_id: e.id,
+        game_id: e.game_id,
+        maintenance: null
+    }
+    gamesStore.playGame(game);
+}
+
+const router = useRouter()
+const seoStore = useSeoStore()
+const goSelectedProviverPage = (url, providerName) => {
+	router.push(localePath(`${url}/${providerName}`));
+}
+
+
+const initMenu = () => {
+	if (!menuRef.value) return
+	if (menuRef.value.clientWidth > 0) {
+		compileItemWidth()
+		menuDropdownList.value = [];
+		compileList()
+		window.addEventListener('resize', compileList);
+	}
+	else {
+		setTimeout(() => {
+			initMenu()
+		}, 300)
+	}
+}
+
+watchEffect(() => {
+	if(menuStore.ready && dashboardStore.ready && dashboardStore.data?.currency) {
+		defaultCurrency.value = dashboardStore.data.currency;
+		buildMenuList();
+		nextTick(() => {
+			initMenu()
+		})
+	}
+}, {
+	flush: 'post'
+})
+
+onBeforeUnmount(() => {
+	window.removeEventListener('resize', compileList);
+})
+
+const getTopBarBottom = computed(() => {
+    if (wrapper.value) {
+        return true;
+    }
+    return false;
+})
+
+watch(() => getTopBarBottom.value, (isTrue) => {
+    if (isTrue) {
+        mainStore.topbarMenuHeight = wrapper.value.clientHeight;
+    }
+})
+</script>
+
+<style scoped>
+.topbar_menu {
+	position: relative;
+	background: var(--topbar-menu-bg);
+}
+
+.topbar_menu_item {
+	display: inline-flex;
+	align-items: center;
+	font-weight: 700;
+	font-size: 14px;
+	color: var(--topbar-text-color);
+	transition: all 0.3s;
+	padding-right: 20px;
+	white-space: nowrap;
+	flex-shrink: 0;
+	text-transform: uppercase;
+	position: relative;
+}
+
+.topbar_menu_item ~ .topbar_menu_item_dropdown {
+	background-image: url("~/assets/img/dd_bg.png");
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	/* background-color: rgba(0, 0, 0, 0.7); */
+	display: flex;
+	justify-content: center;
+	overflow: hidden;
+	max-height: 0px;
+	transition: all 0.3s;
+	opacity: 0;
+}
+.isDesktop .topbar_menu_item:hover ~ .topbar_menu_item_dropdown,
+.isDesktop .topbar_menu_item_dropdown:hover {
+	max-height: 300px;
+	opacity: 1;
+}
+.isDesktop .topbar_menu_item:hover {
+	color: var(--topbar-text-color-active);
+}
+
+img.header_icon {
+	filter: var(--topbar-img-filter);
+}
+.router-link-active img.header_icon {
+	filter: var(--topbar-img-filter-active);
+}
+
+.isDesktop .topbar_menu_item:hover img.header_icon {
+	filter: var(--topbar-img-filter-active);
+}
+
+.topbar_menu_item.router-link-active {
+	color: var(--topbar-text-color-active);
+}
+
+.topbar_menu_dropdown_item {
+	display: inline-flex;
+	align-items: center;
+	font-weight: 700;
+	font-size: 14px;
+	color: #8f99a3;
+	width: 100%;
+	white-space: nowrap;
+	text-transform: uppercase;
+	padding: 10px;
+	transition: all 0.3s;
+}
+
+.topbar_menu_dropdown_item.router-link-active {
+	background-color: #EBE2FF;
+	color: #111111;
+}
+.opacity-0 {
+	opacity: 0;
+}
+
+.topbar_menu_item_dropdown_btn {
+	transition: all 0.3s;
+	background-color: transparent;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	border-bottom: 8px solid transparent;
+	width: 14%;
+	height: 300px;
+}
+
+.isDesktop .topbar_menu_item_dropdown_btn:hover {
+	background-color: rgba(255, 255, 255, 0.5);
+	border-bottom: 8px solid var(--topbar-menu-item-hover);
+}
+
+.dd_img {
+	width: 100%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.topbar_menu_item_dropdown_btn_provider {
+	width: 70%;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	bottom: 15%;
+}
+
+@media (max-width: 1800px) {
+	.topbar_menu_item_dropdown {
+		max-height: 250px;
+	}
+	.topbar_menu_item_dropdown_btn {
+		height: 250px;
+	}
+}
+
+@media (max-width: 1400px) {
+	.topbar_menu_item_dropdown {
+		max-height: 200px;
+	}
+	.topbar_menu_item_dropdown_btn {
+		height: 200px;
+	}
+}
+
+@media (max-width: 1024px) {
+	.topbar_menu_item_dropdown_btn {
+		height: 170px;
+	}
+}
+</style>

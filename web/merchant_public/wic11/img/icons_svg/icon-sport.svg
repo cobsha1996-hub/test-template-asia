@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" width="25" height="25">
+	<title>sports</title>
+	<defs>
+		<image  width="25" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAMAAADzN3VRAAAAAXNSR0IB2cksfwAAAVxQTFRFAAAAn4//oI//oY//oI//oI//oI//oI//oY7/oY7/oY//oY7/oI7/oI7/oI7/oI//oY7/n4//oY7/oY7/n4//o637q/Hyqejzpbz5n4//oI//no7/q/HyqNn1oI3/oI3/oI7/n4//opj/q+ryoY7/oI7/p9H2pML7oI//oo//o638quryqvDxqur0oZn/oY//qvT0qvDxpsL4no3/oZj/qu/xpsL4r///qOP0qOfzoI7/qOf0q/PzoZf/n4//oI7/oZb/r/f3oY7/oY7/oZb/oo//n47/qeH0oY7/oI7/oY//qef0qu3yo6/7oI//o6b9qNX2opz+oI7/oY7/q/Hzquryq+ryoI//oI7/o6/7qenzoI7/oY7/qNr1oY//oY3/qvDyoqL9quzyn43/oI//qOfzq/DxoY//oY7/psb4quzyoI7/oI7/oI7/oI//pbP7oJb/oo//oY//oY//iYnjTAAAAHR0Uk5TAFCf3/r/779Pav/gs/Cs318g/6BA0P++xzD1cbD88vfEELSI0OSmO89glv/Ph6WAMPD3V6bw8BDgarKeQMTlvvkgwPPfcM/2sPz5sub13JD2//SQf+/+/MvDq//I+H+lwP/I1Y/U4Pxv//jz/e/xrPDzw+41WmnSAAAB5UlEQVR4nGNkgAJGCPjN9gMmAKE4/7IAhf/+4fj7n5XxA0JG8A8r47/3DAwijIxAvZ+YWd5DZSQZPwg+BauT+QUk2BlfCD8Hywh+lWR8ABRRfC/0BSzPy/iI+z1IRoXx6ff/DIIfWVikmCBWCD6RvQGU0XyoAHLUHWalR+8ZDBhBxsowXpe/zsjAq874kIFB4fN1sHJzxntssq8fmVz9yMjIaXgbKKJ2BOoNfb7DDIrMUsf/MNozXgMJaO+HyQjvA3nD7AIjt+UlkMArWFg4MQBlGFyP2jDyKjEBLTW8dR8mw7YDRHkyMnKpypxmMGO8/RMqxat0EUT5bQfqUWB8c0Tyi/RLUJAwSFocfgOiud0ZnQS//gKaLPnpN98bBnNZRsaHJ0EK7BgZhf8Yg+1UVD/kz7gHyBDjPsmgfztwB9A/Qc/2gW3QNNkJpl1YNv4O3fweGAbiLDcglidsg9Dem/4x/fgKCjcG8fvIMj7770t+BIUbQ/LyqDlgodSNIDLg4knFd6J3wPHjKLroO4Ng+AHHtUCJkGMXFNmfityHxGkQMBbmMNideWPAY8w4QfLbP57nsHQQtD5+FRvYMsGfGTOk/t5HpB3NPw+4QoGJgG01c+K268ipCsgQ0j/9l9n04rv/UAEAgh+ZgYTrk/sAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

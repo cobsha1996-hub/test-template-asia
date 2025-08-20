@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/ime88/img/logo.png?v=1",
+        "logo_dark": "/ime88/img/logo-black.png?v=1",
+        "logo_app": "/ime88/img/logo-download.png?v=1",
+        "aspect_ratio": "15%"
+    }
+}

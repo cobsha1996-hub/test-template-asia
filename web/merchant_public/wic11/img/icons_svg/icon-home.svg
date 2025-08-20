@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28">
+	<title>home</title>
+	<defs>
+		<image  width="28" height="26" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAaCAMAAACTisy7AAAAAXNSR0IB2cksfwAAAFpQTFRFAAAAn4//oo//oY//n4//oI//oY7/oI7/oI//oY//oY7/n4//oI//n4//oY7/oY7/n4//oI//oY7/oI//oo//oI//oI//oY7/qvT0q/HzqvDxq/Hyq/Dxpsj4kAzc0QAAAB50Uk5TAEBg/1DvoPCfgNAQrzCQwCDPsN9wj7/gMH/w/+9wIaxOqQAAAPxJREFUeJzN0X1PgzAQBvB7SikDZMNkyRb1+38yTUw00Q0ZcGDP8hKkyAfw/qAlv+T6XAtaFkj830Uph5Y0bL+s0OCbAtQxqlgqH1O0pqCMQ4XLgX3M0YAMMUlzt8aszhpVJ6TZRsVOeagCsAaYjHRihPQCjx9iFe7f5238NaMBi4vajU3C/Zt2oUdMU9zsEHU6nhGoRMrS4RizQTkPlXPkQkfyiaxGqFzUX3O9XGDbyg6n6qoR3sivpJVuH7sz8yIKLys8tE1SDGmzzvxB1sU0SryBFXl4Hi9EXrfwYUQ8b+Hj1PLlvyP33/OE/ZxkZkyHe3+asJ+Tkv6VfgDF1IY/9LSiTAAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="1"/>
+</svg>

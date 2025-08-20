@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/66thb/img/logo.png?v=1",
+        "logo_dark": "/66thb/img/logo-black.png?v=1",
+        "logo_app": "/66thb/img/logo.png?v=1",
+        "aspect_ratio": "29%"
+    }
+}

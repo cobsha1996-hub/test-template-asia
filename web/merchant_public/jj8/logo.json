@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/jj8/img/jj8.gif?v=5",
+        "logo_dark": "/jj8/img/logo-black.png?v=5",
+        "logo_app": "/jj8/img/logo-download.png?v=1",
+        "aspect_ratio": "40%"
+    }
+}

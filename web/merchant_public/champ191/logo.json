@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/champ191/img/logo.png?v=1",
+        "logo_dark": "/champ191/img/logo-black.png?v=1",
+        "logo_app": "/champ191/img/logo-download.png?v=1",
+        "aspect_ratio": "22%"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/codslot/img/logo.png?v=1",
+        "logo_dark": "/codslot/img/logo-black.png?v=1",
+        "logo_app": "/codslot/img/logo-download.png?v=1",
+        "aspect_ratio": "40%"
+    }
+}

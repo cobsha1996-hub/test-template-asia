@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 15" width="25" height="15">
+	<title>redeem code</title>
+	<defs>
+		<image  width="25" height="15" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAPCAMAAAAmuJTXAAAAAXNSR0IB2cksfwAAAGZQTFRFoY7/oY//oI//AAAAn4//oI7/oY//q/HxqvDxn4//oY7/q/Dxq/HyrPLyoI//qvT0q/HzqvDyqvDxrPLyr///oY7/oo//n4//qvDxq/Hxq/HyqvLyqvDyqvDyqvHzr/f3oY7/oY7/DsBR9wAAACJ0Uk5TsP+vADDwgIDPEKDg/1DPMH+v318QwGBA8HCgYNDAkCDQkA/iGeUAAACgSURBVHicddDbDoIwDAbg/htRVDSe9UITff+XMvHCSADjCSO46RibkDB60aX71q0ZCOQMAKxYvg2RpTDZJlyY2kNeiZ8Rdd+m9oHUSt972tsCqI6O5Lho4VPENI8KWTzK48OwFE6CJNM9PU2jM1U9Zur1VaXxyb4zSP5TL+8qfXLH1KvbBAm96iK4rgKZ0iYL67I9tv3BLHbI/tDY1LH7Aa2eNkApLW0zAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

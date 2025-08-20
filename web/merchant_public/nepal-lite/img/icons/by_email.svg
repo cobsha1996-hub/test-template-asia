@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <g id="Group_53768" data-name="Group 53768" transform="translate(0.165)">
+    <rect id="Rectangle_56958" data-name="Rectangle 56958" width="50" height="50" transform="translate(-0.165)" fill="none"/>
+    <g id="mail" transform="translate(0 6.613)">
+      <g id="Group_53758" data-name="Group 53758">
+        <path id="Path_245598" data-name="Path 245598" d="M45.235,76H4.359A4.365,4.365,0,0,0,0,80.359v26.153a4.365,4.365,0,0,0,4.359,4.359H45.235a4.364,4.364,0,0,0,4.359-4.359V80.359A4.363,4.363,0,0,0,45.235,76Zm-.61,2.906L27.879,95.563a4.359,4.359,0,0,1-6.167,0L4.969,78.906ZM2.906,105.921V80.952L15.463,93.443Zm2.065,2.044L17.523,95.493l2.137,2.125a7.265,7.265,0,0,0,10.271,0l2.139-2.128,12.552,12.472Zm41.717-2.044L34.131,93.443,46.688,80.952Z" transform="translate(0 -76)"/>
+      </g>
+    </g>
+  </g>
+</svg>

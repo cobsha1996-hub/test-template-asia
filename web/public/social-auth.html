@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            max-width: 90vw;
+            max-height: 90vh;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh
+        }
+
+        .w-full {
+            width: 100%;
+        }
+
+        .max-h-90 {
+            max-height: 90vh;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <span class="loader"></span> -->
+        <div>
+            <div id="google"></div>
+            <!-- <svg id="google" class="w-full max-h-90 hidden" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 48 48" class="LgbsSe-Bz112c">
+                <g>
+                    <path fill="#EA4335"
+                        d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z">
+                    </path>
+                    <path fill="#4285F4"
+                        d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z">
+                    </path>
+                    <path fill="#FBBC05"
+                        d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z">
+                    </path>
+                    <path fill="#34A853"
+                        d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z">
+                    </path>
+                    <path fill="none" d="M0 0h48v48H0z"></path>
+                </g>
+            </svg> -->
+            <img id="telegram" class="w-full max-h-90 hidden" src="/img/icons/telegram.png" alt="telegram">
+            <img id="whatsapp" class="w-full max-h-90 hidden" src="/img/icons/whatsapp.svg" alt="whatsapp">
+            <img id="line" class="w-full max-h-90 hidden" src="/img/icons/line.svg" alt="line">
+        </div>
+    </div>
+
+    <script>
+        const pathString = {
+            "/google-auth": {
+                name: "google"
+            },
+            "/line-auth": {
+                name: "line"
+            },
+            "/telegram-auth": {
+                name: "telegram"
+            },
+            "/whatsapp-auth": {
+                name: "whatsapp"
+            }
+        }
+
+        const updateQuery = ({ url, queryObj }) => {
+            const urlObj = new URL(url);
+            for (let key in queryObj) {
+                urlObj.searchParams.append(key, encodeURIComponent(queryObj[key]));
+            }
+            return urlObj
+        }
+        const parseSafeJson = (val) => {
+            try {
+                const parshData = JSON.parse(val)
+                return typeof parshData == 'object' ? parshData : {}
+            } catch {
+                return {}
+            }
+        }
+        // Get the provider from the URL query parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        let provider = urlParams.get('provider');
+        if (provider && provider.endsWith('-auth')) {
+            provider = provider.replace('-auth', '');
+        }
+        // Build the authData object
+        const authData = provider ? { name: provider } : null;
+
+        try {
+            if (authData) {
+                const container = document.getElementById(authData.name);
+                container.style.display = 'initial';
+
+                if (['telegram', 'google', 'line', 'whatsapp'].includes(authData.name)) {
+                    const query = new URLSearchParams(window.location.search);
+                    const newQueries = {
+                        authType: authData.name,
+                        authtoken: ''
+                    };
+                    let redirectionUrl = '';
+
+                    if (authData.name === 'telegram') {
+                        const extraParam = parseSafeJson(decodeURIComponent(query.get('extraParam'))) || {};
+                        if (extraParam) {
+                            redirectionUrl = extraParam.origin;
+                            const hash = window.location.hash.toString();
+                            newQueries.authtoken = hash.replace('#tgAuthResult=', '');
+                            const urlObj = updateQuery({ url: redirectionUrl, queryObj: newQueries });
+                            window.location = urlObj.href;
+                        }
+                    } else if (authData.name === 'google') {
+                        const hash = window.location.hash;
+                        const params = new URLSearchParams(hash.replace('#', ''));
+                        const state = params.get('state');
+                        newQueries.authtoken = params.get('access_token');
+                        const path =  decodeURIComponent(decodeURIComponent(state));
+                        const pathObj = parseSafeJson(path);
+                        redirectionUrl = pathObj.origin;
+                        const urlObj = updateQuery({ url: redirectionUrl, queryObj: newQueries });
+                        window.location = urlObj.href;
+                    } else if (authData.name === 'line') {
+                        const url = new URL(window.location);
+                        const params = new URLSearchParams(url.search);
+                        newQueries.authtoken = params.get('code');
+                        const state = params.get('state');
+                        const path = decodeURIComponent(state);
+                        const pathObj = parseSafeJson(path);
+                        redirectionUrl = pathObj.origin;
+                        const urlObj = updateQuery({ url: redirectionUrl, queryObj: newQueries });
+                        window.location = urlObj.href;
+                    } else {
+                        const url = new URL(window.location);
+                        const params = new URLSearchParams(url.search);
+                        newQueries.authtoken = params.get('token');
+                        const state = params.get('state');
+                        const path = decodeURIComponent(state);
+                        const pathObj = parseSafeJson(path);
+                        redirectionUrl = pathObj.origin;
+                        const urlObj = updateQuery({ url: redirectionUrl, queryObj: newQueries });
+                        window.location = urlObj.href;
+                    }
+                }
+            }
+        } catch (error) {
+            console.log('social-auth', error)
+        }
+    </script>
+</body>
+
+</html>

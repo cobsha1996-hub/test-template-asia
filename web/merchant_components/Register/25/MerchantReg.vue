@@ -1,0 +1,1005 @@
+<template>
+    <div class="space-y-3 pb-4">
+        <div class="relative">
+            <button class="absolute left-0 top-1/2 transform -translate-y-1/2" v-if="step == 2" @click="step = 1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="8" height="14.276" viewBox="0 0 8 14.276">
+                    <g transform="translate(8 14.276) rotate(180)">
+                        <path d="M0,.862.862,0,8,7.138.862,14.276,0,13.413,6.275,7.138Z" transform="translate(0)"
+                            fill="var(--text-light)" />
+                    </g>
+                </svg>
+            </button>
+            <h2 v-if="step !== 3" class="font-bold text-xl text-center mb-5 auth-header-text auth-header-text-new">{{ $t('create_your_account') }}</h2>
+        </div>
+        <div v-if="mutipleSignupTab && step == 1" class="bg-content p-1 rounded-[30px] reg-tab-container mx-auto">
+            <button v-for="t in settings" type="button" @click="changeTab(t.name)" class="reg-tab"
+                :class="{ 'active': tab == t.name }">
+                <i :class="`icon-${t.icon}`"></i>
+                <div>{{ $t(t.name) }}</div>
+            </button>
+        </div>
+
+        <template v-if="form.currency == 'MYR' || form.currency == 'SGD' || form.currency == 'THB'">
+            <DForm @submit="step2Handler" novalidate ref="step1ref">
+                <div class="mt-5 space-y-4">
+                    <div>
+                        <div class="input-wrapper new-reg-input-wrapper">
+                            <i class="icon-user">
+                                <span class="star-danger">*</span>
+                            </i>
+                            <input type="text" class="o-input mobile-big k-input" v-model="form.username"
+                                :placeholder="$t('username')" autocapitalize="off"/>
+                        </div>
+                        <DError class="absolute !text-xs" v-model="form[tab]" required />
+                    </div>
+                    <div class="input-wrapper new-reg-input-wrapper myr">
+                        <PhoneInput2 @change="setDefaultCurrency" ref="phoneInput2" :zeroCode="['60']" :nonZeroCode="['880','63','66','60']" customIcon="security-mobile" requiredField v-model="form.mobile"
+                                inputClass="auth-input mobile-big staging k-input" selectClass="mobile-big"
+                                :selected-currency="{ text: selectedCurrency }" :placeholder="$t('phone_number')" />
+                        <div class="_df_ErrMsg" v-if="phoneError">{{ phoneError }}</div>
+                    </div>
+                    <div class="relative">
+                        <div class="input-wrapper new-reg-input-wrapper">
+                            <input type="number" class="o-input o-number mobile-big otp-input k-input" v-model="form.tac"
+                                :placeholder="$t('please_enter_verification_code')" />
+                            <button type="button" :disabled="!form[tab] || !canStart || requesting"
+                                :class="`${form['mobile']?.split('-')?.splice(1).join('') ? 'text-primary' : 'text-text-light'}`"
+                                @click="requestOTP" class="btn !pr-0 absolute right-4 top-[50%] translate-y-[-50%]">{{
+                                    $t('send')
+                                }}
+                                <Spinner v-if="requesting"
+                                    class="absolute top-[50%] translate-x-[-50%] left-[50%] translate-y-[-50%]" />
+                            </button>
+                        </div>
+                        <div v-if="phoneError" class="absolute _df_ErrMsg">{{ phoneError }}</div>
+                        <DError v-else class="absolute !text-xs" v-model="form.tac" required />
+                        <div class="text-right absolute right-0 text-xs px-1 flex-shrink-0" v-if="!canStart">{{
+                            $t('expire_in', { timeLeft: otpTimeDisplay }) }}</div>
+                    </div>
+                    <div class="input-wrapper new-reg-input-wrapper">
+                        <i class="icon-security-password z-[1]">
+                            <span class="star-danger">*</span>
+                        </i>
+                        <PasswordInput v-model="form.pwd" :placeholder="$t('password')" tooltip
+                            selectClass="auth-input mobile-big k-input" />
+                    </div>
+                    <DError class="absolute !text-xs" v-model="form.pwd" required minlength="6" maxlength="16" />
+                    <div class="input-wrapper new-reg-input-wrapper">
+                        <i class="icon-security-password z-[1]">
+                            <span class="star-danger">*</span>
+                        </i>
+                        <PasswordInput v-model="form.c_pwd" :placeholder="$t('confirm_password')" tooltip
+                            selectClass="auth-input mobile-big k-input" />
+                    </div>
+                    <DError class="absolute !text-xs" v-model="form.c_pwd" required minlength="6" maxlength="16"
+                        :equalto="form.pwd" :messages="{ equalto: $t('passwords_do_not_match') }" />
+                    <div class="input-wrapper new-reg-input-wrapper">
+                        <Select :selectClass="'mobile-big !py-2.5 k-input'" v-model="form.currency" :options="currencies" />
+                    </div>
+                    <div class="input-wrapper new-reg-input-wrapper">
+                        <div>
+                            <div @click="toggleRef"
+                                class="flex justify-start relative items-center gap-2 cursor-pointer px-4 w-fit border-[--line] py-2"
+                                :class="`${isReferral ? 'rounded-t-lg border-t border-x ref-toggle-button' : 'rounded-lg border'}`">
+                                <div class="text-sm">{{ $t("referral_affiliate") }}</div>
+                                <svg class="new-referral_arrow duration-300" :class="{ 'rotate-180': isReferral }"
+                                    xmlns="http://www.w3.org/2000/svg" width="10" viewBox="0 0 16 9">
+                                    <path id="Arrow" d="M8,0l8,9H0Z" transform="translate(16 9) rotate(180)"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div v-if="isReferral"
+                                class="relative pb-2 px-3 border border-line rounded-b-lg input-wrapper new-reg-input-wrapper"
+                                :style="{ height: isReferral ? 'auto' : '0', overflow: isReferral ? 'visible' : 'hidden' }">
+                                <i class="icon-referral pl-2 z-[1]"></i>
+                                <input v-model="form.ref" :disabled="refInput" class="o-input mt-2 mobile-big k-input"
+                                    :class="isReferral ? '' : 'opacity-0'" :placeholder="$t('please_enter_code')" />
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-center">
+                            <Checkbox v-model="toggleTnc" />
+                            <div class="text-sm font-bold"
+                                v-html="$t('i_am_18_years_old_and_have_read_tnc', { link1: `${localePath('/terms-and-conditions')}`, link2: `${localePath('/privacy-policy')}` })" />
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <button :disabled="step1buttonDisable" class="btn primary w-full new-reg-buttons">{{ $t('confirm') }}</button>
+                        <Spinner v-if="loading"
+                            class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]" />
+                        <p v-if="loadingVerify" class="text-sm font-bold text-center check_bank_acc">{{$t("processing_please_wait_a_moement")}}</p>
+                    </div>
+                    <div class="flex justify-center gap-2 text-sm font-bold">
+                        <div>{{ $t('already_have_an_account_question_mark') }}</div>
+                        <NuxtLink :to="`${route.path}?login=1`">{{ $t('login') }}</NuxtLink>
+                    </div>
+                    <template v-if="FR8298">
+                        <div v-if="loadingSocials" class="skeleton w-full h-12"></div>
+                        <div v-if="!authSettings.type && socials.length && step == 1">
+                            <div class="grid grid-cols-[1fr,auto,1fr] gap-4 my-3 items-center">
+                                <div>
+                                    <hr />
+                                </div>
+                                <div class="text-xs">{{ $t('or_join_with') }}</div>
+                                <div>
+                                    <hr />
+                                </div>
+                            </div>
+                            <div class="flex justify-center items-center gap-2">
+                                <SocialAuth v-for="app in socials" :authType="app.name" btnClass="!border-gray-400 new-reg-social-btn" />
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </DForm>
+        </template>
+        <template v-else>
+            <template v-if="step == 1">
+                <DForm @submit="step1Handler" ref="step1ref">
+                    <div class="mt-5 space-y-4">
+                        <div>
+                            <div v-if="tab == 'username'" class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-user">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <input type="text" class="o-input mobile-big k-input" v-model="form.username"
+                                    :placeholder="$t('username')" autocapitalize="off"/>
+                            </div>
+                            <div v-if="tab == 'email'" class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-security-email">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <input type="text" class="o-input mobile-big k-input" v-model="form.email" placeholder="...@gmail.com" autocapitalize="off"/>
+                            </div>
+                            <div v-if="tab == 'mobile'" class="input-wrapper new-reg-input-wrapper">
+                                <PhoneInput2 @change="setDefaultCurrency" :zeroCode="['60']" :nonZeroCode="['880','63','66']" customIcon="security-mobile" requiredField v-model="form[tab]"
+                                    inputClass="auth-input mobile-big staging k-input" selectClass="mobile-big"
+                                    :selected-currency="{ text: selectedCurrency }" :placeholder="$t('phone_number')" />
+                            </div>
+                            <DError class="absolute !text-xs" v-if="tab !== 'email'" v-model="form[tab]" required />
+                            <DError class="absolute !text-xs" v-else v-model="form[tab]" required validemail />
+                        </div>
+                        <div v-if="tab == 'mobile' && dashboardStore.data.currency != 'USD'" class="relative">
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <input type="number" class="o-input o-number mobile-big otp-input k-input" v-model="form.tac"
+                                    :placeholder="$t('please_enter_verification_code')" />
+                                <button type="button" :disabled="!form[tab] || !canStart || requesting"
+                                    :class="`${form['mobile']?.split('-')?.splice(1).join('') ? 'text-primary' : 'text-text-light'}`"
+                                    @click="requestOTP" class="btn !pr-0 absolute right-4 top-[50%] translate-y-[-50%]">{{
+                                        $t('send')
+                                    }}
+                                    <Spinner v-if="requesting"
+                                        class="absolute top-[50%] translate-x-[-50%] left-[50%] translate-y-[-50%]" />
+                                </button>
+                            </div>
+                            <div v-if="phoneError" class="absolute _df_ErrMsg">{{ phoneError }}</div>
+                            <DError v-else class="absolute !text-xs" v-model="form.tac" required />
+                            <div class="text-right absolute right-0 text-xs px-1 flex-shrink-0" v-if="!canStart">{{
+                                $t('expire_in', { timeLeft: otpTimeDisplay }) }}</div>
+                        </div>
+                        <div>
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-security-password z-[1]">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <PasswordInput v-model="form.pwd" :placeholder="$t('password')" tooltip
+                                    selectClass="auth-input mobile-big k-input" />
+                            </div>
+                            <DError class="absolute !text-xs" v-model="form.pwd" required minlength="6" maxlength="16" />
+                        </div>
+                        <div>
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-security-password z-[1]">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <PasswordInput v-model="form.c_pwd" :placeholder="$t('confirm_password')" tooltip
+                                    selectClass="auth-input mobile-big k-input" />
+                            </div>
+                            <DError class="absolute !text-xs" v-model="form.c_pwd" required minlength="6" maxlength="16"
+                                :equalto="form.pwd" :messages="{ equalto: $t('passwords_do_not_match') }" />
+                        </div>
+                        <div class="input-wrapper new-reg-input-wrapper">
+                            <Select :selectClass="'mobile-big !py-2.5 k-input'" v-model="form.currency" :options="currencies" />
+                        </div>
+                        <div class="input-wrapper new-reg-input-wrapper">
+                            <div>
+                                <div @click="toggleRef"
+                                    class="flex justify-start relative items-center gap-2 cursor-pointer px-4 w-fit border-[--line] py-2"
+                                    :class="`${isReferral ? 'rounded-t-lg border-t border-x ref-toggle-button' : 'rounded-lg border'}`">
+                                    <div class="text-sm">{{ $t("referral_affiliate") }}</div>
+                                    <svg class="new-referral_arrow duration-300" :class="{ 'rotate-180': isReferral }"
+                                        xmlns="http://www.w3.org/2000/svg" width="10" viewBox="0 0 16 9">
+                                        <path id="Arrow" d="M8,0l8,9H0Z" transform="translate(16 9) rotate(180)"
+                                            fill="currentColor" />
+                                    </svg>
+                                </div>
+                                <div v-if="isReferral"
+                                    class="relative pb-2 px-3 border border-line rounded-b-lg input-wrapper new-reg-input-wrapper"
+                                    :style="{ height: isReferral ? 'auto' : '0', overflow: isReferral ? 'visible' : 'hidden' }">
+                                    <i class="icon-referral pl-2 z-[1]"></i>
+                                    <input v-model="form.ref" :disabled="refInput" class="o-input mt-2 mobile-big k-input"
+                                        :class="isReferral ? '' : 'opacity-0'" :placeholder="$t('please_enter_code')" />
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-center">
+                                <Checkbox v-model="toggleTnc" />
+                                <div class="text-sm font-bold"
+                                    v-html="$t('i_am_18_years_old_and_have_read_tnc', { link1: `${localePath('/terms-and-conditions')}`, link2: `${localePath('/privacy-policy')}` })" />
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <button :disabled="step1buttonDisable" class="btn primary w-full new-reg-buttons">{{ $t('next') }}</button>
+                            <Spinner v-if="loading"
+                                class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]" />
+                        </div>
+                        <div class="flex justify-center gap-2 text-sm font-bold">
+                            <div>{{ $t('already_have_an_account_question_mark') }}</div>
+                            <NuxtLink :to="`${route.path}?login=1`">{{ $t('login') }}</NuxtLink>
+                        </div>
+                        <template v-if="FR8298">
+                            <div v-if="loadingSocials" class="skeleton w-full h-12"></div>
+                            <div v-if="!authSettings.type && socials.length && step == 1">
+                                <div class="grid grid-cols-[1fr,auto,1fr] gap-4 my-3 items-center">
+                                    <div>
+                                        <hr />
+                                    </div>
+                                    <div class="text-xs">{{ $t('or_join_with') }}</div>
+                                    <div>
+                                        <hr />
+                                    </div>
+                                </div>
+                                <div class="flex justify-center items-center gap-2">
+                                    <SocialAuth v-for="app in socials" :authType="app.name" btnClass="!border-gray-400 new-reg-social-btn" />
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </DForm>
+            </template>
+            <template v-if="step == 2">
+                <DForm @submit="step2Handler" novalidate>
+                    <div class="mt-5 space-y-6">
+                        <div v-if="tab == 'mobile'" class="input-wrapper new-reg-input-wrapper flex gap-3">
+                            <div class="mobile-big o-input !w-fit k-input">
+                                <i class="icon-security-mobile">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <div class="pl-3">{{ `+${form.mobile.split('-')?.[0]}` }}</div>
+                            </div>
+                            <div class="mobile-big o-input k-input">
+                                <div>{{ form.mobile.replace(`${form.mobile.split('-')?.[0]}-`, '') }}</div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-bank-detail z-[10]">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <Select v-model="form.bank" :options="bankList"
+                                    selectClass="auth-input !pl-10 mobile-big !py-2.5 k-input" />
+                            </div>
+                        </div>
+                        <div>
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-bank-detail z-[1]">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <input type="text" class="o-input mobile-big k-input" v-model="form.acc_number" @keydown="$filterAccNumberInput" :placeholder="$t('bank_account_number')" />
+                            </div>
+                            <DError v-model="form.acc_number" required :minlength="bankObj.min_account_number" :maxlength="bankObj.max_account_number" />
+                        </div>
+                        <div v-if="bank_verify">
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-user z-[1]">
+                                    <span class="star-danger">*</span>
+                                </i>
+                                <input type="text" class="o-input mobile-big k-input" v-model="form.acc_name" :placeholder="$t('account_holder_name')" @input="$filterNameInput" :disabled="bankAccVerified" autocapitalize="off"/>
+                            </div>
+                            <DError v-model="form.acc_name" required minlength="3" maxlength="128" />
+                        </div>
+                        <div v-if="bank_verify && showBankBranch">
+                            <div class="input-wrapper new-reg-input-wrapper">
+                                <i class="icon-bank-detail z-[1]">
+                                    <span v-if="getBranchRequired == '1'" class="star-danger">*</span>
+                                </i>
+                                <input v-if="getBranchType == 'alphanumeric'" type="text" class="o-input mobile-big k-input" v-model="form.bank_bsb" :minlength="bankBranchMin" :maxlength="bankBranchMax" :placeholder="bankBranchDisplay" />
+                                <input v-if="getBranchType == 'alphabetic'" type="text" class="o-input mobile-big k-input" v-model="form.bank_bsb" :minlength="bankBranchMin" :maxlength="bankBranchMax" :placeholder="bankBranchDisplay" />
+                                <input v-if="getBranchType == 'numeric'" type="text" pattern="[0-9]*" inputmode="numeric" autocomplete="off" @keydown="$filterNumberInput" class="o-input mobile-big k-input" v-model="form.bank_bsb" :minlength="bankBranchMin" :maxlength="bankBranchMax" :placeholder="bankBranchDisplay" />
+                            </div>
+                            <DError class="text-right" v-model="form.bank_bsb" :required="getBranchRequired == '1'" :minlength="bankBranchMin" :maxlength="bankBranchMax" />
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <button :disabled="step2buttonDisable" class="btn primary w-full new-reg-buttons">{{ bank_verify ?
+                                    $t('register') : $t('next') }}</button>
+                                <Spinner v-if="loading"
+                                    class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]" />
+                                <p v-if="loadingVerify" class="text-sm font-bold text-center check_bank_acc">{{$t("processing_please_wait_a_moement")}}</p>
+                            </div>
+                        </div>
+                    </div>
+                </DForm>
+            </template>
+        </template>
+        <div v-if="['aw8'].includes(config.public.MERCHANT)" class="rounded-[10px] overflow-hidden my-4 mx-auto">
+            <div v-if="!isMobile">
+                <div v-if="!bannerStore.ready" class="skeleton w-full">
+                    <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+                </div>
+                <div v-if="bannerStore.ready && banners.length > 0" class="relative overflow-hidden">
+                    <CardSlider :cards="banners" v-model="slide" :config="{maxDegree: 0, cardDistance: 0, maxScale: 0}" :aspectStyle="3.2">
+                        <template #default={card}>
+                            <div @click="goBannerURL(card.link)" class="relative overflow-hidden" :class="card.link ? 'cursor-pointer' : ''">
+                                <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+                                <img class="pointer-events-none w-full absolute top-0 left-0" :key="card.id" :src="card.desktop_img" :alt="`banner_${card.id}`"/>
+                            </div>
+                        </template>
+                    </CardSlider>
+                </div>
+            </div>
+            <div v-if="isMobile">
+                <div v-if="!bannerStore.ready" class="skeleton w-full">
+                    <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+                </div>
+                <div v-if="bannerStore.ready && banners.length > 0" class="w-full overflow-hidden">
+                    <CardSlider :cards="banners" v-model="slide" :config="{maxDegree: 0, cardDistance: 0, maxScale: 0}" :aspectStyle="3.2">
+                        <template #default={card}>
+                            <div @click="goBannerURL(card.link)" class="relative overflow-hidden" :class="card.link ? 'cursor-pointer' : ''">
+                                <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+                                <img class="pointer-events-none w-full absolute top-0 left-0" :key="card.id" :src="card.mobile_img" :alt="`banner_${card.id}`"/>
+                            </div>
+                        </template>
+                    </CardSlider>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>
+
+<script setup>
+const { isMobile } = useDevice();
+const dashboardStore = useDashboardStore();
+const mainStore = useMainStore()
+const userStore = useUserStore()
+const localePath = useLocalePath()
+const {locale} = useI18n()
+const { $getCurrency, $api, $toast } = useNuxtApp()
+const config = useRuntimeConfig()
+const FR8298 = ['aw8','siam345','siam369'].includes(config.public.MERCHANT)
+const { canStart, otpTimeDisplay, startTimer, clearTimer } = useRefreshTimer({ seconds: 120, storageKey: 'otp-request' })
+const { t } = useI18n()
+const step = ref(1)
+const isReferral = ref(false)
+const route = useRoute()
+const router = useRouter()
+const toggleTnc = ref(true)
+const selectedCurrency = ref($getCurrency())
+const loading = ref(false)
+const bank_verify = ref(false)
+const bankList = ref([])
+const acc_number_x = ref('')
+const acc_number_x_value = ref('')
+const step1ref = ref()
+
+const toggleRef = () => {
+    isReferral.value = !isReferral.value
+}
+
+const settings = [
+    { name: 'username', icon: 'user' },
+    { name: 'email', icon: 'security-email' },
+    { name: 'mobile', icon: 'security-mobile' }
+]
+
+const tab = ref('')
+const mutipleSignupTab = ref(false)
+if (dashboardStore.data.currency == 'VND') {
+    mutipleSignupTab.value = true
+    tab.value = 'username'
+} else {
+    mutipleSignupTab.value = false
+    tab.value = 'mobile'
+}
+
+const defaultAuthSettings = {
+    type: '',
+    token: '',
+    disableFields: [],
+    hiddenFields: []
+}
+
+const authSettings = reactive({ ...defaultAuthSettings })
+const loadingSocials = ref(false)
+const socials = ref([])
+const changeTab = (t) => {
+    form[tab.value] = '';
+    tab.value = t
+    form[t] = '';
+    nextTick(() => {
+        step1ref.value.clearErrors()
+    })
+}
+
+const validatePasswords = (pwd, c_pwd) => {
+    return pwd && c_pwd && pwd.length >= 6 && c_pwd.length >= 6 && pwd === c_pwd;
+};
+
+const validateEmail = (email) => {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+};
+
+const step1buttonDisable = computed(() => {
+    const { pwd, c_pwd, tac } = form;
+    const isMobileTab = tab.value === 'mobile';
+    if (loading.value) return true;
+
+    if (isMobileTab) {
+        if (!checkPhone()) return true;
+        if (String(tac).length < config.public.OTP_LENGTH && dashboardStore.data.currency != 'USD') return true;
+        if (!validatePasswords(pwd, c_pwd)) return true;
+    } else {
+        if (!form[tab.value]) return true;
+        if (tab.value == 'email') {
+            if (!validateEmail(form.email)) return true;
+        }
+        if (!validatePasswords(pwd, c_pwd)) return true;
+    }
+
+    return false;
+})
+
+const step2buttonDisable = computed(() => {
+    if (loading.value) return true;
+    if (!form.bank) return true
+    if (!form.acc_number || bankObj.value.min_account_number > form.acc_number.length || bankObj.value.max_account_number < form.acc_number.length) return true
+    if (bank_verify.value && (!form.acc_name || form.acc_name.length < 3 || form.acc_name.length > 128)) return true
+    return false
+})
+
+const form = reactive({
+    username: '',
+    email: '',
+    mobile: '',
+    tac: '',
+    pwd: '',
+    currency: selectedCurrency.value,
+    c_pwd: '',
+    ref: '',
+    bank: '',
+    acc_name: '',
+    acc_number: '',
+    bank_bsb: ''
+})
+
+const countryStore = useCountryStore()
+const currencies = computed(() => {
+    if (countryStore.ready) {
+        if (config.public.MERCHANT == 'ufun') {
+            let cList = countryStore.data.map(c => ({
+                value: c.currency,
+                text: c.currency,
+                countryCode: c.abr.toLowerCase()
+            }))
+            return [cList[0]]
+        } else {
+            return countryStore.data.map(c => ({
+                icon: `${config.public.COMMON_BUCKET}flags/${c.abr.toLowerCase()}.png`,
+                value: c.currency,
+                text: c.currency,
+                countryCode: c.abr.toLowerCase()
+            }))
+        }
+    }
+    return []
+})
+
+const phoneError = ref(null)
+const checkPhone = () => {
+    try {
+        let lengthError = false
+        const code = form.mobile.split('-')[0]
+        const number = form.mobile.split('-').splice(1).join('')
+
+        const country = countryStore.data.find(c => c.code == code)
+        if (country && number) {
+            const minLength = parseInt(country.mobileno_length_min) || 5
+            const maxLength = parseInt(country.mobileno_length_max) || 13
+            if (number.length < minLength || number.length > maxLength) {
+                lengthError = true
+            }
+        }
+        if (code && number && !lengthError) {
+            return true
+        }
+        return false
+
+    }
+    catch (err) {
+        return false
+    }
+}
+
+
+//request otp
+const requesting = ref(false)
+const requestOTP = async () => {
+    const isPhoneValid = checkPhone()
+    if (!isPhoneValid) {
+        phoneError.value = t('error_validphone')
+        return
+    }
+    else {
+        phoneError.value = null
+    }
+
+    const code = form.mobile.split('-')[0]
+    const number = form.mobile.split('-').splice(1).join('')
+
+    requesting.value = true
+    let param = {
+        uname: `${code}${number}`,
+        sendType: 'mobile',
+        country_code: code,
+        currency: form.currency,
+        mobileno: number
+    }
+
+    const res = await $api('user/request-register-tac', param)
+    requesting.value = false
+    $toast(res.status, res.msg)
+
+    if (res.status) {
+        startTimer()
+    }
+}
+
+const getbankList = async (c) => {
+    const res = await $api('user/get-bank-list', {
+        currency: c
+    })
+
+    let tmp = [
+        {
+            value: "",
+            text: t("select_a_bank"),
+        }
+    ]
+
+    for (let i = 0; i < res.data.data.length; i++) {
+        var b = res.data.data[i];
+        tmp.push({
+            icon: '',
+            value: b.id,
+            text: b.bank_name,
+            min_account_number: b.min_account_number,
+            max_account_number: b.max_account_number,
+            ...b
+        })
+    }
+
+    bankList.value = tmp;
+}
+
+const setDefaultMobile = (currency) => {
+    let mobileNumber = form.mobile.split('-')[1] || ''
+    const countryCode = countryStore.data.filter(i => i.currency == currency)?.[0]?.code
+    form.mobile = `${countryCode}-${mobileNumber}`
+}
+
+watch(() => form.currency, (v) => {
+    handleCurrencyChange(v)
+})
+
+const setDefaultCurrency = (mobile) => {
+    let countryCode = mobile.split('-')[0] || ''
+    const currency = countryStore.data.find(i => i.code == countryCode)?.currency || ''
+    form.currency = currency
+}
+
+const step1Handler = async (e) => {
+    if (!e.isValid) return
+    if (!toggleTnc.value) {
+        $toast(false, t('please_accept_the_terms_and_conditions'))
+        return
+    }
+    loading.value = true
+
+    const cc = form.mobile.split('-')?.[0]
+    const mn = form.mobile.split('-').slice(1).join('')
+
+    if (tab.value == 'phone') {
+        form.username = `${cc}${mn}`
+    }
+
+    let param = {
+        username: form.username || "",
+        email: form.email || "",
+        mobileno: mn || ""
+    }
+
+    if (tab.value == 'username') {
+    const resCheck = await $api('register/check-username', param)
+    if (!resCheck.status) {
+        loading.value = false
+        $toast(resCheck.status, resCheck.msg)
+        return
+    }
+    }
+
+    param = {
+        ...param,
+        new_password: form.pwd,
+        confirm_new_password: form.c_pwd,
+        currency: form.currency,
+        ...(form.ref ? { ref: form.ref } : {}),
+        ...(tab.value === 'mobile' ? { is_mobile_signup: "1", mobile_tac: form.tac } : {}),
+    }
+
+    if (authSettings.type) {
+        delete param.new_password
+        delete param.confirm_new_password
+        if (authSettings.type == 'google') {
+            param.email = form.email
+        }
+    }
+
+    const res = await $api('register/verify', param)
+    loading.value = false
+    if (!res.status) {
+        $toast(res.status, res.msg)
+        return
+    }
+
+    await getbankList(param.currency)
+
+    selectedCurrency.value = param.currency;
+    step.value = 2
+}
+
+const bankObj = computed(() => {
+    return bankList.value.find(e => e.value == form.bank) || {}
+})
+
+const bankAccVerified = computed(() => {
+    return isVerifyBank.value && verify.value == 'verified';
+})
+
+const verify = ref("");
+const loadingVerify = ref(false)
+
+const verifyBankName = async() => {
+    if (!form.acc_number) return 
+    if (verify.value == 'verifying') return
+    if (loading.value) return
+    loading.value = true;
+    verify.value = 'verifying'
+    loadingVerify.value = true
+    const res = await $api('register/check-user-bank', {
+        bank_id: form.bank,
+        account_number: form.acc_number
+    })
+    loading.value = false;
+    loadingVerify.value = false
+    /* third party error, open fullname manually */
+    if (res.status == 'FAILED') {
+        bank_verify.value = true;
+        verify.value = 'invalid'
+        return
+    }
+    /* invalid bank */
+    if (res.status == 'ERROR') {
+        verify.value = 'verify'
+        $toast(false, res.msg)
+        return
+    }
+    if (!res.status) {
+        verify.value = 'verify'
+        $toast(false, res.msg)
+        return
+    }
+
+    bank_verify.value = true;
+    verify.value = 'verified';
+    form.acc_name = res.data;
+}
+
+const clearBankName = async() => {
+    bank_verify.value = false;
+    form.acc_number = '';
+    form.acc_name = '';
+    form.bank_bsb = '';
+}
+
+const isVerifyBank = ref(false);
+watch(() => form.bank, (v) => {
+    if (v) {
+        var getBankData = bankList.value.find(i => i.value == v);
+        if (getBankData && getBankData.verify && getBankData.verify == 1) {
+            isVerifyBank.value = true;
+        } else {
+            isVerifyBank.value = false;
+        }
+    }
+})
+
+const step2Handler = async (e) => {
+    if (!e.isValid) return
+
+    if(!['MYR','SGD','THB'].includes(form.currency)){
+        if (isVerifyBank.value && !bank_verify.value) {
+            await verifyBankName()
+            return
+        }
+
+        if (!isVerifyBank.value && !bank_verify.value) {
+            bank_verify.value = true;
+            return;
+        }
+    }
+
+    const cc = form.mobile.split('-')?.[0]
+    const mn = form.mobile.split('-').slice(1).join('')
+
+    let param = {
+        ...(tab.value == 'email' ? { email: form.email } : { mobileno: mn }),
+        username: form.username,
+        firstname: form.acc_name.replace(/[~`!@#$%^&*()_+\-=\[\]{};':"\\|,.<>?]+/g, ""),
+        new_password: form.pwd,
+        confirm_new_password: form.c_pwd,
+        country_code: countryStore.data.filter(i => i.currency == form.currency)[0].code,
+        country: countryStore.data.filter(i => i.currency == form.currency)[0].abr,
+        currency: form.currency,
+        ref: form.ref
+    }
+
+    if (['MYR', 'SGD', 'THB'].includes(dashboardStore.data.currency)) {
+        param.mobile_tac = form.tac
+    }
+
+    if (form.bank) {
+        param.bank_id = form.bank,
+        param.account_name = form.acc_name.replace(/[~`!@#$%^&*()_+\-=\[\]{};':"\\|,.<>?]+/g, ""),
+        param.account_number = form.acc_number
+    }
+
+    if (isVerifyBank.value) {
+        param.flag = verify.value == 'invalid' ? '1' : '0'
+    }
+
+    if (form.bank_bsb) {
+        param.bank_bsb = form.bank_bsb
+    }
+
+    loading.value = true
+    const res = await $api('register/confirm', param)
+    loading.value = false
+
+    if (!res.status) {
+        loading.value = false
+        $toast(false, res.msg)
+        return
+    }
+
+    let login = {
+        username: res.data.username,
+        password: form.pwd,
+        mobile_check: config.public.AUTH_MOBILE_CHECK ? 1 : 0
+    }
+
+    const loginres = await userStore.login(login)
+
+    mainStore.regModal = false;
+    loading.value = false
+
+    if (!loginres.status) {
+        $toast(false, res.msg)
+        return
+    }
+
+}
+
+const showBankBranch = ref(false);
+const bankBranchDisplay = ref("");
+const bankBranchMin = ref("1");
+const bankBranchMax = ref("11");
+const getBranchRequired = ref("1");
+const getBranchType = ref("alphanumeric");
+watch(() => form.bank, (v) => {
+    clearBankName()
+    if (v) {
+        var getBankData = bankList.value.find(i => i.value == v);
+        if (getBankData && getBankData.branch_display) {
+            if (getBankData.branch_display == '1') {
+                showBankBranch.value = true;
+                if (getBankData.bank_branch_required) {
+                    getBranchRequired.value = getBankData.bank_branch_required;
+                }
+                if (getBankData.bank_branch_type) {
+                    getBranchType.value = getBankData.bank_branch_type;
+                }
+                bankBranchMin.value = getBankData.min_bank_branch_number;
+                bankBranchMax.value = getBankData.max_bank_branch_number;
+                var getLang = locale.value.split("-")[0]
+                if (getBankData.bank_column_display && getBankData.bank_column_display[getLang]) {
+                    bankBranchDisplay.value = getBankData.bank_column_display[getLang]
+                }
+            } else {
+                showBankBranch.value = false;
+                bankBranchDisplay.value = "";
+                bankBranchMin.value = "1";
+                bankBranchMax.value = "11";
+            }
+        }
+    }
+})
+
+watch(() => form.bank_bsb, () => {
+    if (getBranchType.value == 'alphanumeric') {
+        let inputChecking = form.bank_bsb.replace(/[~`!@#$%^&*()_+\=\[\]{};':"\\|,<>?]+/g, "");
+        form.bank_bsb = inputChecking;
+    }
+
+    if (getBranchType.value == 'alphabetic') {
+        let inputChecking = form.bank_bsb.replace(/[^a-zA-Z]/g, '');
+        form.bank_bsb = inputChecking;
+    }
+});
+
+watch(acc_number_x, (newValue, oldValue) => {
+    let nv = newValue
+    let ov = oldValue
+    let fv = nv
+
+    if (/\s/g.test(nv)) {
+        fv = nv.replace(/\s/g, '')
+        return
+    }
+
+    if (ov.endsWith('-') && nv.length < ov.length) {
+        fv = nv.substring(0, nv.length - 1)
+        return
+    }
+
+    if (nv.length == 3 || nv.length == 6 || nv.length == 11) {
+        fv = `${nv}-`
+    }
+
+    acc_number_x.value = fv
+    form.acc_number = fv
+    acc_number_x_value.value = fv.replaceAll('-', '')
+})
+
+const validateSocialAuth = async () => {
+    const query = useNuxtApp().$safeJsonParse(JSON.stringify(route.query))
+    const authType = query.authType
+    if (authType) {
+        const token = query.authtoken
+        let params = {
+            "social_app": authType,
+            "token": token,
+            "login": 0
+        }
+        // cler auth params
+        delete query.authtoken
+        delete query.authType
+        nextTick(() => router.replace({ query }))
+
+        loading.value = true
+        const res = await $api('index/getSocialUser', params)
+        loading.value = false
+        if (res.status) {
+            authSettings.type = authType
+            authSettings.token = token
+            let newSetting = {}
+            if (authType == "google") {
+                form.email = res.data.email || ''
+                tab.value = 'email'
+                newSetting = {
+                    type: authType,
+                    disableFields: ['email'],
+                    hiddenFields: ['password']
+                }
+            }
+            Object.assign(authSettings, newSetting)
+            await getbankList(form.currency || $getCurrency())
+            step.value = 2
+        } else {
+            $toast(false, res.msg)
+            mainStore.loginModal = false
+            mainStore.regModal = false
+            router.replace(localePath('/'))
+        }
+    }
+}
+
+const getSocials = async () => {
+    loadingSocials.value = true
+    const res = await $api('register/social-setting', {
+        currency: form.currency,
+    })
+    loadingSocials.value = false
+    if (!res.status) {
+        $toast(res.status, res.msg)
+        return
+    }
+    if (Array.isArray(res.data)) {
+        socials.value = res.data.filter(e => e.show == "1").sort((a, b) => a.sequence - b.sequence)
+    }
+}
+
+function handleCurrencyChange(v) {
+  if (!v) return
+
+  setDefaultMobile(v)
+
+  if (FR8298) {
+    getSocials()
+  }
+
+  if (['VND'].includes(v)) {
+    mutipleSignupTab.value = true
+    tab.value = 'username'
+  } else {
+    mutipleSignupTab.value = false
+    tab.value = 'mobile'
+  }
+}
+
+// Banner Section
+const slide = ref(0);
+const bannerStore = useBannerStore()
+const banners = computed(() => {
+    if (!bannerStore.ready) return []
+    var bannerList = [];
+    if (bannerStore.data?.[locale.value]?.signup) {
+        var bannerPath = isMobile ? 'mobile_img' : 'desktop_img';
+        for (let i = 0; i < bannerStore.data[locale.value].signup.length; i++) {
+            if (bannerStore.data[locale.value].signup[i][bannerPath]) {
+                bannerList.push(bannerStore.data[locale.value].signup[i]);
+            }
+        }
+    }
+    return bannerList;
+})
+
+const goBannerURL = (url) => {
+    if (typeof url != 'string') {
+        return
+    }
+    const now = Date.now()
+    if (url.indexOf('?') > - 1) {
+        url += `&qt=${now}`
+    }
+    else {
+        url += `?qt=${now}`
+    }
+    if (url.indexOf('http') > -1) {
+        window.open(url, '_blank');
+    } else {
+        window.open(`${window.location.origin}${url}`, '_blank');
+    }
+}
+
+onMounted(() => {
+    if (FR8298) {
+        validateSocialAuth()
+        handleCurrencyChange(form.currency)
+    }
+})
+
+//handle affiliate
+const refInput = ref(false)
+onMounted(() => {
+    const aff = window.localStorage.getItem('aff') || ''
+    if (aff) {
+        form.ref = aff
+        window.localStorage.setItem("aff", aff)
+        refInput.value = true
+        isReferral.value = true
+    }
+})
+
+</script>

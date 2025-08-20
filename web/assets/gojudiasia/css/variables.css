@@ -1,0 +1,211 @@
+@tailwind base;
+
+@layer base {
+	:root {
+    --body: #171717;
+    --content: #171717;
+    --content-light: #171717;
+    --content-light-2: #5F5F5F4D;
+		--primary: linear-gradient(180deg, #FD905D, #EF4923);
+    --secondary: #FB5E16;
+    --primary-outline: #FB5E16;
+    --primary-light: rgba(251, 94, 22, 0.2);
+    --text-base: #FAFAFA;
+    --text-light: #757575;
+    --line: #5F5F5F;
+    --danger: #ff0000;
+	}
+}
+
+:root {
+  /*--bg-main: linear-gradient(180deg, #FD905D, #EF4923);*/
+  --bg-main: linear-gradient(180deg, #FF9C67, #EE421E);
+  --bg-main-2: radial-gradient(ellipse 75% 75% at 50% 10%, #FF9C67 0%, #FB5E16 70%);
+  --bg-main-top: linear-gradient(to top, #FF9C67, #FF9C67);
+  --shadow-main: 0px 0px 10px 3px var(--primary);
+  --shadow-main-hover: 0px 12px 10px -6px rgb(249 187 31 / 53%);
+  --filter-black: invert(0%) sepia(0%) saturate(7470%) hue-rotate(272deg) brightness(108%) contrast(108%);
+  --filter-primary: invert(50%) sepia(50%) saturate(10000%) hue-rotate(360deg) brightness(100%) contrast(100%);
+  --color-stop-1: #FF9C67;
+  --color-stop-2: #FF9C67;
+  --progress-stroke-style: #313030;
+  --progress-fill-style: var(--content);
+  --progress-text-color: var(--text-base);
+}
+
+/* status color */
+/* check main.css .status-text and .status-bg */
+/* announcement modal */
+:root {
+  --status-red: #E94951;
+  --status-green: #6CB943;
+  --status-grey: #939698;
+  --status-yellow: #FFC84D;
+  --status-blue: #0093FF;  
+  
+  --status-red-bg: rgb(255 255 255 / 100%);
+  --status-yellow-bg: rgb(199 150 87 / 100%);
+  --status-green-bg: rgb(87 149 65 / 50%);
+  --status-blue-bg: rgb(62 118 247 / 50%);
+
+  --header-text-color: #FAFAFA;
+  --topbar-menu-bg: #802900;
+  --topbar-menu-item-hover: var(--primary);
+  --topbar-text-color: #FAFAFA;
+  --topbar-text-color-active: #FB5E16;
+  --topbar-img-filter: unset;
+  --topbar-img-filter-active: brightness(0) invert(1);
+  --footer-top-color: #3C3C3C;
+  --footer-bottom-color: #272727;
+  --gamepage-bg: var(--content);
+  --mobile-menu-icon-filter: unset;
+  --mobile-menu-icon-filter-active: brightness(0) invert(1);
+  --header-bg: #171717;
+  --marquee-bg: #000000B3;
+  --content-bg: #313030;
+  --content-text: #3C3C3C;
+  
+  --sidepanel-header-bg: #212122;
+  --sidepanel-bg: #151515;
+  --sidepanel-btn-bg: #262828;
+  --sidebar-btn-bg: #313030;
+  --sidebar-btn2-bg: #303030;
+  --sidebar-btn-bg-active: #8B2B00;
+  --tab-game-bg: #DDEFFB;
+  --tab-game-bg-triangle: #799BC0;
+  --menu-nav-bg: #212122;
+  --game-menu-bg: #FFFFFF;
+  --game-search-bg: #F3F5F9;
+  --game-search-icon-color: #606060;
+  --game-search-input-color: #FFFFFF;
+  --game-tab-menu-bg: #171717;
+  --game-tab-btn-border: #DEDEDE;
+  --game-tab-btn-bg-active: #FB5E16;
+  --sidebar-btn-arrow-bg: #313030;
+  --sidebar-btn-arrow-color: #757575;
+  --game-container-bg: #171717;
+
+  --auth-modal-bg: #FFF;
+  --auth-modal-header-bg: var(--auth-modal-bg);
+  --auth-input-wrapper-bg: var(--content);
+  --auth-input-wrapper-border-color: var(--line);
+
+  --ms-diary-bg: #171717;
+  --ms-diary-border-color: #171717;
+  --ms-diary-text-head-color: #FAFAFA;
+  --ms-diary-text-color: var(--primary);
+  --ms-diary-box-bg: #313030;
+  --ms-diary-box-border-color: #5F5F5F;
+  --ms-diary-box-green-bg: #00A00C1A;
+  --ms-diary-box-green-border-color: #00A00C;
+  --ms-diary-box-gold-bg: #FFAB841A;
+  --ms-diary-box-gold-border-color: #FFAB84;
+
+  --table-odd-bg: #171717;
+  --table-even-bg: #313030;
+
+  --announcement-active: var(--bg-main-2);
+  --announcement-border: var(--line);
+  --announcement-active-text: var(--text-base);
+  --announcement-text: var(--text-base);
+  --announcement-close-modal: #ffffff;
+
+  --vip-reward-card: #EDEDED;
+  --vip-reward-title : var(--text-base);
+  --vip-reward-desc : var(--primary);
+
+  --mission-progress : var(--bg-main);
+  --mission-progress-border : transparent;
+  --mission-progress-bg: #171717;
+  --mission-calendar-header : #313030;
+
+  --bg-save-icon-fill: var(--bg-main-2);
+  --bg-exit-icon-fill: rgba(95,95,95,1.0);
+  --bg-edit-icon-fill: var(--bg-save-icon-fill);
+
+  --reg-step-text-color: #757575;
+  --reg-step-active-text-color: #fff;
+  --reg-step-bg-color: #e5e5e5;
+  --reg-step-active-bg-color: #FB5E16;
+  --reg-success-box-bg:#FFEFE6;
+  --reg-success-box-text: #111111;
+
+  --game-provider-btn: #1D1D1D;
+  --game-provider-btn-active: #FB5E16;
+
+  --category-btn: #A5A5A5;
+  --category-btn-active: var(--secondary);
+  --category-svg-active: var(--secondary);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-bg: #171717;
+  }
+}
+/* 
+html.dark {
+  --body: #181F21;
+  --content: #262E32;
+  --primary: #67e8f9;
+  --text-base: #f1f5f9;
+} */
+
+/* inputs */
+:root {
+    --o-primary: var(--primary);
+    --o-primary-light: var(--primary);
+    --o-padding: 0.5em 0.875em;
+    --o-border-radius: 5px;
+    --o-border-width: 1px;
+    /* --o-border-color: #94a3b8; */
+    --o-border-color: #5F5F5F;
+    --o-bg: #171717;
+    --o-text: #FAFAFA;
+    --o-shadow: none;
+    /* --o-shadow-focus: 0px 1px 2px 1px #2b32b2b3; */
+    --o-shadow-focus: none;
+    --o-select-arrow: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23444' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    --o-disabled: #5F5F5F;
+    --o-disabled2: #3C3C3C;
+
+
+    /* Checkbox */
+    --checbox-bg: #fff;
+    --checkbox-border-radius: 2px;
+    --checkbox-border-color: #94a3b8;
+    --checkbox-label-color: var(--text-base);
+    --tick-color: #fff;
+    --switch-thumb: #94a3b8;
+    --switch-thumb-checked: #fff;
+
+    /* OptionsWrapper */
+    --o-dropdown-bg: #171717;
+    --o-dropdown-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+
+    /* Select */
+    --o-option-input-bg: var(--content);
+    --o-option-selected-bg: var(--bg-main-2);
+    --o-option-hover-bg: var(--primary);
+    --o-option-selected-text: var(--text-base);
+
+    /* DatePicker */
+    --o-text-light: #888888;
+    --o-date-selected-text: var(--text-base);
+    --o-date-selected-bg: var(--bg-main-2);
+
+    /* Phone Input */
+    --o-phone-bg: transparent;
+}
+/* 
+html.dark {
+    --o-border-color: #94a3b8;
+    --o-bg: #1F252A;
+    --o-border-color: transparent;
+    --o-text: #f1f5f9;
+
+    --checbox-bg: #232227;
+    --checkbox-border-color: transparent;
+
+    --o-dropdown-bg: #1F252A;
+} */

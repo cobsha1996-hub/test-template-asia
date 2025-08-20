@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" x="14.2" y="14" width="171.59" height="171.59"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="127.15" y1="47.59" x2="72" y2="153.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ec537b"/>
+      <stop offset=".1" stop-color="#e63286"/>
+      <stop offset=".48" stop-color="#ad41ec"/>
+      <stop offset=".82" stop-color="#4b6df6"/>
+      <stop offset="1" stop-color="#3f98f7"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-1" width="200" height="200" rx="28" ry="28"/>
+  <g class="cls-4">
+    <g id="Messenger_Black_7272px">
+      <g id="Group_25656">
+        <g id="Group_25655">
+          <path id="Path_45968" class="cls-3" d="M99.84,47.37c-31.5,0-57.04,23.65-57.04,52.82.15,16.31,8.04,31.57,21.26,41.13v20.14l19.42-10.65c5.33,1.47,10.83,2.21,16.36,2.2,31.5,0,57.04-23.64,57.04-52.81s-25.54-52.83-57.04-52.83ZM105.51,118.49l-14.54-15.49-28.34,15.49,31.19-33.1,14.88,15.49,27.99-15.49-31.18,33.1h0Z"/>
+          <path id="Path_45969" class="cls-1" d="M62.64,118.53l31.24-33.08,14.68,15.25,28.15-15.25-31.17,33.08-14.61-15.54-28.29,15.54Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

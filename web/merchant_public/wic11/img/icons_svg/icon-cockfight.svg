@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 26" width="25" height="26">
+	<title>cockfight</title>
+	<defs>
+		<image  width="23" height="26" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABcAAAAaCAMAAABrajdMAAAAAXNSR0IB2cksfwAAAR1QTFRFAAAAno3/oI//oI7/oI//no7/oI7/oI//n4//n47/oI7/n4//n47/m4v/oI//oY//oI7/oI7/n4//oI//no//j5qlnZHxoI7/n4//oI7/n43/jpmjj5ejoI7/n4//no7/n47/oY7/n43/oI7/no3/nIz/oY7/n4//oY7/oI//r///qvPzoI7/oI7/oo7/n4//oI//oI//oY7/oI7/qvDxqvHzrvf3n47/oI3/r/f3qvHxrPn5rPX1p/f3q/HxqfLyqvHxqvHyqvHxqvHyoI7/qPLyqfHxqfX1q/HyqvHzqvDwq/Hxq/HxqvDyq/Dwq/Lyq/PzqvLyqvDyoI7/q/PzoI7/n47/oY//oI//n4//oI7/oI7/n4//oY7/oI//G5SKOgAAAF90Uk5TAEzTt8N8vtyIPeJA0C6x28fJIM9kMG1+EOZK8EDe2HHoxLi/Vx+HoNiUEFffkz8wn7rX1N+4PKXMINwuSj1wmH7E5bezZJJK1KXTz5TQnXSPn76XfPOHpquSxNlw4OUfYjlrAAABiklEQVR4nF3RXS8jURgH8P8/aEfboSnWtIimpgjraldEKhs3XiPiA+DLudnblUi4LBHsXrFpsfU2F9rZho4araqXOm0nZOa5ODnP75yc85znEGA1nmEPwkW+NrLodG9tOw2nBwo+wXn/f4crRkD4iyHf2F3qIDVAbrs1bR5yk+diourBlGVRVlLEwEXfSTXrLFgL6otbKxHNfv8xMMRKVuGjhwXfGVWmCXz7Z2K4mfwdaAonvmYL1JWua0IJ72Oc3K2dMcEdMUpfDIqXPeAH4/UrJ0XNekIeuyK8I/uYKsc/Kpx+ireXfOL8wTt9hps1G0piuKdy2K6Zwge0EubKmaTweaLo2pJ6T0U/EW3JpLHA/LZYWOQvKIbLrDpCtz1nmMlVunnfepJE5FVDzSH3h49SiHlajxOiyOAlLBdJYyhT75sUfNQ/HfLs37RLtFp6K1v/aEXkO98aNhYOirrdo6NcLy0d5XXYHct/TrGy9vEvNl/dSzlcNZ7aYj89TYbDFdOd86qHgZyVvwNKOn+UCwpRGAAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="1" y="0"/>
+</svg>

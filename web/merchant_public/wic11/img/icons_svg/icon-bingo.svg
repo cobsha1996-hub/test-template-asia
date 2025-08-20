@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" width="25" height="25">
+	<title>bingo</title>
+	<defs>
+		<image  width="25" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAMAAADzN3VRAAAAAXNSR0IB2cksfwAAAQhQTFRFAAAAno7/oI//oI7/oI7/oI//n47/oY7/n4//n4//oI7/oY7/r/f3qvT0r///oI7/qvHxqvDyq/Hxq/HxqvDwrPn5qvHyqvPzqfDxqvDxq/Hxq/Hyq/HyrPX1n47/oI7/oY//qfHxq/LzqvPzq/Dxq/Dxq/Hxq/Pzrf//qfHxrPLyq/LyqfX1oY7/q/HyqvHxqfDyqvLyq/Dxq/LyqvHxqvHzqvHzrPDyqvDxrvf3m4v/oI7/oI//oI//oI7/n4//n4//oY//oY7/n47/n43/oI3/oY7/oI7/no7/oI3/oI7/no3/oI3/n47/oo3/oY7/n47/oI7/oI7/n47/oY7/no3/oY//oI//rVtakAAAAFh0Uk5TAHzD19/Nh8SgIKzQIDAQxMzQoNj2LsRX4t98s9RKPcnY39HM4PXJQB9xh55K4N2o06zzZNiluNPOPC6Tn8S/iHDuwNBK1W/t4Nz05d3Sbu3d4unIzlfyqwhmlokAAAE5SURBVHicfZJNS8NAEIbnzaHFpGg1xUsxRmj10gpeFHvwYPWgVEHUXymoB4se/AAPttqLUMRLBamgpZIK2pgShDibPdTEtLPssDvPzszO7oAILBQQT4FLoDjgUEhGABuI9xL4otFPMYjETHSJ1B+MuU4S6OhWin1VDvya/tbwYgDmM80AT5lGFu+TnABW6iHXbpOJfJ3mgftMY9yE7X0YfLyWU+8oL0hyDlXdmm1pXXWK7MeF1jQqkkSKTwp+PfCE4XZJ1OPdSLLyh/ja866Z8N1WL333el8XL5isnQ8ivFwHBaORcibJxpXYSU+pi2VJIqOVBpKCIFv/8xzLaDun4Tybh0PyDCP8Bru1ZpAYWUH2ys5+R9h0q68nDoxFxJRe1CdwH5BWqjTDdmP5xOZSYttHoX6j9JtLv5YahLUc55MBAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 20" width="21" height="20">
+	<title>blog</title>
+	<defs>
+		<image  width="21" height="20" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAUCAMAAABVlYYBAAAAAXNSR0IB2cksfwAAAG9QTFRFAAAAoY//oI//oY//oI//oI//oY//oo7/n4//oY7/oI//oY7/oY7/n4//n4//n4//oo//oY7/oY7/oI7/nIz/oI//n4//oY7/oY7/oI7/oY7/qvLyq/DyqvHzr///q/Pzr/f3qvPzqvDyqvT0oY7/tAfO7QAAACV0Uk5TAIDf/8+ffz8gT69v0DAQQHCQwPAfv1DgsN2gYL+QEEAgP8AwX+VM5zsAAACZSURBVHicrZBLC4JAFIXvQUlnhhoKsUUU/f//FIRBqygfpY00Tre0B7lp4Vl9fIvDvQeELleiENavnRMXQHW2kmgcJ9NWYl4W9MhEAvsnUXyDZ1ukcanylvT5Y+lNQ9kFCLueXbHd9uwajDb5bQgYsRn8sr/ta8kvy0vCEzDLxFdHolkKrzG6iPit+CBGJ+1cHgbIpnUVmfQO0Z9Xjx4GmTMAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

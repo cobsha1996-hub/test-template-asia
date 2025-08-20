@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="19.004" height="14.002" viewBox="0 0 19.004 14.002">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#006cff"/>
+      <stop offset="1" stop-color="#1643a2"/>
+    </linearGradient>
+  </defs>
+  <g id="icon" transform="translate(-15.254 -5.999)">
+    <g id="Group_40298" data-name="Group 40298" transform="translate(13.256 1)">
+      <path id="Union_113" data-name="Union 113" d="M18462,17045v-2h19v2Zm0-6v-2h19v2Zm0-6v-2h19v2Z" transform="translate(-18460 -17026)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

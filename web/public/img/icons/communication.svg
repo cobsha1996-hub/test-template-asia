@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45" height="45" viewBox="0 0 45 45">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4f78e8"/>
+      <stop offset="1" stop-color="#032ea1"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_42350" data-name="Group 42350" transform="translate(-4104 168)">
+    <g id="Group_42334" data-name="Group 42334" transform="translate(4104 -168)">
+      <rect id="background" width="45" height="45" rx="5" fill="url(#linear-gradient)"/>
+    </g>
+    <g id="Group_42349" data-name="Group 42349" transform="translate(4110.702 -161.298)">
+      <rect id="Rectangle_54598" data-name="Rectangle 54598" width="30" height="30" transform="translate(0.298 0.298)" fill="none"/>
+      <g id="group-users" transform="translate(0.276 4.787)">
+        <ellipse id="Ellipse_1184" data-name="Ellipse 1184" cx="3" cy="3.5" rx="3" ry="3.5" transform="translate(2.021 -0.489)" fill="#fff"/>
+        <path id="Path_95302" data-name="Path 95302" d="M9.435,11.385A9.048,9.048,0,0,0,5.177,19.06H2.589A2.6,2.6,0,0,1,0,16.471V13.883A3.894,3.894,0,0,1,3.883,10H6.471a3.883,3.883,0,0,1,2.964,1.385Z" transform="translate(0 -1.568)" fill="#fff"/>
+        <ellipse id="Ellipse_1185" data-name="Ellipse 1185" cx="3" cy="3.5" rx="3" ry="3.5" transform="translate(23.021 -0.489)" fill="#fff"/>
+        <path id="Path_95303" data-name="Path 95303" d="M26.145,13.883v2.589a2.6,2.6,0,0,1-2.589,2.589H20.968a9.048,9.048,0,0,0-4.257-7.674A3.883,3.883,0,0,1,19.674,10h2.589a3.894,3.894,0,0,1,3.883,3.883Z" transform="translate(4.918 -1.568)" fill="#fff"/>
+        <ellipse id="Ellipse_1186" data-name="Ellipse 1186" cx="6" cy="5" rx="6" ry="5" transform="translate(9.021 -0.489)" fill="#fff"/>
+        <path id="Path_95304" data-name="Path 95304" d="M21.531,18.471v1.294a3.894,3.894,0,0,1-3.883,3.883H9.883A3.894,3.894,0,0,1,6,19.766V18.471A6.471,6.471,0,0,1,12.471,12H15.06A6.471,6.471,0,0,1,21.531,18.471Z" transform="translate(1.766 -0.979)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

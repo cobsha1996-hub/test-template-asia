@@ -1,0 +1,578 @@
+@font-face {
+  font-family: 'icomoon';
+  src: url('../fonts/icomoon.eot?4qm07h');
+  src: url('../fonts/icomoon.eot?4qm07h#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?4qm07h') format('truetype'),
+    url('../fonts/icomoon.woff?4qm07h') format('woff'),
+    url('../fonts/icomoon.svg?4qm07h#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-arrow-next:before {
+  content: "\e900";
+}
+.icon-tick:before {
+  content: "\e901";
+}
+.icon-h5-menu-account:before {
+  content: "\e902";
+}
+.icon-affiliate:before {
+  content: "\e903";
+}
+.icon-promo-all:before {
+  content: "\e904";
+}
+.icon-amount:before {
+  content: "\e905";
+}
+.icon-angpow:before {
+  content: "\e906";
+}
+.icon-back:before {
+  content: "\e907";
+}
+.icon-bank-detail:before {
+  content: "\e908";
+}
+.icon-verify-bank:before {
+  content: "\e909";
+}
+.icon-online-payment:before {
+  content: "\e90a";
+}
+.icon-bulb:before {
+  content: "\e90b";
+}
+.icon-calendar:before {
+  content: "\e90c";
+}
+.icon-card:before {
+  content: "\e90d";
+}
+.icon-caret-down:before {
+  content: "\e90e";
+}
+.icon-security-password:before {
+  content: "\e90f";
+}
+.icon-chat:before {
+  content: "\e910";
+}
+.icon-circle-minus:before {
+  content: "\e911";
+}
+.icon-circle-plus:before {
+  content: "\e912";
+}
+.icon-close:before {
+  content: "\e913";
+}
+.icon-close-with-circle:before {
+  content: "\e914";
+}
+.icon-cockfight:before {
+  content: "\e915";
+}
+.icon-copy:before {
+  content: "\e916";
+}
+.icon-info-center:before {
+  content: "\e917";
+}
+.icon-countdown:before {
+  content: "\e918";
+}
+.icon-deposit:before {
+  content: "\e919";
+}
+.icon-down:before {
+  content: "\e91a";
+}
+.icon-dropdown:before {
+  content: "\e91b";
+}
+.icon-dropup:before {
+  content: "\e91c";
+}
+.icon-edit:before {
+  content: "\e91d";
+}
+.icon-download:before {
+  content: "\e91e";
+}
+.icon-security-email:before {
+  content: "\e91f";
+}
+.icon-esport:before {
+  content: "\e920";
+}
+.icon-visibility:before {
+  content: "\e921";
+}
+.icon-failed .path1:before {
+  content: "\e922";
+  color: rgb(215, 68, 62);
+}
+.icon-failed .path2:before {
+  content: "\e923";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-filter:before {
+  content: "\e924";
+}
+.icon-fish:before {
+  content: "\e925";
+}
+.icon-invisible:before {
+  content: "\e926";
+}
+.icon-history:before {
+  content: "\e927";
+}
+.icon-home:before {
+  content: "\e928";
+}
+.icon-in-progress:before {
+  content: "\e929";
+}
+.icon-info:before {
+  content: "\e92a";
+}
+.icon-fullfill-info .path1:before {
+  content: "\e92b";
+  color: rgb(255, 255, 255);
+}
+.icon-fullfill-info .path2:before {
+  content: "\e92c";
+  margin-left: -1.0244140625em;
+  color: rgb(255, 41, 23);
+}
+.icon-languages:before {
+  content: "\e92d";
+}
+.icon-leaderboard:before {
+  content: "\e92e";
+}
+.icon-live:before {
+  content: "\e92f";
+}
+.icon-live-chat:before {
+  content: "\e930";
+}
+.icon-lock:before {
+  content: "\e931";
+}
+.icon-logout:before {
+  content: "\e932";
+}
+.icon-lottery:before {
+  content: "\e933";
+}
+.icon-luckyspin:before {
+  content: "\e934";
+}
+.icon-more:before {
+  content: "\e935";
+}
+.icon-mission-dairy:before {
+  content: "\e936";
+}
+.icon-ewallet:before {
+  content: "\e937";
+}
+.icon-verify-mobile:before {
+  content: "\e938";
+}
+.icon-new:before {
+  content: "\e939";
+}
+.icon-next:before {
+  content: "\e93a";
+}
+.icon-notification:before {
+  content: "\e93b";
+}
+.icon-reward-center:before {
+  content: "\e93c";
+}
+.icon-plus:before {
+  content: "\e93d";
+}
+.icon-instantwin:before {
+  content: "\e93e";
+}
+.icon-progressing:before {
+  content: "\e93f";
+}
+.icon-promo-center:before {
+  content: "\e940";
+}
+.icon-bingo:before {
+  content: "\e941";
+}
+.icon-promotion:before {
+  content: "\e942";
+}
+.icon-rakeback:before {
+  content: "\e943";
+}
+.icon-recommended:before {
+  content: "\e944";
+}
+.icon-referral:before {
+  content: "\e945";
+}
+.icon-header-refresh:before {
+  content: "\e946";
+}
+.icon-refresh:before {
+  content: "\e947";
+}
+.icon-search:before {
+  content: "\e948";
+}
+.icon-security-center:before {
+  content: "\e949";
+}
+.icon-slot:before {
+  content: "\e94a";
+}
+.icon-special:before {
+  content: "\e94b";
+}
+.icon-sport:before {
+  content: "\e94c";
+}
+.icon-successful .path1:before {
+  content: "\e94d";
+  color: rgb(58, 181, 75);
+}
+.icon-successful .path2:before {
+  content: "\e94e";
+  margin-left: -0.9765625em;
+  color: rgb(255, 255, 255);
+}
+.icon-telegram:before {
+  content: "\e94f";
+}
+.icon-security-progress:before {
+  content: "\e950";
+}
+.icon-tooltip:before {
+  content: "\e951";
+}
+.icon-up:before {
+  content: "\e952";
+}
+.icon-upload:before {
+  content: "\e953";
+}
+.icon-verify-profile:before {
+  content: "\e954";
+}
+.icon-vip:before {
+  content: "\e955";
+}
+.icon-wallet:before {
+  content: "\e956";
+}
+.icon-warning .path1:before {
+  content: "\e957";
+  color: rgb(255, 206, 0);
+}
+.icon-warning .path2:before {
+  content: "\e958";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path3:before {
+  content: "\e959";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path4:before {
+  content: "\e95a";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-warning .path5:before {
+  content: "\e95b";
+  margin-left: -1em;
+  color: rgb(14, 14, 15);
+}
+.icon-whatsapp:before {
+  content: "\e95c";
+}
+.icon-withdrawal:before {
+  content: "\e95d";
+}
+.icon-annoucement:before {
+  content: "\e95e";
+}
+.icon-other-bonus:before {
+  content: "\e95f";
+}
+.icon-hot:before {
+  content: "\e960";
+}
+.icon-save-qr-code:before {
+  content: "\e961";
+}
+.icon-promo-balance:before {
+  content: "\e962";
+}
+.icon-blog:before {
+  content: "\e963";
+}
+.icon-cricket:before {
+  content: "\e964";
+}
+.icon-solid-events:before {
+  content: "\e965";
+}
+.icon-solid-live-sports:before {
+  content: "\e966";
+}
+.icon-solid-casino:before {
+  content: "\e967";
+}
+.icon-skype:before {
+  content: "\e968";
+}
+.icon-facebook:before {
+  content: "\e969";
+}
+.icon-phone:before {
+  content: "\e96a";
+}
+.icon-line:before {
+  content: "\e96b";
+}
+.icon-redeemption-code:before {
+  content: "\e96c";
+}
+.icon-predictor:before {
+  content: "\e96d";
+}
+.icon-egames:before {
+  content: "\e96e";
+}
+.icon-partnership:before {
+  content: "\e96f";
+}
+.icon-recently-played:before {
+  content: "\e97c";
+}
+.icon-instant-rebate:before {
+  content: "\e970";
+}
+.icon-address:before {
+  content: "\e971";
+}
+.icon-daily-check-in-promo:before {
+  content: "\e972";
+}
+.icon-sign-in-task:before {
+  content: "\e973";
+}
+.icon-check-in-coin .path1:before {
+  content: "\e974";
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path2:before {
+  content: "\e975";
+  margin-left: -1em;
+  color: rgb(255, 240, 179);
+}
+.icon-check-in-coin .path3:before {
+  content: "\e976";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-check-in-coin .path4:before {
+  content: "\e977";
+  margin-left: -1em;
+  color: rgb(242, 138, 0);
+}
+.icon-check-in-coin .path5:before {
+  content: "\e978";
+  margin-left: -1em;
+  color: rgb(219, 88, 0);
+}
+.icon-check-in-coin .path6:before {
+  content: "\e979";
+  margin-left: -1em;
+  color: rgb(188, 76, 0);
+}
+.icon-check-in-coin .path7:before {
+  content: "\e97a";
+  margin-left: -1em;
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path8:before {
+  content: "\e97b";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-badge:before {
+  content: "\e97d";
+}
+.icon-bank-card:before {
+  content: "\e97e";
+}
+.icon-circle-down:before {
+  content: "\e97f";
+}
+.icon-circle-up:before {
+  content: "\e980";
+}
+.icon-security-id:before {
+  content: "\e981";
+}
+.icon-double-right-arrow:before {
+  content: "\e982";
+}
+.icon-exchange:before {
+  content: "\e983";
+}
+.icon-link:before {
+  content: "\e984";
+}
+.icon-minus:before {
+  content: "\e985";
+}
+.icon-profile:before {
+  content: "\e986";
+}
+.icon-outline-circle-back:before {
+  content: "\e987";
+}
+.icon-prestigious:before {
+  content: "\e988";
+}
+.icon-question-circle:before {
+  content: "\e989";
+}
+.icon-specific-background:before {
+  content: "\e98a";
+}
+.icon-statement:before {
+  content: "\e98b";
+}
+.icon-trophy:before {
+  content: "\e98c";
+}
+.icon-favourite:before {
+  content: "\e98d";
+  color: #ff0b0b;
+}
+.icon-user:before {
+  content: "\e98e";
+}
+.icon-verify-email:before {
+  content: "\e98f";
+}
+.icon-security-mobile:before {
+  content: "\e990";
+}
+.icon-wallet-restore:before {
+  content: "\e991";
+}
+.icon-upgrade-bonus:before {
+  content: "\e992";
+}
+.icon-weekly-bonus:before {
+  content: "\e993";
+}
+.icon-holiday-bonus:before {
+  content: "\e994";
+}
+.icon-birthday-bonus:before {
+  content: "\e995";
+}
+.icon-month-bonus:before {
+  content: "\e996";
+}
+.icon-vip-gift:before {
+  content: "\e997";
+}
+.icon-daily-aid-bonus:before {
+  content: "\e998";
+}
+.icon-circle-next:before {
+  content: "\e999";
+}
+.icon-login:before {
+  content: "\e99a";
+}
+.icon-submit:before {
+  content: "\e99b";
+}
+.icon-verify:before {
+  content: "\e99c";
+}
+.icon-send:before {
+  content: "\e99d";
+}
+.icon-bank-acc-number:before {
+  content: "\e99e";
+}
+.icon-signup:before {
+  content: "\e99f";
+}
+.icon-claimed:before {
+  content: "\e9a0";
+}
+.icon-no-record:before {
+  content: "\e9a1";
+}
+.icon-bet-commission:before {
+  content: "\e9a2";
+}
+.icon-thai-currency:before {
+  content: "\e9a3";
+}
+.icon-h5-notifications:before {
+  content: "\e9a4";
+}
+.icon-rebate:before {
+  content: "\e9a5";
+}
+.icon-monthly-aid-bonus:before {
+  content: "\e9a6";
+}
+.icon-weekly-aid-bonus:before {
+  content: "\e9a7";
+}
+.icon-vip-unlock:before {
+  content: "\e9a8";
+}
+.icon-vip-lock:before {
+  content: "\e9a9";
+}
+.icon-inbox:before {
+  content: "\e9aa";
+}
+.icon-casino-solid:before {
+  content: "\e932";
+}

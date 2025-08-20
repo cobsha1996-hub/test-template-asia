@@ -1,0 +1,1886 @@
+@font-face {
+  font-family: 'icomoon';
+  src: url('../fonts/icomoon.eot?1ralai');
+  src: url('../fonts/icomoon.eot?1ralai#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?1ralai') format('truetype'),
+    url('../fonts/icomoon.woff?1ralai') format('woff'),
+    url('../fonts/icomoon.svg?1ralai#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-agent-bonus:before {
+  content: "\e900";
+}
+.icon-partnership:before {
+  content: "\e901";
+}
+.icon-daily-check-in-promo .path1:before {
+  content: "\e902";
+  color: rgba(0, 0, 0, 0.5);
+}
+.icon-daily-check-in-promo .path2:before {
+  content: "\e903";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-daily-check-in-promo .path3:before {
+  content: "\e904";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-sign-in-task:before {
+  content: "\e905";
+}
+.icon-check-in-successful .path1:before {
+  content: "\e906";
+  color: rgb(59, 181, 74);
+}
+.icon-check-in-successful .path2:before {
+  content: "\e907";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-claimed:before {
+  content: "\ef4f";
+}
+.icon-hot-game:before {
+  content: "\eb73";
+}
+.icon-blog:before {
+  content: "\eb74";
+}
+.icon-egames:before {
+  content: "\eb75";
+}
+.icon-cricket:before {
+  content: "\eb76";
+}
+.icon-promo-daily:before {
+  content: "\eb77";
+}
+.icon-promo-special:before {
+  content: "\eb78";
+}
+.icon-all-games:before {
+  content: "\eb79";
+}
+.icon-hot-game-fill:before {
+  content: "\eb7a";
+}
+.icon-affiliate:before {
+  content: "\eb7b";
+}
+.icon-promo-other:before {
+  content: "\eb7c";
+}
+.icon-redeemption-code:before {
+  content: "\eb7d";
+}
+.icon-promo-all:before {
+  content: "\eb7e";
+}
+.icon-promo-new-member:before {
+  content: "\eb7f";
+}
+.icon-promo-hot:before {
+  content: "\eb80";
+}
+.icon-h5-header-deposit:before {
+  content: "\eb81";
+}
+.icon-wallet-restore:before {
+  content: "\eb82";
+}
+.icon-restore:before {
+  content: "\eb83";
+}
+.icon-min-max:before {
+  content: "\eb84";
+}
+.icon-new-icon:before {
+  content: "\eb85";
+}
+.icon-security-center:before {
+  content: "\eb86";
+}
+.icon-share:before {
+  content: "\eb87";
+}
+.icon-h5-menu-promotion:before {
+  content: "\eb88";
+}
+.icon-h5-menu:before {
+  content: "\eb89";
+}
+.icon-h5-menu-withdraw:before {
+  content: "\eb8a";
+}
+.icon-h5-menu-deposit:before {
+  content: "\eb8b";
+}
+.icon-h5-menu-app:before {
+  content: "\eb8c";
+}
+.icon-h5-menu-referral:before {
+  content: "\eb8d";
+}
+.icon-h5-menu-account:before {
+  content: "\eb8e";
+}
+.icon-security-email:before {
+  content: "\eb8f";
+}
+.icon-security-id:before {
+  content: "\eb90";
+}
+.icon-security-mobile:before {
+  content: "\eb91";
+}
+.icon-security-password:before {
+  content: "\eb92";
+}
+.icon-reward-center:before {
+  content: "\e908";
+}
+.icon-verify-profile:before {
+  content: "\eb93";
+}
+.icon-verify-email:before {
+  content: "\eb94";
+}
+.icon-verify-mobile:before {
+  content: "\eb95";
+}
+.icon-verify-bank:before {
+  content: "\eb96";
+}
+.icon-timer:before {
+  content: "\eb97";
+}
+.icon-download:before {
+  content: "\eb98";
+}
+.icon-promo-box:before {
+  content: "\eb99";
+}
+.icon-contact-us-sidemenu:before {
+  content: "\eb9a";
+}
+.icon-info-center-sidemenu:before {
+  content: "\eb9b";
+}
+.icon-language-sidemenu:before {
+  content: "\eb9c";
+}
+.icon-lottery:before {
+  content: "\eb9d";
+}
+.icon-luckyspin:before {
+  content: "\eb9e";
+}
+.icon-bingo:before {
+  content: "\eb9f";
+}
+.icon-annoucement:before {
+  content: "\eba0";
+}
+.icon-info-center:before {
+  content: "\eba1";
+}
+.icon-home:before {
+  content: "\eba2";
+}
+.icon-invisible:before {
+  content: "\eba3";
+}
+.icon-visibility:before {
+  content: "\eba4";
+}
+.icon-wallet:before {
+  content: "\eba5";
+}
+.icon-profile:before {
+  content: "\eba6";
+}
+.icon-bank-detail:before {
+  content: "\eba7";
+}
+.icon-statement:before {
+  content: "\eba8";
+}
+.icon-mission-dairy:before {
+  content: "\eba9";
+}
+.icon-cs:before {
+  content: "\ebaa";
+}
+.icon-vip:before {
+  content: "\ebab";
+}
+.icon-slot:before {
+  content: "\ebac";
+}
+.icon-promotion:before {
+  content: "\ebad";
+}
+.icon-live:before {
+  content: "\ebae";
+}
+.icon-leaderboard:before {
+  content: "\ebaf";
+}
+.icon-esport:before {
+  content: "\ebb0";
+}
+.icon-cockfight:before {
+  content: "\ebb1";
+}
+.icon-card:before {
+  content: "\ebb2";
+}
+.icon-angpow:before {
+  content: "\ebb3";
+}
+.icon-fish:before {
+  content: "\ebb4";
+}
+.icon-predictor:before {
+  content: "\ebb5";
+}
+.icon-announcement-mobile:before {
+  content: "\ebb6";
+}
+.icon-user:before {
+  content: "\ebb7";
+}
+.icon-notification:before {
+  content: "\ebb8";
+}
+.icon-history:before {
+  content: "\ebb9";
+}
+.icon-rakeback:before {
+  content: "\ebba";
+}
+.icon-referral:before {
+  content: "\ebbb";
+}
+.icon-withdrawal:before {
+  content: "\ebbc";
+}
+.icon-deposit:before {
+  content: "\ebbd";
+}
+.icon-social-zalo .path1:before {
+  content: "\ebbe";
+  color: rgb(0, 0, 0);
+}
+.icon-social-zalo .path2:before {
+  content: "\ef50";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-social-zalo .path3:before {
+  content: "\ef51";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-social-viber:before {
+  content: "\ebbf";
+}
+.icon-social-youtube:before {
+  content: "\ebc0";
+}
+.icon-social-yahoo:before {
+  content: "\ebc1";
+}
+.icon-social-twitter:before {
+  content: "\ebc2";
+}
+.icon-social-whatsapp:before {
+  content: "\ebc3";
+}
+.icon-social-tiktok:before {
+  content: "\ebc4";
+}
+.icon-social-instagram:before {
+  content: "\ebc5";
+}
+.icon-social-skype:before {
+  content: "\ebc6";
+}
+.icon-social-wechat:before {
+  content: "\ebc7";
+}
+.icon-social-bbm:before {
+  content: "\ebc8";
+}
+.icon-social-line:before {
+  content: "\ebc9";
+}
+.icon-social-telegram:before {
+  content: "\ebca";
+}
+.icon-social-facebook:before {
+  content: "\ebcb";
+}
+.icon-instantwin:before {
+  content: "\ebcc";
+}
+.icon-sport:before {
+  content: "\ebcd";
+}
+.icon-hamburger:before {
+  content: "\ebce";
+}
+.icon-logout:before {
+  content: "\ebcf";
+}
+.icon-mission-countdown:before {
+  content: "\ebd0";
+}
+.icon-daily-check-in .path1:before {
+  content: "\ebd1";
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path2:before {
+  content: "\ef52";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path3:before {
+  content: "\ef53";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path4:before {
+  content: "\ef54";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path5:before {
+  content: "\ef55";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path6:before {
+  content: "\ef56";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 255, 255);
+}
+.icon-daily-check-in .path7:before {
+  content: "\ef57";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path8:before {
+  content: "\ef58";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path9:before {
+  content: "\ef59";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path10:before {
+  content: "\ef5a";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path11:before {
+  content: "\ef5b";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path12:before {
+  content: "\ef5c";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 255, 255);
+}
+.icon-daily-check-in .path13:before {
+  content: "\ef5d";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path14:before {
+  content: "\ef5e";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path15:before {
+  content: "\ef5f";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path16:before {
+  content: "\ef60";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path17:before {
+  content: "\ef61";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path18:before {
+  content: "\ef62";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path19:before {
+  content: "\ef63";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path20:before {
+  content: "\ef64";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path21:before {
+  content: "\ef65";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path22:before {
+  content: "\ef66";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path23:before {
+  content: "\ef67";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path24:before {
+  content: "\ef68";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path25:before {
+  content: "\ef69";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path26:before {
+  content: "\ef6a";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path27:before {
+  content: "\ef6b";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path28:before {
+  content: "\ef6c";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path29:before {
+  content: "\ef6d";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path30:before {
+  content: "\ef6e";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-deposit .path1:before {
+  content: "\ebd2";
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path2:before {
+  content: "\ef6f";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path3:before {
+  content: "\ef70";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path4:before {
+  content: "\ef71";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path5:before {
+  content: "\ef72";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path6:before {
+  content: "\ef73";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path7:before {
+  content: "\ef74";
+  margin-left: -0.7861328125em;
+  color: rgb(242, 141, 74);
+}
+.icon-daily-deposit .path8:before {
+  content: "\ef75";
+  margin-left: -0.7861328125em;
+  color: rgb(242, 141, 74);
+}
+.icon-daily-deposit .path9:before {
+  content: "\ef76";
+  margin-left: -0.7861328125em;
+  color: rgb(183, 82, 24);
+}
+.icon-daily-deposit .path10:before {
+  content: "\ef77";
+  margin-left: -0.7861328125em;
+  color: rgb(183, 82, 24);
+}
+.icon-daily-deposit .path11:before {
+  content: "\ef78";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path12:before {
+  content: "\ef79";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path13:before {
+  content: "\ef7a";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path14:before {
+  content: "\ef7b";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path15:before {
+  content: "\ef7c";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path16:before {
+  content: "\ef7d";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path17:before {
+  content: "\ef7e";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path18:before {
+  content: "\ef7f";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path19:before {
+  content: "\ef80";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path20:before {
+  content: "\ef81";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path21:before {
+  content: "\ef82";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path22:before {
+  content: "\ef83";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path23:before {
+  content: "\ef84";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path24:before {
+  content: "\ef85";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path25:before {
+  content: "\ef86";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path26:before {
+  content: "\ef87";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path27:before {
+  content: "\ef88";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path28:before {
+  content: "\ef89";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path29:before {
+  content: "\ef8a";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path30:before {
+  content: "\ef8b";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path31:before {
+  content: "\ef8c";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path32:before {
+  content: "\ef8d";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path33:before {
+  content: "\ef8e";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path34:before {
+  content: "\ef8f";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path35:before {
+  content: "\ef90";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path36:before {
+  content: "\ef91";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path37:before {
+  content: "\ef92";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path38:before {
+  content: "\ef93";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path39:before {
+  content: "\ef94";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path40:before {
+  content: "\ef95";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path41:before {
+  content: "\ef96";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path42:before {
+  content: "\ef97";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path43:before {
+  content: "\ef98";
+  margin-left: -0.7861328125em;
+  color: rgb(241, 133, 10);
+}
+.icon-daily-deposit .path44:before {
+  content: "\ef99";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path45:before {
+  content: "\ef9a";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path46:before {
+  content: "\ef9b";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path47:before {
+  content: "\ef9c";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path48:before {
+  content: "\ef9d";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path49:before {
+  content: "\ef9e";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path50:before {
+  content: "\ef9f";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path51:before {
+  content: "\efa0";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path52:before {
+  content: "\efa1";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path53:before {
+  content: "\efa2";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path54:before {
+  content: "\efa3";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path55:before {
+  content: "\efa4";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path56:before {
+  content: "\efa5";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path57:before {
+  content: "\efa6";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path58:before {
+  content: "\efa7";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path59:before {
+  content: "\efa8";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path60:before {
+  content: "\efa9";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path61:before {
+  content: "\efaa";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path62:before {
+  content: "\efab";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path63:before {
+  content: "\efac";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path64:before {
+  content: "\efad";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path65:before {
+  content: "\efae";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path66:before {
+  content: "\efaf";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path67:before {
+  content: "\efb0";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path68:before {
+  content: "\efb1";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path69:before {
+  content: "\efb2";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path70:before {
+  content: "\efb3";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path71:before {
+  content: "\efb4";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path72:before {
+  content: "\efb5";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path73:before {
+  content: "\efb6";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path74:before {
+  content: "\efb7";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path75:before {
+  content: "\efb8";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path76:before {
+  content: "\efb9";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-yesterday-loss .path1:before {
+  content: "\ebd3";
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path2:before {
+  content: "\efba";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path3:before {
+  content: "\efbb";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path4:before {
+  content: "\efbc";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path5:before {
+  content: "\efbd";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path6:before {
+  content: "\efbe";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path7:before {
+  content: "\efbf";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path8:before {
+  content: "\efc0";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path9:before {
+  content: "\efc1";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path10:before {
+  content: "\efc2";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path11:before {
+  content: "\efc3";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path12:before {
+  content: "\efc4";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path13:before {
+  content: "\efc5";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path14:before {
+  content: "\efc6";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path15:before {
+  content: "\efc7";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path16:before {
+  content: "\efc8";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path17:before {
+  content: "\efc9";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path18:before {
+  content: "\efca";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path19:before {
+  content: "\efcb";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path20:before {
+  content: "\efcc";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path21:before {
+  content: "\efcd";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path22:before {
+  content: "\efce";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path23:before {
+  content: "\efcf";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path24:before {
+  content: "\efd0";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path25:before {
+  content: "\efd1";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path26:before {
+  content: "\efd2";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path27:before {
+  content: "\efd3";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path28:before {
+  content: "\efd4";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path29:before {
+  content: "\efd5";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path30:before {
+  content: "\efd6";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path31:before {
+  content: "\efd7";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path32:before {
+  content: "\efd8";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path33:before {
+  content: "\efd9";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path34:before {
+  content: "\efda";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path35:before {
+  content: "\efdb";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path36:before {
+  content: "\efdc";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path37:before {
+  content: "\efdd";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path38:before {
+  content: "\efde";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path39:before {
+  content: "\efdf";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path40:before {
+  content: "\efe0";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path41:before {
+  content: "\efe1";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path42:before {
+  content: "\efe2";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path43:before {
+  content: "\efe3";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path44:before {
+  content: "\efe4";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path45:before {
+  content: "\efe5";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path46:before {
+  content: "\efe6";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path47:before {
+  content: "\efe7";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-yesterday-loss .path48:before {
+  content: "\efe8";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path49:before {
+  content: "\efe9";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path50:before {
+  content: "\efea";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path51:before {
+  content: "\efeb";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path52:before {
+  content: "\efec";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-yesterday-loss .path53:before {
+  content: "\efed";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path54:before {
+  content: "\efee";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path55:before {
+  content: "\efef";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path56:before {
+  content: "\eff0";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path1:before {
+  content: "\ebd4";
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path2:before {
+  content: "\eff1";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path3:before {
+  content: "\eff2";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path4:before {
+  content: "\eff3";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path5:before {
+  content: "\eff4";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path6:before {
+  content: "\eff5";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path7:before {
+  content: "\eff6";
+  margin-left: -1em;
+  color: rgb(147, 147, 147);
+}
+.icon-valid-direct-referral .path8:before {
+  content: "\eff7";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path9:before {
+  content: "\eff8";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path10:before {
+  content: "\eff9";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path11:before {
+  content: "\effa";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path12:before {
+  content: "\effb";
+  margin-left: -1em;
+  color: rgb(88, 91, 100);
+}
+.icon-valid-direct-referral .path13:before {
+  content: "\effc";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path14:before {
+  content: "\effd";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path15:before {
+  content: "\effe";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path16:before {
+  content: "\efff";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path17:before {
+  content: "\f000";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path18:before {
+  content: "\f001";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path19:before {
+  content: "\f002";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path20:before {
+  content: "\f003";
+  margin-left: -1em;
+  color: rgb(136, 135, 193);
+}
+.icon-valid-direct-referral .path21:before {
+  content: "\f004";
+  margin-left: -1em;
+  color: rgb(136, 135, 193);
+}
+.icon-live-casino-kiv .path1:before {
+  content: "\ebd5";
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path2:before {
+  content: "\f005";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path3:before {
+  content: "\f006";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path4:before {
+  content: "\f007";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path5:before {
+  content: "\f008";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path6:before {
+  content: "\f009";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino-kiv .path7:before {
+  content: "\f00a";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino-kiv .path8:before {
+  content: "\f00b";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino-kiv .path9:before {
+  content: "\f00c";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino-kiv .path10:before {
+  content: "\f00d";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino-kiv .path11:before {
+  content: "\f00e";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino-kiv .path12:before {
+  content: "\f00f";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino-kiv .path13:before {
+  content: "\f010";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino-kiv .path14:before {
+  content: "\f011";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino-kiv .path15:before {
+  content: "\f012";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino-kiv .path16:before {
+  content: "\f013";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino-kiv .path17:before {
+  content: "\f014";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path18:before {
+  content: "\f015";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path19:before {
+  content: "\f016";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path20:before {
+  content: "\f017";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path21:before {
+  content: "\f018";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path22:before {
+  content: "\f019";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path23:before {
+  content: "\f01a";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path24:before {
+  content: "\f01b";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path25:before {
+  content: "\f01c";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path26:before {
+  content: "\f01d";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path27:before {
+  content: "\f01e";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path28:before {
+  content: "\f01f";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path29:before {
+  content: "\f020";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path30:before {
+  content: "\f021";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path31:before {
+  content: "\f022";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino-kiv .path32:before {
+  content: "\f023";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-live-casino-kiv .path33:before {
+  content: "\f024";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino-kiv .path34:before {
+  content: "\f025";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino-kiv .path35:before {
+  content: "\f026";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino-kiv .path36:before {
+  content: "\f027";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino-kiv .path37:before {
+  content: "\f028";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino-kiv .path38:before {
+  content: "\f029";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path39:before {
+  content: "\f02a";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path40:before {
+  content: "\f02b";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path41:before {
+  content: "\f02c";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path42:before {
+  content: "\f02d";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path43:before {
+  content: "\f02e";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path44:before {
+  content: "\f02f";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path45:before {
+  content: "\f030";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path46:before {
+  content: "\f031";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path47:before {
+  content: "\f032";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path48:before {
+  content: "\f033";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path49:before {
+  content: "\f034";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path50:before {
+  content: "\f035";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path51:before {
+  content: "\f036";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino-kiv .path52:before {
+  content: "\f037";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-card-games-kiv .path1:before {
+  content: "\ebd6";
+  color: rgb(242, 242, 242);
+}
+.icon-card-games-kiv .path2:before {
+  content: "\f038";
+  margin-left: -1em;
+  color: rgb(248, 255, 255);
+}
+.icon-card-games-kiv .path3:before {
+  content: "\f039";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games-kiv .path1:before {
+  content: "\ebd7";
+  color: rgb(91, 158, 192);
+}
+.icon-fish-games-kiv .path2:before {
+  content: "\f03a";
+  margin-left: -1em;
+  color: rgb(197, 234, 246);
+}
+.icon-fish-games-kiv .path3:before {
+  content: "\f03b";
+  margin-left: -1em;
+  color: rgb(202, 55, 24);
+}
+.icon-fish-games-kiv .path4:before {
+  content: "\f03c";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-fish-games-kiv .path5:before {
+  content: "\f03d";
+  margin-left: -1em;
+  color: rgb(126, 10, 10);
+}
+.icon-fish-games-kiv .path6:before {
+  content: "\f03e";
+  margin-left: -1em;
+  color: rgb(86, 10, 15);
+}
+.icon-fish-games-kiv .path7:before {
+  content: "\f03f";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games-kiv .path8:before {
+  content: "\f040";
+  margin-left: -1em;
+  color: rgb(67, 128, 163);
+}
+.icon-fish-games-kiv .path9:before {
+  content: "\f041";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games-kiv .path10:before {
+  content: "\f042";
+  margin-left: -1em;
+  color: rgb(67, 128, 163);
+}
+.icon-slot-kiv .path1:before {
+  content: "\ebd8";
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path2:before {
+  content: "\f043";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path3:before {
+  content: "\f044";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path4:before {
+  content: "\f045";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path5:before {
+  content: "\f046";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path6:before {
+  content: "\f047";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path7:before {
+  content: "\f048";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path8:before {
+  content: "\f049";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slot-kiv .path9:before {
+  content: "\f04a";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path10:before {
+  content: "\f04b";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path11:before {
+  content: "\f04c";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path12:before {
+  content: "\f04d";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path13:before {
+  content: "\f04e";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path14:before {
+  content: "\f04f";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slot-kiv .path15:before {
+  content: "\f050";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-slot-kiv .path16:before {
+  content: "\f051";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path17:before {
+  content: "\f052";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path18:before {
+  content: "\f053";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path19:before {
+  content: "\f054";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path20:before {
+  content: "\f055";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path21:before {
+  content: "\f056";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path22:before {
+  content: "\f057";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path23:before {
+  content: "\f058";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slot-kiv .path24:before {
+  content: "\f059";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path25:before {
+  content: "\f05a";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path26:before {
+  content: "\f05b";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path27:before {
+  content: "\f05c";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path28:before {
+  content: "\f05d";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path29:before {
+  content: "\f05e";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path30:before {
+  content: "\f05f";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path31:before {
+  content: "\f060";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path32:before {
+  content: "\f061";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path33:before {
+  content: "\f062";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path34:before {
+  content: "\f063";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path35:before {
+  content: "\f064";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path36:before {
+  content: "\f065";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path37:before {
+  content: "\f066";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path38:before {
+  content: "\f067";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path39:before {
+  content: "\f068";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path40:before {
+  content: "\f069";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path41:before {
+  content: "\f06a";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path42:before {
+  content: "\f06b";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path43:before {
+  content: "\f06c";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slot-kiv .path44:before {
+  content: "\f06d";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path45:before {
+  content: "\f06e";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path46:before {
+  content: "\f06f";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path47:before {
+  content: "\f070";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path48:before {
+  content: "\f071";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path49:before {
+  content: "\f072";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slot-kiv .path50:before {
+  content: "\f073";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-slot-kiv .path51:before {
+  content: "\f074";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-slot-kiv .path52:before {
+  content: "\f075";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slot-kiv .path53:before {
+  content: "\f076";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slot-kiv .path54:before {
+  content: "\f077";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slot-kiv .path55:before {
+  content: "\f078";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slot-kiv .path56:before {
+  content: "\f079";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slot-kiv .path57:before {
+  content: "\f07a";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}
+.icon-slot-kiv .path58:before {
+  content: "\f07b";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}
+.icon-slot-kiv .path59:before {
+  content: "\f07c";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}

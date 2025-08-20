@@ -1,0 +1,25 @@
+version: '3.0'
+services:
+  web-bdt:
+    image: node:18.16
+    container_name: demo-bdt
+    #restart: unless-stopped
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3007:3000"
+    networks:
+      - net
+    working_dir: /app/web
+    volumes:
+      - ../../:/app/web
+    command: sh -c "npm install && npm run build && node demo/bdt/.output/server/index.mjs"
+    environment:
+      - npm_config_project=demo
+      - npm_config_env=stage-bdt
+      - npm_config_demodir=bdt
+
+networks:
+  net:
+   driver: bridge

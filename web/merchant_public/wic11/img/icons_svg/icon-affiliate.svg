@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 18" width="25" height="18">
+	<title>affiliate</title>
+	<defs>
+		<image  width="25" height="18" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAASCAMAAACZ8IWSAAAAAXNSR0IB2cksfwAAAKJQTFRFAAAAoo//oI//oY7/oI//n4//oY7/n4//oY7/qvT0n4//r///rPLyr/f3qvDyq/HyoY//q/Dxq/HxqvDyq/Hyq/PzrPLyqvHzn4//oI//oY//oY7/qvHxno//qvHyqvLyoY7/p/f3q/Dyq/HzptP5qOLzq/HzqOD0o6H8orP8opz9pcX/oY7/qvDxoY7/pcr3o5r9pKf8qNP1q/Hxpsn1oZn+E8/R4QAAADZ0Uk5TAHDP0L9AkBDAMCAQXyDAoIDgcNCwQFCQMI9/sG9mn2BfPb+PLmp/W/BK4B/g8KCfkKjPgKCxpJxRzAAAAR5JREFUeJxVkU1Pg0AQhmekfBX5aMq2XNTEi2miJv7/n+DF+BETD+rFpKGk0uJKYUtxZkmgzoXZeWaH951F6AM51HDsMwtqsLFR/4gLJYwPO8rsfQMeQis18ZHSpvZybnJ2/ggBf0smMa5ghmusmRhNLEvw7YzJ5JsqwdYQSxoR5sEWdI3vVAWINktWM0znXxDaKR+ZuGNSUBcAZqLommdEkLeF1ubFkEmyYwGos09qTT461a4YUfk9KCtS7RaXawWGeCNy8WNIeYX5sjO4QHwB73S3QVGxlmjT9t5DNjZ3kJWxjWF/18/8bwdvnuhrLh4Hcpvy4AlqY2a3mi4iyVsNcDrlleLDQO6Q2zIU5/pp7o+mvaqj97FOBnLQq4U/lQpecjwGDt0AAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

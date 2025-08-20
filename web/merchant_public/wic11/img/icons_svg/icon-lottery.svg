@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" width="25" height="25">
+	<title>lottery</title>
+	<defs>
+		<image  width="25" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAMAAADzN3VRAAAAAXNSR0IB2cksfwAAAURQTFRFAAAAn4//oI//oI//oI//oY//oY7/oo//oY7/oY//oI//oY//oY3/oY7/n4//n4//oY7/oI7/oY7/n5//mZn/n47/oI7/n4//oI7/n47/oY//oY7/oI7/oY//oY//oJL/r///qvPzoY7/oY//oI//oY7/oI//oY7/oo//r/f3qvHyq/Dxq/HyqvDxoI//oY7/oY7/oI7/qvLyoI3/oI//oY7/oY//oJH/q/HyrPLyq/PzoI//oI3/oI//n47/oZD/oY7/qvDxn4//oI7/q/Hxq/HxqvDyq/DxqvDyq/Dyn47/qo7/oov/oY7/oI//ppD/qvT0oY//oY7/oI7/oI//q/Lyn47/oY7/oY//oI7/oI//oY7/oI//oY//n4//oY//oY//oo7/oI//oY7/oY7/oY//oI7/oY//oov/n4//oY7/oI7/+QuKCwAAAGx0Uk5TAFCfv+//T2Dj1nl/1l8g0Nj99AgK2NEw5N+YoNrj7iMQPxvz7tHZ+1Ign+//39zX+VZgU/j2yDOgUEDjzJQ9PMDwEPBwgMDgr79oCQvJmRcwm+HsaU/oy5KMytC6iMDQOT/R4LW43v4WvXW+hSFPRAAAAe9JREFUeJxNUltrE2EQPSdttgWbBMHQmIUaxWrWKrXigxe89aIvEaoiVFRURPAnCSJUUKlQRaQ+2GqRSqsPYixqExKxMdikMYqxRk0v2c/5dhPtvOzMd+Zy9swQNaM2pVTjUv3B/TTJ82/trOGK9+d/xO8UfNPuOls1srJQQ1rJrwjm3GrzC1pXVMFB/AHm4fN9QoQqg03MYsNnY0Ej7ZyVWJskVpUqlGH9SQvSFJ1BB7lY46KEzDS2JSVu3vGmi8vCtUWzLgOGV8V3GpPkfnLC8hDGa6vSnNi1BPUrc8hWkzRzCtgjqe+sBqCa2C7FL2VgmIefSfMjRUH2yV/4pwThW6DbZs9TINIiaOhJH9VY77y45QzQQ+8yoLNhZhOA1TanNZkCvP9qgrOIUiWxsVivceYcm0N4tC8PrB87moP52JljdvKR5hYe3Ssa+14IItxi9jQZS21lKlTE5gfW2u+J/g/St9Mzs2WEOMmHbV0fRQO749Xu9x6pM+PZE/G06NZ/HziVChRd3YKVyDBw+p7W8SzvAgPPQwEhbP6YPzAEnKnedvbT67sj+CAi4VwGl24B50ulcXenMd7ExetutyuDuKBGCvU7OD50mbym3atK3RjIj6+6nXMGkxJ3R1kaXlx9VVr29oaJg9W0XopjfwEBybFdNAu/3gAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

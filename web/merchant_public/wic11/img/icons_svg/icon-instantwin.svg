@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20">
+	<title>instantwin</title>
+	<defs>
+		<image  width="20" height="20" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAGZQTFRFAAAAoo//oI//oY7/oY7/oY7/oY7/n4//oY7/n4//n4//oo7/oI//oI//oI7/r/f3qvPzr///oY//qvHzqvDyq/HxqvDyqvLyoY7/n4//q/Pzq/HxqvHxq/HzoI//qvDxqvT0q/DxbCg4nAAAACJ0Uk5TAGCv0MCQ4DCgEEA/n7/wID8QgJDAgNBgsFBAcG+P788w4C5sVuoAAAD0SURBVHicVdBha4MwEAbg92pSTVkndV2Lg8H2/3/XHBZaJ1uNxtjbJXbg7kMiD+/l8AjLIinwipakmWgAkgVmIJuyqPrDDdGV5Q46Iz1YMt+cEzVBveBmyK3NBn4KY2rRglByayH2MpyBw9hAS7I8rUMOz7pCOMzkpJ1WxvfAUX0A+7GVQBikplSS2Gc/2+5MaY+IyRD6cbzpKlhEeq1nlc+t7yIq0u6epXTSd0wGM0aVXuUR0ZgLoirfmzHi7vGrLS4ode1kRtGEp+lAxlXF9eYT8BpuiuPyHXHjRvjwF5x1Ed+ILZ/m/ZX4nLf9zuhkC//qFzYid0E3p5t+AAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

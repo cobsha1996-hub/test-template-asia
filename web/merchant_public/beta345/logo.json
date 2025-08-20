@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/beta345/img/logo.png?v=1",
+        "logo_dark": "/beta345/img/logo-black.png?v=1",
+        "logo_app": "/beta345/img/logo-download.png?v=1",
+        "aspect_ratio": "20%"
+    }
+}

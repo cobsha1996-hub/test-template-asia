@@ -1,0 +1,651 @@
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    /* border: 1px solid transparent; */
+    transition: all 0.3s;
+    background-color: transparent;
+    padding: var(--o-padding);
+    font-weight: 600;
+    border-radius: var(--o-border-radius);
+}
+
+
+.btn.primary {
+    background: var(--bg-main-2);
+    color: #0D0D0D;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn.alternative {
+    background: var(--bg-main-2);
+    color: var(--text-base);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+    border: none;
+}
+
+.btn.main {
+    background: var(--bg-main-2);
+    color: var(--text-base);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.btn.shining {
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.isDesktop .btn.shining:hover:after {
+    content: "";
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 50%, rgba(255, 255, 255, 0) 100%);
+    width: 500%;
+    height: 40%;
+    position: absolute;
+    opacity: 0.3;
+    top: 0;
+    left: -10%;
+    animation: shiningAnimation 2s ease infinite;
+    transition: all 1s;
+}
+
+.isDesktop .btn.shining.slow:hover::after {
+    animation-duration: 4s;
+}
+
+@keyframes shiningAnimation {
+    0% {
+        transform: translateX(-50%) rotate(-25deg);
+    }
+
+    100% {
+        transform: translateX(100%) rotate(-25deg);
+    }
+}
+
+.btn.outline-primary {
+    background-color: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    position: relative;
+}
+
+.isDesktop .btn.outline-primary:not(:disabled):hover {
+    box-shadow: var(--shadow-main-hover);
+}
+
+.reg-login,
+.forgot-password-login {
+    background-color: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    position: relative;
+}
+
+.login-sign-up {
+    background-color: transparent;
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    position: relative;
+}
+
+.btn.cancel {
+    color: var(--text-base);
+    background-color: #757575B3;
+}
+
+/* .isDesktop .btn.cancel:hover {
+    border: 1px solid var(--primary);
+} */
+
+.btn.outline-black {
+    background-color: transparent;
+    color: #000;
+    border: 1px solid #D8D8D8;
+    position: relative;
+}
+
+.isDesktop .btn.outline-black:not(:disabled):hover {
+    box-shadow: #D8D8D8;
+}
+
+.btn.danger {
+    background-color: transparent;
+    color: var(--danger);
+}
+
+.isDesktop .btn.danger:hover {
+    border: 1px solid var(--danger);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+}
+
+.btn.rotating {
+    cursor: pointer;
+    transition: all 0.3s;
+    animation: rotating 2s linear infinite;
+}
+
+@keyframes rotating {
+    from {
+        -webkit-transform: rotate(0deg);
+    }
+
+    to {
+        -webkit-transform: rotate(360deg);
+    }
+}
+
+.btn.secondary {
+    background: var(--primary);
+    color: #3C3C3C;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact_btn {
+    background: var(--bg-main-2);
+}
+
+/* .contact_btn>img {
+    filter: brightness(1) invert(1);
+} */
+
+.launch_btn_bg {
+    background: var(--bg-main-2);
+}
+
+.p-btn {
+    background-color: var(--content);
+    color: #FAFAFA;
+    border: 1px solid var(--line);
+}
+
+.p-btn.active {
+    background: var(--bg-main-2);
+    border: 1px solid transparent;
+    color: #0d0d0d;
+}
+
+.p-next svg path,
+.p-prev svg path {
+    fill: #757575;
+    stroke: #757575;
+}
+
+.p-dot {
+    color: #757575;
+}
+
+.search_btn {
+    background: var(--primary);
+    color: #3C3C3C;
+}
+
+.clean_search path {
+    fill: #757575;
+}
+
+.cat-btn-container {
+    border-color: #757575;
+}
+
+.lottery_tab_btn {
+    font-weight: 700;
+    font-size: 16px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 30px;
+    border-radius: 50px;
+    background: transparent;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.lottery_tab_btn.active {
+    background: var(--bg-main-2);
+}
+
+.promotion_tab_btn {
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.promotion_tab_btn.active {
+    background: var(--bg-main-2);
+    color: #000;
+}
+
+.promotion_tab_btn:last-child {
+    margin-right: 0;
+}
+
+.btn_apply_promotion {
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+    background: var(--bg-main);
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: unset;
+}
+
+.dairy_btn_1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-base);
+    padding: 5px 0px;
+    border-radius: 50px;
+    background: var(--bg-main-2);
+    border: 1px solid transparent;
+}
+
+.dairy_btn_2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--ms-diary-text-color);
+    padding: 5px 0px;
+    border-radius: 50px;
+    background-color: transparent;
+    border: 1px solid var(--primary);
+}
+
+.check_in_success_text .btn {
+    background: var(--bg-main-2);
+    color: var(--text-base);
+}
+
+.btn_mission_calendar_1 {
+    width: 100%;
+    height: 32px;
+    background: var(--bg-main-2);
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-base);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: 50px;
+}
+
+.btn_add_bank_account {
+    font-weight: 400;
+    font-size: 14px;
+    color: #0D0D0D;
+    text-align: center;
+    background: var(--bg-main-2);
+    padding: 20px;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.staging .btn_add_bank_account {
+    color: var(--content);
+}
+
+.btn_promotion {
+    font-weight: 400;
+    font-size: 14px;
+    color:#0D0D0D;
+    background: var(--bg-main-2);
+    padding: 7px 24px;
+    border-radius: 5px;
+}
+
+.staging .btn_promotion {
+    color: var(--content);
+}
+
+.btn-primary {
+    font-weight: 400;
+    font-size: 14px;
+    color: #0D0D0D;
+    background: var(--bg-main-2);
+    margin: 0 auto;
+    padding: 12px;
+}
+
+.btn_cancel {
+    background-color: #757575B3;
+    color: var(--text-base);
+    border: 1px solid #757575B3;
+}
+
+.info_btn {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--text-base);
+    padding: 7px;
+    margin-right: 6px;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 1px solid var(--line);
+    transition: all 0.3s;
+    border-radius: 3px;
+}
+
+.info_btn.active,
+.info_btn.router-link-exact-active {
+    background: var(--bg-main-2);
+    border: 1px solid transparent;
+    color: #000;
+}
+
+.info_btn i::before {
+    color: var(--text-base);
+}
+
+.promotion_tab_btn i::before {
+    color: var(--content);
+}
+
+
+.sidebar_button i {
+    color: #adacb1;
+}
+
+.sidebar_button.router-link-active .text {
+    color: var(--primary);
+}
+
+.sidebar_button.router-link-active i {
+    color: var(--primary);
+}
+
+.sidebar_button {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.sidebar_button.home {
+    background: #383838;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.sidebar_button.home i {
+    color: #fff;
+}
+
+.sidebar_button.home .text {
+    color: #fff;
+}
+
+.mobile_sidebar_icon_home {
+    width: 15px;
+    margin-right: 5px;
+}
+
+.mobile_sidebar_icon_home path {
+    fill: #adacb1;
+}
+
+.sidebar_button.router-link-active .mobile_sidebar_icon_home path {
+    fill: var(--primary);
+}
+
+.sidebar_button .sidebar_button_content .text {
+    color: var(--text-base);
+    font-size: 12px !important;
+    line-height: 12px !important;
+    margin-top: 2px;
+    font-weight: 700 !important;
+}
+
+.sidebar_button.active .sidebar_button_content .text {
+    color: var(--text-base);
+}
+
+.download_btn {
+    width: 280px;
+    display: flex;
+    align-items: center;
+    align-items: center;
+    padding: 10px 20px;
+    border: 1px solid #ffffff;
+    border-radius: 50px;
+    margin: 20px auto;
+}
+
+.download-text {
+    color: #ffffff;
+}
+
+.download_icon {
+    filter: invert(0);
+}
+
+.game_menu_btn {
+    font-weight: 400;
+    font-size: 14px;
+    color: #3C3C3C;
+    padding: 5px 8px;
+    margin-right: 6px;
+    white-space: nowrap;
+    background-color: transparent;
+    transition: all 0.3s;
+    border-radius: 0px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: unset;
+    flex-shrink: 0;
+}
+
+.game_menu_btn:last-child {
+    margin-right: 0px;
+}
+
+.game_menu_btn.active:before {
+    content: "";
+    width: 90%;
+    height: 90%;
+    background: var(--primary);
+    border-radius: 5px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn_game_view {
+    width: 35px;
+    height: 35px;
+    background: #272727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.btn_game_view svg {
+    width: 20px;
+    height: 20px;
+}
+
+.btn_game_view svg path {
+    fill: var(--primary);
+}
+
+.btn_filter {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--primary);
+    height: 35px;
+    background: #272727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.btn_filter svg {
+    width: 20px;
+    margin-right: 5px;
+}
+
+.btn_filter svg path {
+    fill: var(--primary);
+}
+
+.btn_filter_modal_close {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--primary);
+    padding: 5px 20px;
+    background: #272727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+.btn_filter_modal_tab {
+    font-weight: 500;
+    font-size: 14px;
+    color: #272727;
+    background: #F5F5F5;
+    padding: 5px 10px;
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.btn_filter_modal_tab.active {
+    background: var(--primary);
+}
+
+.contact-us-button {
+    color: var(--primary);
+}
+
+.btn.otp_btn {
+    background: var(--bg-main);
+    color: #fff;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.mobile-category-container {
+    width: 100%;
+    padding: 10px 0.75rem 10px 0.75rem;
+    position: sticky;
+    z-index: 10;
+    background: var(--content);
+}
+
+.btn.btn-install {
+    background: rgb(239 68 68);
+    color: rgb(255 255 255);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.cs-status-link-btn {
+    background: #46AD4D !important;
+}
+
+.vip-next-level-btn {
+    background: #46AD4D !important;
+}
+
+.my-history-btn {
+    background: #E4E5E6;
+    color: #000;
+}
+
+.day-date-btn {
+    background: #fff;
+    color: #000;
+}
+
+.kick-off-time-btn {
+    background: #646464;
+}
+
+.kick-off-submit-btn {
+    color: #fff;
+}
+
+.invite-friends-btn .share-btn {
+    background: #222121;
+}
+
+.email-otp-code-btn {
+    background: var(--primary) !important;
+    color: #fff;
+}
+
+.mobile-otp-code-btn {
+    background: var(--primary) !important;
+    color: #fff;
+}
+
+.complete-sign-up-btn {
+    background: var(--primary);
+    color: #fff;
+}
+
+.register-deposit-btn {
+    background: var(--primary);
+    color: #fff;
+}
+
+.submit-next-btn {
+    background: var(--primary);
+	color: #fff;
+}
+
+.login-now-btn {
+    color: var(--primary);
+}
+
+.register-home-btn {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.sport-bet-btn {
+	background: #ffcf04;
+	color: black;
+}
+
+.rebate-btn-approved {
+	background: #757575;
+}

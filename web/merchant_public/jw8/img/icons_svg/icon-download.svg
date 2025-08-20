@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="150" viewBox="0 0 150 150">
+  <defs>
+    <clipPath id="clip-App">
+      <rect width="150" height="150"/>
+    </clipPath>
+  </defs>
+  <g id="App" clip-path="url(#clip-App)">
+    <g id="Group_41287" data-name="Group 41287">
+      <g id="Group_41278" data-name="Group 41278" transform="translate(1.35 1.582)">
+        <path id="Path_94723" data-name="Path 94723" d="M124.518,89.445H26.15A18.471,18.471,0,0,1,7.7,70.995V42.624a4,4,0,0,1,8,0v28.37a10.462,10.462,0,0,0,10.45,10.45h98.369a10.462,10.462,0,0,0,10.45-10.45V42.624a4,4,0,0,1,8,0v28.37A18.471,18.471,0,0,1,124.518,89.445Z" transform="translate(0 37.485)" fill="#ff4e00"/>
+        <path id="Path_94724" data-name="Path 94724" d="M91.282,64.581H77.119a5.7,5.7,0,0,1-5.695-5.695V19.113a5.7,5.7,0,0,0-5.695-5.695h-11a5.7,5.7,0,0,0-5.695,5.695V58.886a5.7,5.7,0,0,1-5.695,5.695H29.175A5.7,5.7,0,0,0,25.148,74.3L56.2,105.354a5.7,5.7,0,0,0,8.053,0L95.308,74.3A5.7,5.7,0,0,0,91.282,64.581Z" transform="translate(15.106 0)" fill="#a1aabd"/>
+      </g>
+      <rect id="Rectangle_54441" data-name="Rectangle 54441" width="150" height="150" fill="none"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 25" width="26" height="25">
+	<title>live casino</title>
+	<defs>
+		<image  width="25" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAMAAADzN3VRAAAAAXNSR0IB2cksfwAAAIpQTFRFAAAAn4//oI//oI//oI//oY//oY7/oo//oY7/oo//oY7/oY7/oY//n4//oI//n4//oY//oY7/n4//oI7/oY7/r/f3qvPzr///oY7/oI//n4//q/HzqvDxq/HyqvT0qvDxq/Dxq/Hyq/Hxq/PzqvDyq/HxqvDyq/DxqvLyrPLyoY7/qvHyqvDyoI//xqTDigAAAC50Uk5TAFCfv+//T2DAcOCgfyDPMICQQPDQID8QsN8Qf9//MM/voHBA0IDA4GBQb5+vj9SwBywAAAFuSURBVHicbVL9T8JADH1lYwdsAx0fM0ZJCFHh//9jNBoSIgkJAYUxNgb7OHtjQyT2l+v1Xa+vryUURsqklPqxDJwOkepEMTtGmtR2v4hNR+GhLvia+E5okFcgrcDa4MJutMTLEXsvAvyxemx6Cul4sL9VoEu0yJG7rw7NCSKDFgEuUwCkTBhshTA3hPa2KeboZwXLSrjkSoHsEemw1nDraVmkEi1wv4ROJjLdxyBRwSrRAah9cH+6TTXJF9fInxuT5z2gTdl1ttSWzGt4kiRavoT5A/B/VFWMn6IcmeERBcI/5zmj4BrhnLxOX4LJiNduTSFHbskhMvejmQ/+v7ladF0lZf2ducVlP8NyKkrkT9VPRWkge/OyEpv5pjRoily3jAUYZ4owGsnkrNtZ6zHrkE1OWreMuZqPEV3Pp5F4p5nqh92/M+UssbZ4DzRgMPUd7zYu90DtjhU/rFfspFY13VxuFTuN1Nw2Ay2UReAHBP2QtOGmyY0AAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

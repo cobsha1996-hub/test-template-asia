@@ -1,0 +1,23 @@
+<svg id="Group_53771" data-name="Group 53771" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="path474" d="M0-682.665H49.588v49.594H0Z" transform="translate(0 682.665)"/>
+    </clipPath>
+  </defs>
+  <rect id="Rectangle_56957" data-name="Rectangle 56957" width="49.994" height="50" transform="translate(0.006)" fill="none"/>
+  <g id="g468" transform="translate(0 0)">
+    <g id="g470">
+      <g id="g472" clip-path="url(#clip-path)">
+        <g id="g478" transform="translate(9.491 0)">
+          <path id="path480" d="M-319.63-613.072H-339.1a5.576,5.576,0,0,1-5.569-5.57V-657.1a5.576,5.576,0,0,1,5.569-5.57h19.467a5.576,5.576,0,0,1,5.569,5.57v38.455A5.576,5.576,0,0,1-319.63-613.072ZM-339.1-659.76a2.667,2.667,0,0,0-2.663,2.664v38.455a2.667,2.667,0,0,0,2.663,2.664h19.467a2.667,2.667,0,0,0,2.663-2.664V-657.1a2.667,2.667,0,0,0-2.663-2.664Z" transform="translate(344.666 662.666)"/>
+        </g>
+        <g id="g482" transform="translate(9.491 38.261)">
+          <path id="path484" d="M9.152-17.094h-27.7A1.453,1.453,0,0,1-20-18.547,1.453,1.453,0,0,1-18.547-20h27.7a1.453,1.453,0,0,1,1.453,1.453A1.453,1.453,0,0,1,9.152-17.094Z" transform="translate(20 20)"/>
+        </g>
+        <g id="g486" transform="translate(23.341 42.33)">
+          <path id="path488" d="M-18.547-16.9A1.453,1.453,0,0,1-20-18.353v-.194A1.453,1.453,0,0,1-18.547-20a1.453,1.453,0,0,1,1.453,1.453v.194A1.453,1.453,0,0,1-18.547-16.9Z" transform="translate(20 20)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

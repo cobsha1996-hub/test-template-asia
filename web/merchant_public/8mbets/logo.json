@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/8mbets/img/logo.png?v=1",
+        "logo_dark": "/8mbets/img/logo-black.png?v=1",
+        "logo_app": "/8mbets/img/logo-download.png?v=1",
+        "aspect_ratio": "18%"
+    }
+}

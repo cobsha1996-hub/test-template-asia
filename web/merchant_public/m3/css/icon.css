@@ -1,0 +1,2058 @@
+@font-face {
+  font-family: 'icomoon';
+  src: url('../fonts/icomoon.eot?e21y0d');
+  src: url('../fonts/icomoon.eot?e21y0d#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?e21y0d') format('truetype'),
+    url('../fonts/icomoon.woff?e21y0d') format('woff'),
+    url('../fonts/icomoon.svg?e21y0d#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-reward-center:before {
+  content: "\e922";
+}
+.icon-recently-played:before {
+  content: "\e923";
+  color: #8c8c8c;
+}
+.icon-instant-rebate-solid:before {
+  content: "\e90f";
+}
+.icon-instant-rebate:before {
+  content: "\e910";
+}
+.icon-question-mark .path1:before {
+  content: "\e911";
+  color: rgb(53, 162, 230);
+}
+.icon-question-mark .path2:before {
+  content: "\e912";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-credit-transfer:before {
+  content: "\e913";
+}
+.icon-sign-in-task:before {
+  content: "\e914";
+}
+.icon-daily-check-in-promo .path1:before {
+  content: "\e915";
+  color: rgba(0, 0, 0, 0.5);
+}
+.icon-daily-check-in-promo .path2:before {
+  content: "\e916";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-daily-check-in-promo .path3:before {
+  content: "\e917";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-check-in-coin .path1:before {
+  content: "\e918";
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path2:before {
+  content: "\e919";
+  margin-left: -1em;
+  color: rgb(255, 240, 179);
+}
+.icon-check-in-coin .path3:before {
+  content: "\e91a";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-check-in-coin .path4:before {
+  content: "\e91b";
+  margin-left: -1em;
+  color: rgb(242, 138, 0);
+}
+.icon-check-in-coin .path5:before {
+  content: "\e91c";
+  margin-left: -1em;
+  color: rgb(219, 88, 0);
+}
+.icon-check-in-coin .path6:before {
+  content: "\e91d";
+  margin-left: -1em;
+  color: rgb(188, 76, 0);
+}
+.icon-check-in-coin .path7:before {
+  content: "\e91e";
+  margin-left: -1em;
+  color: rgb(255, 206, 51);
+}
+.icon-check-in-coin .path8:before {
+  content: "\e91f";
+  margin-left: -1em;
+  color: rgba(255, 240, 179, 0.38);
+}
+.icon-check-in-successful .path1:before {
+  content: "\e920";
+  color: rgb(59, 181, 74);
+}
+.icon-check-in-successful .path2:before {
+  content: "\e921";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-h5-menu-rakeback:before {
+  content: "\e90e";
+}
+.icon-dropdown_solid:before {
+  content: "\e90d";
+}
+.icon-affiliate2:before {
+  content: "\e90c";
+}
+.icon-verified:before {
+  content: "\e90a";
+}
+.icon-jackpot-solid:before {
+  content: "\e90b";
+}
+.icon-h5-menubar-home-solid:before {
+  content: "\e909";
+}
+.icon-claimed:before {
+  content: "\ec75";
+  color: #757575;
+}
+.icon-jackpot:before {
+  content: "\ec76";
+}
+.icon-circle-plus:before {
+  content: "\ec77";
+  color: #959595;
+}
+.icon-circle-minus:before {
+  content: "\ec78";
+  color: #959595;
+}
+.icon-predictor:before {
+  content: "\ec79";
+}
+.icon-egames:before {
+  content: "\ec7a";
+}
+.icon-cricket:before {
+  content: "\ec7b";
+}
+.icon-promo-daily:before {
+  content: "\ec7c";
+}
+.icon-promo-special:before {
+  content: "\ec7d";
+}
+.icon-all-games:before {
+  content: "\ec7e";
+}
+.icon-hot-game-fill:before {
+  content: "\ec7f";
+}
+.icon-affiliate:before {
+  content: "\ec80";
+}
+.icon-promo-others:before {
+  content: "\ec81";
+}
+.icon-redeemption-code:before {
+  content: "\ec82";
+}
+.icon-promo-all:before {
+  content: "\ec83";
+}
+.icon-promo-new-member:before {
+  content: "\ec84";
+}
+.icon-promo-hot:before {
+  content: "\ec85";
+}
+.icon-h5-header-deposit:before {
+  content: "\ec86";
+}
+.icon-wallet-restore:before {
+  content: "\ec87";
+}
+.icon-restore:before {
+  content: "\ec88";
+}
+.icon-minmax:before {
+  content: "\ec89";
+}
+.icon-new:before {
+  content: "\ec8a";
+}
+.icon-security-center:before {
+  content: "\ec8b";
+}
+.icon-share:before {
+  content: "\ec8c";
+}
+.icon-h5-menu-withdraw:before {
+  content: "\ec8f";
+}
+.icon-h5-menu-app:before {
+  content: "\ec91";
+}
+.icon-security-email:before {
+  content: "\ec94";
+}
+.icon-security-id:before {
+  content: "\ec95";
+}
+.icon-security-mobile:before {
+  content: "\ec96";
+}
+.icon-security-password:before {
+  content: "\ec97";
+}
+.icon-verify-profile:before {
+  content: "\ec98";
+}
+.icon-verify-email:before {
+  content: "\ec99";
+}
+.icon-verify-mobile:before {
+  content: "\ec9a";
+}
+.icon-verify-bank:before {
+  content: "\ec9b";
+}
+.icon-timer:before {
+  content: "\ec9c";
+}
+.icon-download:before {
+  content: "\ec9d";
+}
+.icon-promo-box:before {
+  content: "\ec9e";
+}
+.icon-contact-us-sidemenu:before {
+  content: "\ec9f";
+}
+.icon-info-center-sidemenu:before {
+  content: "\eca0";
+}
+.icon-language-sidemenu:before {
+  content: "\eca1";
+}
+.icon-lottery:before {
+  content: "\eca2";
+}
+.icon-luckyspin:before {
+  content: "\eca3";
+}
+.icon-bingo:before {
+  content: "\eca4";
+}
+.icon-annoucement:before {
+  content: "\eca5";
+}
+.icon-info-center:before {
+  content: "\eca6";
+}
+.icon-home:before {
+  content: "\eca7";
+}
+.icon-invisible:before {
+  content: "\eca8";
+}
+.icon-visibility:before {
+  content: "\eca9";
+}
+.icon-wallet:before {
+  content: "\ecaa";
+}
+.icon-profile:before {
+  content: "\ecab";
+}
+.icon-bank-detail:before {
+  content: "\ecac";
+}
+.icon-statement:before {
+  content: "\ecad";
+}
+.icon-mission-dairy:before {
+  content: "\ecae";
+}
+.icon-cs:before {
+  content: "\ecaf";
+}
+.icon-vip:before {
+  content: "\ecb0";
+}
+.icon-slot:before {
+  content: "\ecb1";
+}
+.icon-promotion:before {
+  content: "\ecb2";
+}
+.icon-h5-menu-promotion:before {
+  content: "\ecb3";
+}
+.icon-live:before {
+  content: "\ecb4";
+}
+.icon-leaderboard:before {
+  content: "\ecb5";
+}
+.icon-esport:before {
+  content: "\ecb6";
+}
+.icon-cockfight:before {
+  content: "\ecb7";
+}
+.icon-card:before {
+  content: "\ecb8";
+}
+.icon-angpow:before {
+  content: "\ecb9";
+}
+.icon-fish:before {
+  content: "\ecba";
+}
+.icon-annoucement-mobile:before {
+  content: "\ecbb";
+}
+.icon-user:before {
+  content: "\ecbc";
+}
+.icon-h5-menu-account:before {
+  content: "\ecbd";
+}
+.icon-notification:before {
+  content: "\ecbe";
+}
+.icon-history:before {
+  content: "\ecbf";
+}
+.icon-rakeback:before {
+  content: "\ecc0";
+}
+.icon-referral:before {
+  content: "\ecc1";
+}
+.icon-h5-menu-referral:before {
+  content: "\ecc2";
+}
+.icon-withdrawal:before {
+  content: "\ecc3";
+}
+.icon-deposit:before {
+  content: "\ecc4";
+}
+.icon-h5-menu-deposit:before {
+  content: "\ecc5";
+}
+.icon-social-zalo .path1:before {
+  content: "\ecc6";
+  color: rgb(0, 0, 0);
+}
+.icon-social-zalo .path2:before {
+  content: "\ecc7";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-social-zalo .path3:before {
+  content: "\ecc8";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-social-viber:before {
+  content: "\ecc9";
+}
+.icon-social-youtube:before {
+  content: "\ecca";
+}
+.icon-social-yahoo:before {
+  content: "\eccb";
+}
+.icon-social-twitter:before {
+  content: "\eccc";
+}
+.icon-social-whatsapp:before {
+  content: "\eccd";
+}
+.icon-social-tiktok:before {
+  content: "\ecce";
+}
+.icon-social-instagram:before {
+  content: "\eccf";
+}
+.icon-social-skype:before {
+  content: "\ecd0";
+}
+.icon-social-wechat:before {
+  content: "\ecd1";
+}
+.icon-social-bbm:before {
+  content: "\ecd2";
+}
+.icon-social-line:before {
+  content: "\ecd3";
+}
+.icon-social-telegram:before {
+  content: "\ecd4";
+}
+.icon-social-facebook:before {
+  content: "\ecd5";
+}
+.icon-instantwin:before {
+  content: "\ecd6";
+}
+.icon-sport:before {
+  content: "\ecd7";
+}
+.icon-h5-menu:before {
+  content: "\ecd8";
+}
+.icon-logout:before {
+  content: "\ecd9";
+}
+.icon-mssion-countdown:before {
+  content: "\ecda";
+}
+.icon-daily-check-in .path1:before {
+  content: "\ecdb";
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path2:before {
+  content: "\ecdc";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path3:before {
+  content: "\ecdd";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path4:before {
+  content: "\ecde";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path5:before {
+  content: "\ecdf";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path6:before {
+  content: "\ece0";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 255, 255);
+}
+.icon-daily-check-in .path7:before {
+  content: "\ece1";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path8:before {
+  content: "\ece2";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path9:before {
+  content: "\ece3";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path10:before {
+  content: "\ece4";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path11:before {
+  content: "\ece5";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path12:before {
+  content: "\ece6";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 255, 255);
+}
+.icon-daily-check-in .path13:before {
+  content: "\ece7";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path14:before {
+  content: "\ece8";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path15:before {
+  content: "\ece9";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path16:before {
+  content: "\ecea";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path17:before {
+  content: "\eceb";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path18:before {
+  content: "\ecec";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path19:before {
+  content: "\eced";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path20:before {
+  content: "\ecee";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path21:before {
+  content: "\ecef";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 147, 67);
+}
+.icon-daily-check-in .path22:before {
+  content: "\ecf0";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path23:before {
+  content: "\ecf1";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 221, 77);
+}
+.icon-daily-check-in .path24:before {
+  content: "\ecf2";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path25:before {
+  content: "\ecf3";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path26:before {
+  content: "\ecf4";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path27:before {
+  content: "\ecf5";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path28:before {
+  content: "\ecf6";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-check-in .path29:before {
+  content: "\ecf7";
+  margin-left: -0.6923828125em;
+  color: rgb(255, 241, 182);
+}
+.icon-daily-check-in .path30:before {
+  content: "\ecf8";
+  margin-left: -0.6923828125em;
+  color: rgb(30, 32, 40);
+}
+.icon-daily-deposit .path1:before {
+  content: "\ecf9";
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path2:before {
+  content: "\ecfa";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path3:before {
+  content: "\ecfb";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path4:before {
+  content: "\ecfc";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path5:before {
+  content: "\ecfd";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path6:before {
+  content: "\ecfe";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path7:before {
+  content: "\ecff";
+  margin-left: -0.7861328125em;
+  color: rgb(242, 141, 74);
+}
+.icon-daily-deposit .path8:before {
+  content: "\ed00";
+  margin-left: -0.7861328125em;
+  color: rgb(242, 141, 74);
+}
+.icon-daily-deposit .path9:before {
+  content: "\ed01";
+  margin-left: -0.7861328125em;
+  color: rgb(183, 82, 24);
+}
+.icon-daily-deposit .path10:before {
+  content: "\ed02";
+  margin-left: -0.7861328125em;
+  color: rgb(183, 82, 24);
+}
+.icon-daily-deposit .path11:before {
+  content: "\ed03";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path12:before {
+  content: "\ed04";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path13:before {
+  content: "\ed05";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path14:before {
+  content: "\ed06";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path15:before {
+  content: "\ed07";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path16:before {
+  content: "\ed08";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path17:before {
+  content: "\ed09";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path18:before {
+  content: "\ed0a";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path19:before {
+  content: "\ed0b";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path20:before {
+  content: "\ed0c";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path21:before {
+  content: "\ed0d";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path22:before {
+  content: "\ed0e";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path23:before {
+  content: "\ed0f";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path24:before {
+  content: "\ed10";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path25:before {
+  content: "\ed11";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path26:before {
+  content: "\ed12";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path27:before {
+  content: "\ed13";
+  margin-left: -0.7861328125em;
+  color: rgb(209, 107, 40);
+}
+.icon-daily-deposit .path28:before {
+  content: "\ed14";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path29:before {
+  content: "\ed15";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path30:before {
+  content: "\ed16";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path31:before {
+  content: "\ed17";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path32:before {
+  content: "\ed18";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path33:before {
+  content: "\ed19";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path34:before {
+  content: "\ed1a";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path35:before {
+  content: "\ed1b";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path36:before {
+  content: "\ed1c";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path37:before {
+  content: "\ed1d";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path38:before {
+  content: "\ed1e";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path39:before {
+  content: "\ed1f";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path40:before {
+  content: "\ed20";
+  margin-left: -0.7861328125em;
+  color: rgb(198, 96, 27);
+}
+.icon-daily-deposit .path41:before {
+  content: "\ed21";
+  margin-left: -0.7861328125em;
+  color: rgb(225, 123, 54);
+}
+.icon-daily-deposit .path42:before {
+  content: "\ed22";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path43:before {
+  content: "\ed23";
+  margin-left: -0.7861328125em;
+  color: rgb(241, 133, 10);
+}
+.icon-daily-deposit .path44:before {
+  content: "\ed24";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path45:before {
+  content: "\ed25";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path46:before {
+  content: "\ed26";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path47:before {
+  content: "\ed27";
+  margin-left: -0.7861328125em;
+  color: rgb(245, 158, 35);
+}
+.icon-daily-deposit .path48:before {
+  content: "\ed28";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path49:before {
+  content: "\ed29";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path50:before {
+  content: "\ed2a";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path51:before {
+  content: "\ed2b";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path52:before {
+  content: "\ed2c";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path53:before {
+  content: "\ed2d";
+  margin-left: -0.7861328125em;
+  color: rgb(253, 218, 0);
+}
+.icon-daily-deposit .path54:before {
+  content: "\ed2e";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path55:before {
+  content: "\ed2f";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path56:before {
+  content: "\ed30";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path57:before {
+  content: "\ed31";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path58:before {
+  content: "\ed32";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path59:before {
+  content: "\ed33";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path60:before {
+  content: "\ed34";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path61:before {
+  content: "\ed35";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path62:before {
+  content: "\ed36";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path63:before {
+  content: "\ed37";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path64:before {
+  content: "\ed38";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path65:before {
+  content: "\ed39";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path66:before {
+  content: "\ed3a";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path67:before {
+  content: "\ed3b";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path68:before {
+  content: "\ed3c";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path69:before {
+  content: "\ed3d";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path70:before {
+  content: "\ed3e";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path71:before {
+  content: "\ed3f";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path72:before {
+  content: "\ed40";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path73:before {
+  content: "\ed41";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path74:before {
+  content: "\ed42";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path75:before {
+  content: "\ed43";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-daily-deposit .path76:before {
+  content: "\ed44";
+  margin-left: -0.7861328125em;
+  color: rgb(29, 32, 40);
+}
+.icon-yesterday-loss .path1:before {
+  content: "\ed45";
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path2:before {
+  content: "\ed46";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path3:before {
+  content: "\ed47";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path4:before {
+  content: "\ed48";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path5:before {
+  content: "\ed49";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path6:before {
+  content: "\ed4a";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path7:before {
+  content: "\ed4b";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path8:before {
+  content: "\ed4c";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path9:before {
+  content: "\ed4d";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path10:before {
+  content: "\ed4e";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path11:before {
+  content: "\ed4f";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path12:before {
+  content: "\ed50";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path13:before {
+  content: "\ed51";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path14:before {
+  content: "\ed52";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path15:before {
+  content: "\ed53";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path16:before {
+  content: "\ed54";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path17:before {
+  content: "\ed55";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path18:before {
+  content: "\ed56";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path19:before {
+  content: "\ed57";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path20:before {
+  content: "\ed58";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path21:before {
+  content: "\ed59";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path22:before {
+  content: "\ed5a";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path23:before {
+  content: "\ed5b";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path24:before {
+  content: "\ed5c";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path25:before {
+  content: "\ed5d";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path26:before {
+  content: "\ed5e";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path27:before {
+  content: "\ed5f";
+  margin-left: -1em;
+  color: rgb(56, 178, 105);
+}
+.icon-yesterday-loss .path28:before {
+  content: "\ed60";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path29:before {
+  content: "\ed61";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path30:before {
+  content: "\ed62";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path31:before {
+  content: "\ed63";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path32:before {
+  content: "\ed64";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path33:before {
+  content: "\ed65";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path34:before {
+  content: "\ed66";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path35:before {
+  content: "\ed67";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path36:before {
+  content: "\ed68";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path37:before {
+  content: "\ed69";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path38:before {
+  content: "\ed6a";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path39:before {
+  content: "\ed6b";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path40:before {
+  content: "\ed6c";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path41:before {
+  content: "\ed6d";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path42:before {
+  content: "\ed6e";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path43:before {
+  content: "\ed6f";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path44:before {
+  content: "\ed70";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path45:before {
+  content: "\ed71";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path46:before {
+  content: "\ed72";
+  margin-left: -1em;
+  color: rgb(96, 239, 154);
+}
+.icon-yesterday-loss .path47:before {
+  content: "\ed73";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-yesterday-loss .path48:before {
+  content: "\ed74";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path49:before {
+  content: "\ed75";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path50:before {
+  content: "\ed76";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path51:before {
+  content: "\ed77";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path52:before {
+  content: "\ed78";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-yesterday-loss .path53:before {
+  content: "\ed79";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path54:before {
+  content: "\ed7a";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-yesterday-loss .path55:before {
+  content: "\ed7b";
+  margin-left: -1em;
+  color: rgb(170, 242, 199);
+}
+.icon-yesterday-loss .path56:before {
+  content: "\ed7c";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path1:before {
+  content: "\ed7d";
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path2:before {
+  content: "\ed7e";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path3:before {
+  content: "\ed7f";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path4:before {
+  content: "\ed80";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path5:before {
+  content: "\ed81";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path6:before {
+  content: "\ed82";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-valid-direct-referral .path7:before {
+  content: "\ed83";
+  margin-left: -1em;
+  color: rgb(147, 147, 147);
+}
+.icon-valid-direct-referral .path8:before {
+  content: "\ed84";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path9:before {
+  content: "\ed85";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path10:before {
+  content: "\ed86";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path11:before {
+  content: "\ed87";
+  margin-left: -1em;
+  color: rgb(211, 232, 255);
+}
+.icon-valid-direct-referral .path12:before {
+  content: "\ed88";
+  margin-left: -1em;
+  color: rgb(88, 91, 100);
+}
+.icon-valid-direct-referral .path13:before {
+  content: "\ed89";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path14:before {
+  content: "\ed8a";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path15:before {
+  content: "\ed8b";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path16:before {
+  content: "\ed8c";
+  margin-left: -1em;
+  color: rgb(56, 53, 108);
+}
+.icon-valid-direct-referral .path17:before {
+  content: "\ed8d";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path18:before {
+  content: "\ed8e";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path19:before {
+  content: "\ed8f";
+  margin-left: -1em;
+  color: rgb(87, 81, 177);
+}
+.icon-valid-direct-referral .path20:before {
+  content: "\ed90";
+  margin-left: -1em;
+  color: rgb(136, 135, 193);
+}
+.icon-valid-direct-referral .path21:before {
+  content: "\ed91";
+  margin-left: -1em;
+  color: rgb(136, 135, 193);
+}
+.icon-live-casino .path1:before {
+  content: "\ed92";
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path2:before {
+  content: "\ed93";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path3:before {
+  content: "\ed94";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path4:before {
+  content: "\ed95";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path5:before {
+  content: "\ed96";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path6:before {
+  content: "\ed97";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-live-casino .path7:before {
+  content: "\ed98";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino .path8:before {
+  content: "\ed99";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino .path9:before {
+  content: "\ed9a";
+  margin-left: -1em;
+  color: rgb(234, 212, 170);
+}
+.icon-live-casino .path10:before {
+  content: "\ed9b";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino .path11:before {
+  content: "\ed9c";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino .path12:before {
+  content: "\ed9d";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-live-casino .path13:before {
+  content: "\ed9e";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino .path14:before {
+  content: "\ed9f";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino .path15:before {
+  content: "\eda0";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino .path16:before {
+  content: "\eda1";
+  margin-left: -1em;
+  color: rgb(228, 166, 114);
+}
+.icon-live-casino .path17:before {
+  content: "\eda2";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path18:before {
+  content: "\eda3";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path19:before {
+  content: "\eda4";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path20:before {
+  content: "\eda5";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path21:before {
+  content: "\eda6";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path22:before {
+  content: "\eda7";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path23:before {
+  content: "\eda8";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path24:before {
+  content: "\eda9";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path25:before {
+  content: "\edaa";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path26:before {
+  content: "\edab";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path27:before {
+  content: "\edac";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path28:before {
+  content: "\edad";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path29:before {
+  content: "\edae";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path30:before {
+  content: "\edaf";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path31:before {
+  content: "\edb0";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-live-casino .path32:before {
+  content: "\edb1";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-live-casino .path33:before {
+  content: "\edb2";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino .path34:before {
+  content: "\edb3";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino .path35:before {
+  content: "\edb4";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino .path36:before {
+  content: "\edb5";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino .path37:before {
+  content: "\edb6";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-live-casino .path38:before {
+  content: "\edb7";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path39:before {
+  content: "\edb8";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path40:before {
+  content: "\edb9";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path41:before {
+  content: "\edba";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path42:before {
+  content: "\edbb";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path43:before {
+  content: "\edbc";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path44:before {
+  content: "\edbd";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path45:before {
+  content: "\edbe";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path46:before {
+  content: "\edbf";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path47:before {
+  content: "\edc0";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path48:before {
+  content: "\edc1";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path49:before {
+  content: "\edc2";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path50:before {
+  content: "\edc3";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path51:before {
+  content: "\edc4";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-live-casino .path52:before {
+  content: "\edc5";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-card-games .path1:before {
+  content: "\edc6";
+  color: rgb(242, 242, 242);
+}
+.icon-card-games .path2:before {
+  content: "\edc7";
+  margin-left: -1em;
+  color: rgb(248, 255, 255);
+}
+.icon-card-games .path3:before {
+  content: "\edc8";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games .path1:before {
+  content: "\edc9";
+  color: rgb(91, 158, 192);
+}
+.icon-fish-games .path2:before {
+  content: "\edca";
+  margin-left: -1em;
+  color: rgb(197, 234, 246);
+}
+.icon-fish-games .path3:before {
+  content: "\edcb";
+  margin-left: -1em;
+  color: rgb(202, 55, 24);
+}
+.icon-fish-games .path4:before {
+  content: "\edcc";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-fish-games .path5:before {
+  content: "\edcd";
+  margin-left: -1em;
+  color: rgb(126, 10, 10);
+}
+.icon-fish-games .path6:before {
+  content: "\edce";
+  margin-left: -1em;
+  color: rgb(86, 10, 15);
+}
+.icon-fish-games .path7:before {
+  content: "\edcf";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games .path8:before {
+  content: "\edd0";
+  margin-left: -1em;
+  color: rgb(67, 128, 163);
+}
+.icon-fish-games .path9:before {
+  content: "\edd1";
+  margin-left: -1em;
+  color: rgb(0, 0, 0);
+}
+.icon-fish-games .path10:before {
+  content: "\edd2";
+  margin-left: -1em;
+  color: rgb(67, 128, 163);
+}
+.icon-slots .path1:before {
+  content: "\edd3";
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path2:before {
+  content: "\edd4";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path3:before {
+  content: "\edd5";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path4:before {
+  content: "\edd6";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path5:before {
+  content: "\edd7";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path6:before {
+  content: "\edd8";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path7:before {
+  content: "\edd9";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path8:before {
+  content: "\edda";
+  margin-left: -1em;
+  color: rgb(247, 118, 34);
+}
+.icon-slots .path9:before {
+  content: "\eddb";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path10:before {
+  content: "\eddc";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path11:before {
+  content: "\eddd";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path12:before {
+  content: "\edde";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path13:before {
+  content: "\eddf";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path14:before {
+  content: "\ede0";
+  margin-left: -1em;
+  color: rgb(228, 59, 68);
+}
+.icon-slots .path15:before {
+  content: "\ede1";
+  margin-left: -1em;
+  color: rgb(190, 74, 47);
+}
+.icon-slots .path16:before {
+  content: "\ede2";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path17:before {
+  content: "\ede3";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path18:before {
+  content: "\ede4";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path19:before {
+  content: "\ede5";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path20:before {
+  content: "\ede6";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path21:before {
+  content: "\ede7";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path22:before {
+  content: "\ede8";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path23:before {
+  content: "\ede9";
+  margin-left: -1em;
+  color: rgb(233, 229, 225);
+}
+.icon-slots .path24:before {
+  content: "\edea";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path25:before {
+  content: "\edeb";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path26:before {
+  content: "\edec";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path27:before {
+  content: "\eded";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path28:before {
+  content: "\edee";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path29:before {
+  content: "\edef";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path30:before {
+  content: "\edf0";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path31:before {
+  content: "\edf1";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path32:before {
+  content: "\edf2";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path33:before {
+  content: "\edf3";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path34:before {
+  content: "\edf4";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path35:before {
+  content: "\edf5";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path36:before {
+  content: "\edf6";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path37:before {
+  content: "\edf7";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path38:before {
+  content: "\edf8";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path39:before {
+  content: "\edf9";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path40:before {
+  content: "\edfa";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path41:before {
+  content: "\edfb";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path42:before {
+  content: "\edfc";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path43:before {
+  content: "\edfd";
+  margin-left: -1em;
+  color: rgb(254, 174, 52);
+}
+.icon-slots .path44:before {
+  content: "\edfe";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path45:before {
+  content: "\edff";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path46:before {
+  content: "\ee00";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path47:before {
+  content: "\ee01";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path48:before {
+  content: "\ee02";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path49:before {
+  content: "\ee03";
+  margin-left: -1em;
+  color: rgb(30, 32, 40);
+}
+.icon-slots .path50:before {
+  content: "\ee04";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-slots .path51:before {
+  content: "\ee05";
+  margin-left: -1em;
+  color: rgb(215, 118, 67);
+}
+.icon-slots .path52:before {
+  content: "\ee06";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slots .path53:before {
+  content: "\ee07";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slots .path54:before {
+  content: "\ee08";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slots .path55:before {
+  content: "\ee09";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slots .path56:before {
+  content: "\ee0a";
+  margin-left: -1em;
+  color: rgb(254, 231, 97);
+}
+.icon-slots .path57:before {
+  content: "\ee0b";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}
+.icon-slots .path58:before {
+  content: "\ee0c";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}
+.icon-slots .path59:before {
+  content: "\ee0d";
+  margin-left: -1em;
+  color: rgb(192, 203, 220);
+}
+.icon-blog:before {
+  content: "\ee0e";
+}
+.icon-24hours:before {
+  content: "\ee0f";
+}
+.icon-andriod-half-body:before {
+  content: "\ee10";
+}
+.icon-andriod:before {
+  content: "\ee11";
+}
+.icon-create-an-acc:before {
+  content: "\ee12";
+}
+.icon-dropdown:before {
+  content: "\ee13";
+}
+.icon-ios:before {
+  content: "\ee14";
+}
+.icon-live-chat:before {
+  content: "\ee15";
+}
+.icon-make-a-deposit:before {
+  content: "\ee16";
+}
+.icon-refresh:before {
+  content: "\ee17";
+}
+.icon-start-winning:before {
+  content: "\ee18";
+}
+.icon-solid-sport:before {
+  content: "\ee19";
+}
+.icon-solid-slot:before {
+  content: "\ee1a";
+}
+.icon-solid-live:before {
+  content: "\ee1b";
+}
+.icon-solid-card:before {
+  content: "\ee1c";
+}
+.icon-stroke-live-sport:before {
+  content: "\ee1d";
+}
+.icon-solid-live-sport:before {
+  content: "\ee1e";
+}
+.icon-stroke-casino:before {
+  content: "\ee1f";
+}
+.icon-solid-casino:before {
+  content: "\ee20";
+}
+.icon-stroke-event:before {
+  content: "\ee21";
+}
+.icon-solid-event:before {
+  content: "\ee22";
+}
+.icon-incomplete:before {
+  content: "\ee23";
+}
+.icon-complete:before {
+  content: "\ee24";
+}
+.icon-agent-bonus:before {
+  content: "\e900";
+}
+.icon-partnership:before {
+  content: "\e901";
+}
+.icon-edit:before {
+  content: "\e902";
+}
+.icon-hm-history:before {
+  content: "\e903";
+}
+.icon-hm-promotion:before {
+  content: "\e904";
+}
+.icon-hm-refresh:before {
+  content: "\e905";
+}
+.icon-menubar-chat:before {
+  content: "\e906";
+}
+.icon-menubar-home:before {
+  content: "\e907";
+}
+.icon-menubar-vip:before {
+  content: "\e908";
+}

@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28">
+	<title>menu</title>
+	<defs>
+		<image  width="20" height="16" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAMAAAAhxq8pAAAAAXNSR0IB2cksfwAAADZQTFRFn4//oY//n4//AAAAoY7/oY//oY7/oY//oI//oY7/oY7/q/Pzq/HzrPLyqvDyq/HyqvDxq/Hx/78aAgAAABJ0Uk5TMH9AAMD/4ICvoLBAf1DA//CAdzLITgAAAEZJREFUeJxjZGBkQAKMYB4jC6rgXzDJxIos+BuikpkBE1AqyP4PQ4yZkfMPhiArTWznhvud8RucxYcQ/IxQyQZj/voBYwEAPk4ITYXZCCwAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="4" y="6"/>
+</svg>

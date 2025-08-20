@@ -1,0 +1,97 @@
+
+.sidebar {
+    width: 300px;
+    overflow: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    transition: all 0.3s;
+}
+.sidebar::-webkit-scrollbar {
+    display: none;
+}
+.sidebar_toggle {
+    position: absolute;
+    left: 270px;
+    top: 10px;
+    cursor: pointer;
+    z-index: 1;
+    transition: all 0.3s;
+}
+
+.sidebar_toggle svg {
+    width: 20px;
+}
+.sidebar_toggle svg path {
+    fill: #fff;
+}
+.sidebar.hover {
+    width: 300px;
+}
+.sidebar_bg {
+    width: 300px;
+    background-color: #000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: all 0.3s;
+}
+.sidebar_menu {
+    position: relative;
+    width: 300px;
+    padding-top: 40px;
+}
+.menu_item {
+    position: relative;
+    padding: 10px 0px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+    width: 100%;
+    cursor: pointer;
+}
+.menu_item .menu_text {
+    padding-bottom: 5px;
+}
+.menu_dropdown {
+    background-color: #272727;
+    position: relative;
+    width: 100%;
+    padding: 0px 10px;
+    overflow: hidden;
+    max-height: 0px;
+    transition: all 0.3s;
+}
+
+.menu_dropdown_item {
+    position: relative;
+    padding: 10px 0px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+}
+
+.sidebar.close {
+    width: 50px
+}
+.sidebar.close.hover {
+    width: 300px;
+}
+.sidebar.close .sidebar_bg {
+    width: 50px;
+}
+.sidebar.close .sidebar_toggle {
+    left: 15px;
+}
+
+.sidebar.close .menu_dropdown {
+    display: none;
+    position: absolute;
+    max-height: unset;
+    top: 0;
+    left: 50px;
+}
+.sidebar.close.hover .menu_dropdown {
+    display: block;
+}

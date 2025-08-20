@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" width="25" height="25">
+	<title>app</title>
+	<defs>
+		<image  width="23" height="19" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABcAAAATCAMAAABMZWaEAAAAAXNSR0IB2cksfwAAAF1QTFRFAAAAqvT0q/Dyq/Hzq/Hxq/Hyr/f3q/Hzq/DxqvDyrPLyq/Hyn4//n4//qvDxoo//n4//oY7/oY//oY//n4//q/HxoY7/oI//oo//n4//oI7/oI//oY//oI//oY7/5sF6xwAAAB90Uk5TADC/j4D/IH/vr1+gUDDwcBDAgP9AcJDfYCDwj3+voCkGOxMAAAB9SURBVHiczc5NDoIwEAXg90LDRhtCMAbufznUhA0RIlChPw60nMBZTKffm8UQUiRojt8+KTvOf+65fdzx6otsiPwy7YtYVu9X9rbrUTh/21aQJTtEgWdU4hIEjjwEP47dBcKJg7cXDr/zgXPVs2FDo5gyh+xJNJ/1tK6nFhtJJimYc1+FHgAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="1" y="3"/>
+</svg>

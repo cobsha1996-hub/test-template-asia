@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20">
+	<title>info center</title>
+	<defs>
+		<image  width="20" height="20" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAGBQTFRFAAAAoo//oI//oI//oY//oY7/n4//oI//oY7/oY7/oY7/oY7/n4//oI//r///qvDxr/f3q/HyqvT0rPLyqvHyqvHxq/Pzq/DxqvLyqvDyrPLyqvDyq/HxqvHzqvDxq/Hyz70M2gAAACB0Uk5TAGCfz/9PUN+g4JDQII8Q3yD/MF+fb0DgYNBQwICQ8LDeMfL+AAAAwElEQVR4nG1QWwuCMBj9ztRNp0j0EAX9//8VUQRBD5p3nbmbFXUeNnbgXHZABlhA8xwM9qUPDqhe3wxT70gJPK2AspmVhpSqpTdiVi8kjyr6RDr0oCSw2nxJKrTD1ADCiTcgPIyBQmxyNbZkON0htY55BNy9K8LRijl6cbNk6EmiQ5tcPenkOmcqvNwH7Tt5IR/Ema10rLKz+5Nay+/iMj+RK///myRb9TPI93SNqP3IQWc256NYRzY1go7E5Oq9AI26RU+clfLNAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

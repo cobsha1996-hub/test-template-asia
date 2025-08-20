@@ -1,0 +1,14 @@
+{
+    "INR": {
+        "logo_light": "/wic11/img/logo.png?v=2",
+        "logo_dark": "/wic11/img/logo-black.png?v=2",
+        "logo_app": "/wic11/img/logo-download.png?v=2",
+        "aspect_ratio": "45%"
+    },
+    "default": {
+        "logo_light": "/wic11/img/logo.png?v=2",
+        "logo_dark": "/wic11/img/logo-black.png?v=2",
+        "logo_app": "/wic11/img/logo-download.png?v=2",
+        "aspect_ratio": "36%"
+    }
+}

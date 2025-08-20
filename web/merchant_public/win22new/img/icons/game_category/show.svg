@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4399fa"/>
+      <stop offset="1" stop-color="#1d518d"/>
+    </linearGradient>
+  </defs>
+  <g id="game_show" transform="translate(0 -42)">
+    <path id="Path_61366" data-name="Path 61366" d="M642.333,1258.779a.367.367,0,0,1-.352-.277H635.7a.357.357,0,0,1-.7-.092v-3.919c0-.462.7-.536.7.055h6.278c0-.591.7-.517.7-.055v3.919A.362.362,0,0,1,642.333,1258.779Z" transform="translate(-623.834 -1189.718)" fill="#363c44" fill-rule="evenodd"/>
+    <path id="Path_61367" data-name="Path 61367" d="M27.89,65.142H2.128A2.2,2.2,0,0,1,0,62.906V44.237A2.192,2.192,0,0,1,2.128,42H27.872A2.18,2.18,0,0,1,30,44.237V62.906A2.178,2.178,0,0,1,27.89,65.142Z" fill="#555e6b" fill-rule="evenodd"/>
+    <path id="Path_61368" data-name="Path 61368" d="M77.01,113.294a1.272,1.272,0,0,0,1.231-1.312V93.312A1.275,1.275,0,0,0,76.993,92H51.249A1.287,1.287,0,0,0,50,93.312v18.669a1.287,1.287,0,0,0,1.249,1.312Z" transform="translate(-49.121 -49.076)" fill-rule="evenodd" fill="url(#linear-gradient)"/>
+    <path id="Path_61369" data-name="Path 61369" d="M59.608,1020.584a1.355,1.355,0,0,0,1.266-1.423V1016H32v3.161a1.369,1.369,0,0,0,1.284,1.423Z" transform="translate(-31.437 -955.996)" fill="#646d7b" fill-rule="evenodd"/>
+    <path id="Path_61370" data-name="Path 61370" d="M407.879,1469.678H392.352a.351.351,0,0,1-.352-.37v-2.939a.351.351,0,0,1,.352-.37h15.527a.362.362,0,0,1,.352.37v2.939A.362.362,0,0,1,407.879,1469.678Z" transform="translate(-385.107 -1397.678)" fill="#555e6b" fill-rule="evenodd"/>
+    <g id="Group_30183" data-name="Group 30183" transform="translate(20.68 62.184)">
+      <path id="Path_61371" data-name="Path 61371" d="M1507.424,1134.7c-.686,0-1.424.148-1.424-.37s.739-.37,1.424-.37A.371.371,0,0,1,1507.424,1134.7Z" transform="translate(-1500.197 -1133.942)" fill="#ffe92f" fill-rule="evenodd"/>
+      <path id="Path_61372" data-name="Path 61372" d="M1342.407,1134.7c-.668,0-1.407.148-1.407-.37s.739-.37,1.407-.37A.37.37,0,0,1,1342.407,1134.7Z" transform="translate(-1338.099 -1133.942)" fill="#ffe92f" fill-rule="evenodd"/>
+      <path id="Path_61373" data-name="Path 61373" d="M1177.407,1134.7c-.686,0-1.407.148-1.407-.37s.721-.37,1.407-.37A.371.371,0,0,1,1177.407,1134.7Z" transform="translate(-1176 -1133.942)" fill="#ffe92f" fill-rule="evenodd"/>
+    </g>
+    <path id="Path_61374" data-name="Path 61374" d="M787.424,1089.514a1.26,1.26,0,0,1,0-2.514A1.26,1.26,0,0,1,787.424,1089.514Z" transform="translate(-772.424 -1025.684)" fill="#ff7b05" fill-rule="evenodd"/>
+    <path id="Path_61375" data-name="Path 61375" d="M1050.647,255.818c-.229,0-3.095-.85-3.552-.98-.4-.111-.475-11.331.44-11.072l5.574,1.571a.833.833,0,0,1,.545,1l-2.251,8.872A.815.815,0,0,1,1050.647,255.818Z" transform="translate(-1028.402 -198.032)" fill="#e2dee2" fill-rule="evenodd"/>
+    <path id="Path_61376" data-name="Path 61376" d="M1050.081,437.209a.366.366,0,0,1-.317-.185,26.649,26.649,0,0,1-1.284-2.458c0-.425-.07-.795.176-.943l2.339-1.423a.332.332,0,0,1,.475.129l1.512,2.736a.4.4,0,0,1-.141.518C1052.49,435.786,1050.274,437.209,1050.081,437.209Z" transform="translate(-1030.034 -382.935)" fill="#ff7b05" fill-rule="evenodd"/>
+    <path id="Path_61377" data-name="Path 61377" d="M272.234,255.819a.8.8,0,0,1-.756-.61l-2.251-8.872a.8.8,0,0,1,.545-1l5.574-1.571c.9-.259.651,11.017.44,11.072C275.311,254.968,272.463,255.819,272.234,255.819Z" transform="translate(-264.462 -198.033)" fill="#e2dee2" fill-rule="evenodd"/>
+    <path id="Path_61378" data-name="Path 61378" d="M402.1,437.645c-.211,0-2.409-1.423-2.778-1.627a.4.4,0,0,1-.123-.518l1.495-2.736a.372.372,0,0,1,.492-.129l2.339,1.423c.3.185.176,1.054.123,1.128l-1.231,2.274A.389.389,0,0,1,402.1,437.645Z" transform="translate(-392.128 -383.372)" fill="#ff7b05" fill-rule="evenodd"/>
+    <path id="Path_61379" data-name="Path 61379" d="M625.438,215.255h-6.594a.855.855,0,0,1-.844-.887v-10.5a.862.862,0,0,1,.844-.869h6.594a.862.862,0,0,1,.844.869v10.5A.866.866,0,0,1,625.438,215.255Z" transform="translate(-607.133 -158.024)" fill="#cbc4cc" fill-rule="evenodd"/>
+    <path id="Path_61380" data-name="Path 61380" d="M724.931,418.8a.431.431,0,0,1-.246-.111l-1.6-1.7c-1.266-1.312.422-3.383,1.846-2.329,1.424-1.035,3.113,1.017,1.864,2.329l-1.618,1.7A.348.348,0,0,1,724.931,418.8Z" transform="translate(-709.931 -365.489)" fill="#f2546e" fill-rule="evenodd"/>
+  </g>
+</svg>

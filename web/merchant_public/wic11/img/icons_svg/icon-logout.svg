@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 23" width="21" height="23">
+	<title>log out</title>
+	<defs>
+		<image  width="21" height="23" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAXCAMAAADTAfSvAAAAAXNSR0IB2cksfwAAAGZQTFRFAAAAn4//oI//oY//oI//n4//oY7/n4//oY7/oI//n4//oY7/oo//oY7/oY//r/f3q/Hxq/HyqvLyq/Hxq/Pzq/Hzq/Dxq/HyqvDyqvDyr///qvHzn4//oo//oY//oI//oI7/oY7/Tfu9BQAAACJ0Uk5TACCv/89Q0ECw7zDgcMCAIHD/YIBAf++gwNAQkBBgf7/woBeKunUAAACfSURBVHicjdBRC4IwEAfw+49wYohFRg/t+3+unooeEgoSY9raph47EGwPg/3Ydvc/EBEAShZgwzkjp4R2XqF0m96lbXir+0EglWtaPRd0BzRCUbyJDl9iLrlTr8xe69FhidnrXsRqljS7T3qKP6ALe46rrHZuGSeFiz3MOGrxGYIyJtmqjZ5xfTr/qbkpm6J5xCnkOIrY6IOal0u1vrgfPQ80TIh9wgQAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

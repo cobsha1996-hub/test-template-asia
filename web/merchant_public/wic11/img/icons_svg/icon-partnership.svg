@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 17" width="20" height="17">
+	<title>partnership</title>
+	<defs>
+		<image  width="20" height="17" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAARCAMAAADqmnyMAAAAAXNSR0IB2cksfwAAAE5QTFRFAAAAoY7/oY7/oY7/oo7/n4//oI//n4//oI//oY7/oY7/n4//oI7/oo//n4//oI//oI//oo//oY7/oY//n4//oI//oI//oY7/oY//oY7/oo60ngAAABp0Uk5TAODAsD8g3xDPkNBQ8GAw749woIBAv59v/18eX7iiAAAAu0lEQVR4nE3Qiw6CIBQG4HMIJEpsst7/AZ0z0zQR0ECwwQaMD/i5IMSCGCqaOIjGEDX3OOdIBH6Zn8H+j4wBhY25UVI7nChgM6W74gp22RLWZDerKcoW1HQPSz3yChvF9iVslC4s9Vj7lnSPVwiqBhKx+jCiyyFeQ0EXtyMBp5OZmWqPHNmYnuVtrKzTmNmzE1M4y+Htkqx+c3s8XTrkZ1qBbfwOH3imwVTMsof8Q46bgKJNjjIGi3sbuh8z7kcqhpnXmwAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

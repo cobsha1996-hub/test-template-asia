@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/fastpokies/img/logo.png?v=1",
+        "logo_dark": "/fastpokies/img/logo-black.png?v=1",
+        "logo_app": "/fastpokies/img/logo.png?v=1",
+        "aspect_ratio": "18%"
+    }
+}

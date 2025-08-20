@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="150" viewBox="0 0 150 150">
+  <defs>
+    <clipPath id="clip-Live_Chat">
+      <rect width="150" height="150"/>
+    </clipPath>
+  </defs>
+  <g id="Live_Chat" data-name="Live Chat" clip-path="url(#clip-Live_Chat)">
+    <rect id="Rectangle_54443" data-name="Rectangle 54443" width="150" height="150" fill="none"/>
+    <g id="Group_41334" data-name="Group 41334" transform="translate(2.667 9.22)">
+      <path id="Path_94790" data-name="Path 94790" d="M19.417,29.664S5.269,31.146,5.269,45.5s16.4,14.879,16.4,14.879S16.335,48.283,19.417,29.664Z" transform="translate(0 22.216)" fill="#ff4e00"/>
+      <path id="Ellipse_1168" data-name="Ellipse 1168" d="M39.959-1.25A41.219,41.219,0,0,1,56,77.928,41.219,41.219,0,0,1,23.918,1.989,40.953,40.953,0,0,1,39.959-1.25Zm0,77.529a36.321,36.321,0,0,0,25.683-62A36.321,36.321,0,0,0,14.276,65.641,36.083,36.083,0,0,0,39.959,76.279Z" transform="translate(34.225 24.889)" fill="#ff4e00"/>
+      <path id="Path_94791" data-name="Path 94791" d="M71.446,120.282a2.444,2.444,0,0,1-.166-4.883A52.069,52.069,0,1,0,18.829,81.74a2.444,2.444,0,0,1-4.576,1.72,57.013,57.013,0,1,1,57.364,36.817Q71.531,120.282,71.446,120.282Z" transform="translate(5.119 0)" fill="#ff4e00"/>
+      <path id="Path_94792" data-name="Path 94792" d="M67.729,29.664S81.876,31.146,81.876,45.5s-16.4,14.879-16.4,14.879S70.81,48.283,67.729,29.664Z" transform="translate(57.521 22.216)" fill="#ff4e00"/>
+      <circle id="Ellipse_1169" data-name="Ellipse 1169" cx="7.179" cy="7.179" r="7.179" transform="translate(72.748 110.791)" fill="#ff4e00"/>
+      <path id="Path_94793" data-name="Path 94793" d="M28.031,39.968a34.936,34.936,0,0,0,45.943,0s0,22.972-22.972,22.972S28.031,39.968,28.031,39.968" transform="translate(21.746 32.059)" fill="#a1aabd"/>
+    </g>
+  </g>
+</svg>

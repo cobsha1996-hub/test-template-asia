@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 20" width="28" height="20">
+	<title>fish</title>
+	<defs>
+		<image  width="28" height="20" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAUCAMAAACpgK3LAAAAAXNSR0IB2cksfwAAAHtQTFRFAAAAn4//oI//oI//oI//oI7/n4//oY7/oo//oY7/oo//oY//oY7/oY7/oI//n4//oY7/n4//oI//oY//oI//oY//oY7/n4//oY7/oY7/rPLyqvHxr///q/Pzq/Hyq/Dxq/HzoI//qvT0qvDyqvDyr/f3q/DxqvLyoY7/kmR0SQAAACl0Uk5TADDf74/wELBg0HCAb0/PQJBQv3+v/+AgwKBQbxBA/+9/nzDQwCDgYF8bkMLgAAABI0lEQVR4nHVRUXOCMAxOgPZKQRBRedr//00797AHH6ab4OY4CrR0KQNv3jR3TSlfvuRLggCAZBruGNJhmiGq+yD3G5BYP2CGPuX9fABy2cjqbs0M8TSF2X8gi5WyIGIEvMSmq/9G4LYcNkfM6bMcLMpIm2t1xOI7aBe/D1OSE0npde7FhSRBWTCH6mqU1yYHonlbi8B1DueoSeh/QC3tHfnd0klCBEFJ+zOwJYBPk8JXYm2iN2VTAiMJYD9wTUxf0ohZu4eUewdwoIyc0pWrSUzguCMtrWc6BxbDta8AY3ymrItOTTVhyWbw8rQjn7G+cr4T4+DjqekjucLUapwSinQcfK7nNovTqp6Xx11asjQ0JHn9IkXdd7crG28JyZdpbxfzA2WUXf1nfuABAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

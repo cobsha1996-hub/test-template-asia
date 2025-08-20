@@ -1,0 +1,265 @@
+<template>
+    <div>
+        <div v-if="!isMobile">
+            <div v-if="!bannerStore.ready" class="skeleton w-full">
+                <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+            </div>
+            <div v-if="bannerStore.ready && banners.length > 0" class="relative overflow-hidden">
+                <CardSlider :cards="banners" v-model="slide" :config="{maxDegree: 0, cardDistance: 0, maxScale: 0}" :aspectStyle="3.2">
+                    <template #default={card}>
+                        <div @click="goBannerURL(card.link)" class="relative overflow-hidden" :class="card.link ? 'cursor-pointer' : ''">
+                            <div style="width: 100%; padding-top: calc(100% / 3.2);"></div>
+                            <img class="pointer-events-none w-full absolute top-0 left-0" :key="card.id" :src="card.desktop_img" :alt="`banner_${card.id}`"/>
+                        </div>
+                    </template>
+                </CardSlider>
+            </div>
+            <MarqueeAnnounce></MarqueeAnnounce>
+            <div class="container">
+                <MerchantHomeGameContainer type="slot"></MerchantHomeGameContainer>
+            </div>
+        </div>
+        <FreeCreditFloat/>
+        <div v-if="isMobile">
+            <MerchantHomeGameContainerMobile :category="category" :changeMenuStyle="changeMenuStyle" @tabTrigger="tabTrigger"></MerchantHomeGameContainerMobile>
+        </div>
+        
+        <PartnershipSideButton v-if="PartnerMenu" />
+		<QuickLaunchV3 v-if="[1].includes(config.public?.TMPL_TYPE) && config.public.ENV != 'production'" />
+		<QuickLaunchV2 v-else-if="[1].includes(config.public?.TMPL_TYPE)" />
+		<QuickLaunch v-else />
+        <AffiliateBanner></AffiliateBanner>
+    </div>
+</template>
+
+<script setup>
+const config = useRuntimeConfig();
+const props = defineProps({
+    category: String
+});
+const dashboardStore = useDashboardStore();
+const { isMobile, isIos, isAndroid } = useDevice();
+const mainStore = useMainStore();
+const userStore = useUserStore();
+const router = useRouter();
+const route = useRoute();
+const localePath = useLocalePath();
+const partnershipStore = usePartnershipStore();
+const PartnerMenu = computed(() => {
+    if (dashboardStore.ready && dashboardStore.data && dashboardStore.data.currency && partnershipStore.ready && partnershipStore.settings && partnershipStore.settings[dashboardStore.data.currency] && partnershipStore.settings[dashboardStore.data.currency].display_sidemenu !== null) {
+        return partnershipStore.settings[dashboardStore.data.currency].display_sidemenu
+    } else {
+        return null;
+    }
+})
+const homeHeight = ref(0);
+const mobileTopElementHeight = ref();
+const changeMenuStyle = ref(false);
+const onScroll = (e) => {
+    const { scrollTop, offsetHeight, scrollHeight } = e.target
+    if ((scrollTop + 45) > mobileTopElementHeight.value.clientHeight) {
+        changeMenuStyle.value = true;
+    } else {
+        changeMenuStyle.value = false;
+    }
+}
+
+const downloadDisplay = ref(false);
+onMounted(() => {
+    if (route.query.app || window.localStorage.getItem('isAPP')) {
+        window.localStorage.setItem("isAPP", true);
+        downloadDisplay.value = false;
+    } else {
+        var standalone = window.navigator.standalone;
+        var userAgent = window.navigator.userAgent.toLowerCase();
+        var safari = /safari/.test(userAgent);
+
+        if (isIos) {
+            if (standalone) {
+                downloadDisplay.value = false;
+            } else if (!standalone && safari) {
+                // Safari
+                downloadDisplay.value = true;
+            } else if (!standalone && !safari) {
+                // iOS webview
+                downloadDisplay.value = true;
+            }
+        } else {
+            if (userAgent.includes('wv')) {
+                if (userAgent.includes('mozilla/5.0 (linux; android 12; v2131; wv) applewebkit/537.36 (khtml, like gecko) version/4.0 chrome/87.0.4280.141 mobile safari/537.36') || userAgent.includes('vivo')) {
+                    //For stupid vivo browser
+                    downloadDisplay.value = true;
+                } else {
+                    // Android webview
+                    downloadDisplay.value = false;
+                }
+            } else {
+                // Chrome
+                downloadDisplay.value = true;
+            }
+        };
+    }
+    
+    if (!isMobile && route.params.category) {
+        router.replace(localePath('/'));
+    }
+
+    homeHeight.value = window.innerHeight;
+})
+
+const contentHeight = ref();
+const setMobileMinHeight = ref(false);
+const tabTrigger = (e) => {
+    setMobileMinHeight.value = false;
+    nextTick(() => {
+        if (contentHeight.value.clientHeight <= window.innerHeight) {
+            setMobileMinHeight.value = true;
+        }
+    })
+}
+
+watch(() => contentHeight.value, (isGot) => {
+    if (isGot) {
+        tabTrigger();
+    }
+}, {
+    immediate: true
+})
+
+
+const slide = ref(0);
+const {locale} = useI18n()
+const bannerStore = useBannerStore()
+const banners = computed(() => {
+    if (!bannerStore.ready) return []
+    var bannerList = [];
+    if (bannerStore.data?.[locale.value]?.home) {
+        var bannerPath = isMobile ? 'mobile_img' : 'desktop_img';
+        for (let i = 0; i < bannerStore.data[locale.value].home.length; i++) {
+            if (bannerStore.data[locale.value].home[i][bannerPath]) {
+                bannerList.push(bannerStore.data[locale.value].home[i]);
+            }
+        }
+    }
+    return bannerList;
+})
+const goBannerURL = (url) => {
+    if (typeof url != 'string') {
+        return
+    }
+    const now = Date.now()
+    if (url.indexOf('?') > - 1) {
+        url += `&qt=${now}`
+    }
+    else {
+        url += `?qt=${now}`
+    }
+    if (url.indexOf('http') > -1) {
+        window.open(url, '_blank');
+    } else {
+        window.open(`${window.location.origin}${url}`, '_blank');
+    }
+}
+
+const goPage = (e) => {
+	if (userStore.loggedIn || e == 'referral') {
+		router.push(localePath(e))
+	} else {
+		mainStore.loginModal = true;
+	}
+}
+
+//get balance
+const processedBal = computed(() => {
+    if(userStore.wallet) {
+        return userStore.wallet.balance
+    }
+})
+
+watch(() => dashboardStore.callNumber, () => {
+    if (dashboardStore.data) {
+        var is_popup_flag = "0";
+        if (dashboardStore.data.announce) {
+            for (let i = 0; i < dashboardStore.data.announce.length; i++) {
+                if (dashboardStore.data.announce[i].is_popup == '1') {
+                    is_popup_flag = "1"
+                }
+            }
+        }
+        if (is_popup_flag == "1" || (dashboardStore.data.advertisement && dashboardStore.data.advertisement.length > 0)) {
+            var getAnnouncementShow = window.localStorage.getItem('dontShowAnnouncement');
+            if (getAnnouncementShow) {
+                mainStore.announcementModal = false;
+            } else {
+                mainStore.announcementModal = true;
+            }
+        } else {
+            mainStore.announcementModal = false;
+        }
+    }
+})
+
+const androidDisplaySetting = computed(() => {
+    if (config.public.DOWNLOAD_URL_ANDROID && config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]]) {
+        return config.public.DOWNLOAD_URL_ANDROID[locale.value.split('-')[1]];
+    }
+    return "";
+})
+
+const iosDisplaySetting = computed(() => {
+    if (config.public.DOWNLOAD_URL_IOS && config.public.DOWNLOAD_URL_IOS[locale.value.split('-')[1]]) {
+        return config.public.DOWNLOAD_URL_IOS[locale.value.split('-')[1]];
+    }
+    return "";
+})
+
+const redeemBannerHeight = ref(0);
+let getRedeemBanner = null;
+
+const initBannerCheck = () => {
+    if (getRedeemBanner) { // already added event, skip
+        return
+    }
+    getRedeemBanner = document.querySelector(".redeemBanner");
+    if (!getRedeemBanner) { // element not found, skip
+        return
+    }
+    window.addEventListener('resize', resizeHandlerRedeemBanner);
+    resizeHandlerRedeemBanner();
+}
+
+const resizeHandlerRedeemBanner = () => {
+    if (getRedeemBanner) {
+        redeemBannerHeight.value = getRedeemBanner.clientHeight;
+    } else {
+        redeemBannerHeight.value = 0;
+    }
+}
+
+onMounted(() => {
+    if (mainStore.showRedeemBanner) {
+        setTimeout(() => {
+            initBannerCheck()
+        }, 300)
+    }
+})
+
+
+watch(() => mainStore.showRedeemBanner, (isTrue) => {
+    if (isTrue) {
+        nextTick(() => {
+			setTimeout(() => {
+				initBannerCheck()
+			}, 300)
+        })
+    }
+    else {
+        window.removeEventListener('resize', resizeHandlerRedeemBanner);
+        resizeHandlerRedeemBanner();
+    }
+})
+
+onBeforeUnmount(() => {
+    window.removeEventListener('resize', resizeHandlerRedeemBanner);
+})
+</script>

@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/siam66/img/logo.png?v=1",
+        "logo_dark": "/siam66/img/logo-black.png?v=1",
+        "logo_app": "/siam66/img/logo.png?v=11",
+        "aspect_ratio": "23%"
+    }
+}

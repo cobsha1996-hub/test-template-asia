@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 15" width="20" height="15">
+	<title>vip</title>
+	<defs>
+		<image  width="20" height="15" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAPBAMAAAAWtvJmAAAAAXNSR0IB2cksfwAAADBQTFRFAAAAn4//oY7/oY7/n4//oY//n4//oo//oY7/n4//oY7/oY7/oY//oo//n4//oo7/0y5efAAAABB0Uk5TAECgsDB/UHDQEJDAgGAgPx5OrsYAAACQSURBVHicY2QAAiH++0CSEcRUePwXxjS4DGa6Si9gqOCvZGDzY7TMjmEwuPSPwSuQ0WCuMW/wslMG13UYvT99ScplsLx58CEjw4I/Sk4M3nWW/xgZFB6ADGFgAjKv6ICZso8ZGV6JgZnrghgZmP6CmYoPGBmYzzkAWTzCFxgZuL+ARTcGMDJwFgcAWb9PFgAAtIgntq0fEAgAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

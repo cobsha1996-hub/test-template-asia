@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 21" width="29" height="21">
+	<title>esports</title>
+	<defs>
+		<image  width="29" height="21" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAVCAMAAACNHhVQAAAAAXNSR0IB2cksfwAAALdQTFRFAAAAn4//oI//oI//oY//oI//oI//oY//oY7/n4//oI//n4//oY//n4//n4//oY7/oI7/oY7/oo//oY7/r///oI//rPLyq/HzqvLyq/Hyq/HyqvDyq/PzqvDyoo//qvDxqvT0rf//qvDxq/DyoY7/oY7/q/HyoI7/oY7/oI//q/Hxr/f3rvf3qvHyoI3/q/Hxq/DxoY7/n47/oI7/oI//oY7/oY//oY7/oY//oY7/n4//oo7/n4//XwHflwAAAD10Uk5TACCf7//fv39PEM8wgEBQwPDgYKAQr1B/YP+wwEDQcN8wH8+/sNig6NDqcCA8n/CA4JDQv4/20+n2b3A/2N1zZVYAAAFpSURBVHicbdLvS8JAHAbw5zvnjzlnpmFikEYFgqRWRP3/0BvBTCJfiBGoqahJzo05dbtuPxIdfWHHbR/u7rm7EXgRL7cxY4wxcQ3eMhf4I68knUEhO0SabAlsCZLDNPeUhCOnd1hy5Ie5msF3gE5mQEKaOiptLIYsWbMd5oiGkKIbnWuSFsCZHRrsqdjnU8o9rglo2ZCTYOhb1Izx+B/nkS5Plx9pOSe58OVpnimdoomRkh+pVKK+hqK1PZ74C5eZQFOIA+WivSURMQ2ozlLvu3Wrk9NXIFlsS1xvmv5Xyd6CRQ2UN+qYb2kFiVJa5cXDpJ6ao/Yp+Edz34JFt28IG87Actdauockas47HprygpC+GvcAZVX4Mrz546qkAulrahnOOacuw424re5SKaJOd/XH+ta9I6r12OE9pAvoCMLC1f8rY2pBVSrPf8Nt0whoqYsn96ewG/JaR0BFZ0tuxwtyqGkLof18v+0JgzFHWMN7AAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

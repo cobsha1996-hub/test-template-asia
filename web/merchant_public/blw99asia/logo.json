@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/blw99asia/img/logo.png?v=1",
+        "logo_dark": "/blw99asia/img/logo-black.png?v=1",
+        "logo_app": "/blw99asia/img/logo-download.png?v=1",
+        "aspect_ratio": "31%"
+    }
+}

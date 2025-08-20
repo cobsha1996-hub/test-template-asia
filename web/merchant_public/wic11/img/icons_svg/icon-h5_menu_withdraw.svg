@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 21" width="25" height="21">
+	<title>withdraw</title>
+	<defs>
+		<image  width="24" height="21" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAVCAMAAABrN94UAAAAAXNSR0IB2cksfwAAAGNQTFRFAAAAn4//oY7/oI//oI//oY//oI//n4//oY//oI//oI//n4//oY7/oY7/oY7/oY//oY7/oo//n4//oY7/oI7/n4//oo//oY7/no//oI//no7/no7/oY7/oI7/oY//oIz/n47/VhQ5kAAAACF0Uk5TABBvv9//jyCA758wwNCwf19wQJDwUGDgZM98caB+gpc9cQLTTQAAARRJREFUeJxVUdlywjAMlEyCc3EZBoZp///LehBo0xKSwUwSq5GchKkebNmra1cIbMgGboYPGA35iLAdnuGdngAqNcUB6XoCMp8/V5avwNIARB3fcVdrFM91Q9uI68dlGuDvpuKvRSGAf8xbB7D83l0lSADfod3c+vJxKUM2AkgQZD9bvI6TKY7FUPwguwDsHWMGc3pm9ASInOnrgYa7o6nHbFVwvYVl4LE7EeBWZlBJ5YGlrmtk/qidZNgoaG0a68KrFiiE15y9pCQwzfo0aYaAe2EK7Ut+vIwq94IDpJlHYJV+TP8VU8XU63toCjDhVz9gVJFoACaxPZ3jp6Ezr+HwTn6DXk1Y3grmnK3fxtX+Ny2F/wBYnGozZNniQwAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

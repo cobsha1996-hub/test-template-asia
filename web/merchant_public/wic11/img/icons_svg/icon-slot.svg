@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 21" width="29" height="21">
+	<title>slots</title>
+	<defs>
+		<image  width="29" height="21" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAVCAMAAACNHhVQAAAAAXNSR0IB2cksfwAAAK5QTFRFAAAAoY7/oY//oI//oI//oI//oY7/oo7/oY7/oY//oI//n4//oY7/n4//oY7/oY//n4//oo//oY7/n4//oY7/q/Pzr///qvPzq/Hzr/f3q/Hxq/Dxq/Hyq/DyqvDxqvLyn4//oY7/q/Hxq/Dxq/Hyq/HyqvDyrPLyoY7/oo//pcr3oI//qvT0oI/+qNv0q/Lypsn1qvDxpK37qvDyoI//oI7/qvHzoZb/oZL/oI//JhKAeQAAADp0Uk5TAJD/n8/fXz9Pf49A4BDAgDBgsFDQQBA/fyCA7/+/8GAgb3DgoLDQUKBwn78w9I9PoM+4wK/wkIj478tTh0cAAAGpSURBVHicbZJhb9owEIbvnEBKEhJIAylBaqt2rcLE1/X//4DxYZOmQTdN3ZYBbQyBhEYJJPacZB2TOlu6873P+aQ7G6FciCA2A4lJwuOBnSS1XhqtpJiTuCOs0OS9suJHKikB9EUK509lPFi0n9k/VJ+7iC8x4vfuYVdFl4/F8IemnyAmoGXihpq2Zt79BV+40QptnpOzX7q+qWr2IOh1vpgNvm67j06Ahgbc8vWD5jMYJTQeh0xp45OzhN4uQmNQJP1vSmDGt1ObrfvD+KunLlUz4lTO0eii1vowXKXq9jTD+DbRZu/ev12u7h5SskH9kLckD4uJBuOPz1d78LW9ubcIoWdTwA6HBr0x7jEypfWAoDMxubtQiU6WYdnfCKjifpLZePHwJgU2t7iUOWlhLjcltQw5ZVuZSHQgicnMDAnlJvhGVM3GptdZZs8lHt7NAbKAmKyp/KVG1AM8hZkWn4tR+UDacjOHwKYV9UQ9+NlAOt5ARc93Dojk7Z9XKNeITy+KmrIX7Ug9/HzVFX7yX2rxsD5c0t1r2rmpPwsY0/A1FZ3WjsRH6TfHL69LecIfIgAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>

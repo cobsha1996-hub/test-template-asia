@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 28" width="27" height="28">
+	<title>deposit</title>
+	<defs>
+		<image  width="19" height="26" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAaCAMAAABigZc2AAAAAXNSR0IB2cksfwAAAM9QTFRFAAAAn4//oY7/oY//n4//n4//oI//oY7/oY7/oY//oY7/oI//oI//oo//oo7/n4//oI7/oo//oY//oY7/oI//n4//oY7/oY7/n4//oY//oI3/oI7/n47/m4v/n47/oY7/oI7/oI7/oI//oo7/oI7/oI3/oY//oI3/oY7/oo7/oo3/oI//nYz/oI3/oI7/oI7/oI//oY//oY7/oI//n47/n4//n4//q/Hyq/Hyq/Hxq/Dxr///qvHxqvDyq/PzrPLyqvDxq/Dyr/f3qvDyq/HxiPQnUgAAAEV0Uk5TACBvfzAQn+CQgNDP33A/QPBg/8DvUKCwoJjM8YcuPf/s57+c6Petifa3bv480vTy4ai+lMhwkKD/gOAQb8BAUM+/INBwIonvbgAAARdJREFUeJyN0MlOwzAQBuD506RkqZrSSC0VUttXQEICEQGHvjZwKUt5A45ADkhFSkhCgDiLsWsgzY052J5PtmdskAoAhPJnvRkNbAx5+Wdw8GVlnPeB6NfsndTsZg7FdZdxZbta4tYf1aCiQjfWysZ1alO4x4i02HlT5oVDTrFmGkTRMOTKkj6n2nrtaRRNXpTtg5WUTPBOWT5LImnWGI+uRgNxUzFCkAvTe9lcdLyWxeRcRCDbYdOAHE/Ue6L5Q97NcRBMqRXPMxxyrW11B14Zt81l0o7QCO6UndyKxMe1tOOVstOlSM7Y6j92Ln4VV23zzYzfb+1bXMoa1sX22UXd9FIulfmdxqobYaPPtP0OE9C9om1G+A0eI4Psiv/gPgAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="4" y="1"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+    "default": {
+        "logo_light": "/dbo88/img/logo.png?v=1",
+        "logo_dark": "/dbo88/img/logo-black.png?v=1",
+        "logo_app": "/dbo88/img/logo-download.png?v=1",
+        "aspect_ratio": "32%"
+    }
+}

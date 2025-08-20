@@ -1,0 +1,9 @@
+<svg id="master_card-symbol" data-name="master card-symbol" xmlns="http://www.w3.org/2000/svg" width="42" height="30" viewBox="0 0 42 30">
+  <g id="Group_21456" data-name="Group 21456" transform="translate(0)">
+    <rect id="Rectangle_6849" data-name="Rectangle 6849" width="8.736" height="15.698" transform="translate(16.697 6.962)" fill="#ff5f00"/>
+    <path id="Path_42113" data-name="Path 42113" d="M350.052,279.983a9.966,9.966,0,0,1,3.813-7.849,9.984,9.984,0,1,0,0,15.7A9.966,9.966,0,0,1,350.052,279.983Z" transform="translate(-332.8 -265.172)" fill="#eb001b"/>
+    <path id="Path_42114" data-name="Path 42114" d="M412.112,279.984a9.983,9.983,0,0,1-16.153,7.849,9.985,9.985,0,0,0,0-15.7,9.983,9.983,0,0,1,16.153,7.849Z" transform="translate(-374.894 -265.172)" fill="#f79e1b"/>
+    <path id="Path_42115" data-name="Path 42115" d="M450.246,327.3v-.321h.13v-.065h-.33v.065h.13v.321Zm.643,0v-.388h-.1l-.116.266-.116-.266h-.1v.387h.071v-.292l.109.252h.076l.109-.253v.293Z" transform="translate(-413.981 -306.3)" fill="#f79e1b"/>
+    <rect id="Rectangle_317" data-name="Rectangle 317" width="42" height="30" fill="none"/>
+  </g>
+</svg>
